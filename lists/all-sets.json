@@ -14,6 +14,11 @@
             "set_code": "FOOD",
             "set_name": "Food Fight",
             "formats": ""
+        },
+        {
+            "set_code": "SNG",
+            "set_name": "Song",
+            "formats": ""
         }
     ]
 }

@@ -1,0 +1,735 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Utter Silence",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}{U}{U}",
+			"type": "Instant",
+			"collector_number": "39",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/0.png"
+			}
+		},
+		{
+			"name": "Limelight Disciple",
+			"rarity": "rare",
+			"mana_cost": "{3}{B}",
+			"type": "Creature — Tiefling Cleric",
+			"collector_number": "16",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/1.png"
+			}
+		},
+		{
+			"name": "Siren's Melody",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Enchantment — Aura Curse",
+			"collector_number": "12",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/2.png"
+			}
+		},
+		{
+			"name": "Play Your Heart Out",
+			"rarity": "uncommon",
+			"mana_cost": "{W}{B}",
+			"type": "Sorcery",
+			"collector_number": "35",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/3.png"
+			}
+		},
+		{
+			"name": "Chantey Zombie",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Zombie Pirate",
+			"collector_number": "7",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/4.png"
+			}
+		},
+		{
+			"name": "Croak-a-ditty Hopper",
+			"rarity": "common",
+			"mana_cost": "{1}{U}{R}",
+			"type": "Creature — Frog Bard",
+			"collector_number": "32",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/5.png"
+			}
+		},
+		{
+			"name": "Rhythm of the Waves",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}",
+			"type": "Enchantment",
+			"collector_number": "10",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/6.png"
+			}
+		},
+		{
+			"name": "Polly, Plundering Songbird",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}",
+			"type": "Legendary Creature — Bird Pirate",
+			"collector_number": "9",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/7.png"
+			}
+		},
+		{
+			"name": "Singing Whales",
+			"rarity": "uncommon",
+			"mana_cost": "{6}{U}",
+			"type": "Creature — Whale",
+			"collector_number": "11",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/8.png"
+			}
+		},
+		{
+			"name": "Silent Angel",
+			"rarity": "common",
+			"mana_cost": "{3}{W}{W}",
+			"type": "Creature — Angle",
+			"collector_number": "3",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/9.png"
+			}
+		},
+		{
+			"name": "Whisper Trap",
+			"rarity": "uncommon",
+			"mana_cost": "{W}",
+			"type": "Enchantment",
+			"collector_number": "5",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/10.png"
+			}
+		},
+		{
+			"name": "Wordless Chant",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Sorcery",
+			"collector_number": "6",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/11.png"
+			}
+		},
+		{
+			"name": "Sound of Peace",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}",
+			"type": "Instant",
+			"collector_number": "4",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/12.png"
+			}
+		},
+		{
+			"name": "Blessing to the Faithful",
+			"rarity": "rare",
+			"mana_cost": "{3}{W}{W}",
+			"type": "Instant",
+			"collector_number": "1",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/13.png"
+			}
+		},
+		{
+			"name": "Hymn Giver",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Human Cleric",
+			"collector_number": "2",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/14.png"
+			}
+		},
+		{
+			"name": "Curse of the Haunted Piano",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{B}{B}",
+			"type": "Enchantment — Aura Curse",
+			"collector_number": "13",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/15.png"
+			}
+		},
+		{
+			"name": "Sell Out",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Sorcery",
+			"collector_number": "18",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/16.png"
+			}
+		},
+		{
+			"name": "Mourner's Memory",
+			"rarity": "common",
+			"mana_cost": "{B}{B}{B}",
+			"type": "Enchantment",
+			"collector_number": "17",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/17.png"
+			}
+		},
+		{
+			"name": "Hell Diva",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Tiefling Bard",
+			"collector_number": "15",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/18.png"
+			}
+		},
+		{
+			"name": "Dirge Demon",
+			"rarity": "uncommon",
+			"mana_cost": "{8}{B}{B}",
+			"type": "Creature — Demon Bard",
+			"collector_number": "14",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/19.png"
+			}
+		},
+		{
+			"name": "Strike a Chord",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Sorcery",
+			"collector_number": "23",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/20.png"
+			}
+		},
+		{
+			"name": "Thrilling Crescendo",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Sorcery",
+			"collector_number": "24",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/21.png"
+			}
+		},
+		{
+			"name": "Orcish Troubadour",
+			"rarity": "common",
+			"mana_cost": "{4}{R}",
+			"type": "Creature — Orc Bard",
+			"collector_number": "22",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/22.png"
+			}
+		},
+		{
+			"name": "Moving Violinist",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Human Bard",
+			"collector_number": "21",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/23.png"
+			}
+		},
+		{
+			"name": "Hero's Ballad",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}{R}",
+			"type": "Sorcery",
+			"collector_number": "20",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/24.png"
+			}
+		},
+		{
+			"name": "Dual Melody Samurai",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Samurai",
+			"collector_number": "19",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/25.png"
+			}
+		},
+		{
+			"name": "Poet Guardian",
+			"rarity": "common",
+			"mana_cost": "{4}{G}",
+			"type": "Enchantment Creature — Shapeshifter",
+			"collector_number": "28",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/26.png"
+			}
+		},
+		{
+			"name": "Explorer's Serenade",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Sorcery",
+			"collector_number": "26",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/27.png"
+			}
+		},
+		{
+			"name": "Nature's Inspiration",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Sorcery",
+			"collector_number": "27",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/28.png"
+			}
+		},
+		{
+			"name": "Preposterous Limerick",
+			"rarity": "uncommon",
+			"mana_cost": "{G}",
+			"type": "Enchantment",
+			"collector_number": "29",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/29.png"
+			}
+		},
+		{
+			"name": "Earwurm",
+			"rarity": "uncommon",
+			"mana_cost": "{6}{G}",
+			"type": "Enchantment Creature — Wurm",
+			"collector_number": "25",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/30.png"
+			}
+		},
+		{
+			"name": "Songborn Muse",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}{G}",
+			"type": "Creature — Spirit",
+			"collector_number": "30",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/31.png"
+			}
+		},
+		{
+			"name": "Drummers' March",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}{W}",
+			"type": "Sorcery",
+			"collector_number": "33",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/32.png"
+			}
+		},
+		{
+			"name": "Silent Flight",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{W}",
+			"type": "Instant",
+			"collector_number": "36",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/33.png"
+			}
+		},
+		{
+			"name": "Voice of the Depths",
+			"rarity": "uncommon",
+			"mana_cost": "{6}{U}{B}",
+			"type": "Creature — Merfolk Horror",
+			"collector_number": "41",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/34.png"
+			}
+		},
+		{
+			"name": "Lullaby",
+			"rarity": "common",
+			"mana_cost": "{1}{U}{U}",
+			"type": "Sorcery",
+			"collector_number": "8",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/35.png"
+			}
+		},
+		{
+			"name": "Vedalken Critic",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}{U}",
+			"type": "Creature — Vedalken Druid",
+			"collector_number": "40",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/36.png"
+			}
+		},
+		{
+			"name": "Sounds of Autumn",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}{G}",
+			"type": "Sorcery",
+			"collector_number": "37",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/37.png"
+			}
+		},
+		{
+			"name": "Hoot of the Horned Owl",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{B}{G}",
+			"type": "Enchantment — Aura",
+			"collector_number": "34",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/38.png"
+			}
+		},
+		{
+			"name": "Automaton Conductor",
+			"rarity": "uncommon",
+			"mana_cost": "{5}",
+			"type": "Artifact Creature — Construct",
+			"collector_number": "42",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/39.png"
+			}
+		},
+		{
+			"name": "Prismatic Harp",
+			"rarity": "common",
+			"mana_cost": "{3}",
+			"type": "Artifact",
+			"collector_number": "44",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/40.png"
+			}
+		},
+		{
+			"name": "Steal Your Voice",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{B}{R}",
+			"type": "Sorcery",
+			"collector_number": "38",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/41.png"
+			}
+		},
+		{
+			"name": "Cleff, Serpent of Sound",
+			"rarity": "mythic",
+			"mana_cost": "{2/W}{2/U}{2/B}{2/R}{2/G}",
+			"type": "Legendary Creature — Dragon Elder",
+			"collector_number": "31",
+			"rating": 5,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/42.png"
+			}
+		},
+		{
+			"name": "Song",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Enchantment — Song",
+			"collector_number": "7",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/43.png"
+			}
+		},
+		{
+			"name": "Solider",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Token Creature — Solider",
+			"collector_number": "5",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/44.png"
+			}
+		},
+		{
+			"name": "Solider",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Token Creature — Solider",
+			"collector_number": "6",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/45.png"
+			}
+		},
+		{
+			"name": "Five String Axe",
+			"rarity": "uncommon",
+			"mana_cost": "{2}",
+			"type": "Artifact — Equipment",
+			"collector_number": "43",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/46.png"
+			}
+		},
+		{
+			"name": "Dragonwing Amplitheater",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "45",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/47.png"
+			}
+		},
+		{
+			"name": "Insect",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Token Creature — Insect",
+			"collector_number": "4",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/48.png"
+			}
+		},
+		{
+			"name": "Infamy",
+			"rarity": "mythic",
+			"mana_cost": "",
+			"type": "Token Legendary Creature — Demon",
+			"collector_number": "3",
+			"rating": 5,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/49.png"
+			}
+		},
+		{
+			"name": "Whale",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Token Creature — Whale",
+			"collector_number": "1",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/50.png"
+			}
+		},
+		{
+			"name": "Whale",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Token Creature — Elder Whale",
+			"collector_number": "2",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/51.png"
+			}
+		}
+	]
+
+[rare(1)]
+	2 Limelight Disciple
+	2 Polly, Plundering Songbird
+	2 Blessing to the Faithful
+	2 Hero's Ballad
+	2 Songborn Muse
+	1 Cleff, Serpent of Sound
+[uncommon(3)]
+	4 Utter Silence
+	4 Play Your Heart Out
+	4 Rhythm of the Waves
+	4 Singing Whales
+	4 Whisper Trap
+	4 Sound of Peace
+	4 Curse of the Haunted Piano
+	4 Dirge Demon
+	4 Moving Violinist
+	4 Dual Melody Samurai
+	4 Preposterous Limerick
+	4 Earwurm
+	4 Drummers' March
+	4 Silent Flight
+	4 Voice of the Depths
+	4 Vedalken Critic
+	4 Sounds of Autumn
+	4 Hoot of the Horned Owl
+	4 Automaton Conductor
+	4 Steal Your Voice
+	4 Five String Axe
+[common(6)]
+	8 Siren's Melody
+	8 Chantey Zombie
+	8 Croak-a-ditty Hopper
+	8 Silent Angel
+	8 Wordless Chant
+	8 Hymn Giver
+	8 Sell Out
+	8 Mourner's Memory
+	8 Hell Diva
+	8 Strike a Chord
+	8 Thrilling Crescendo
+	8 Orcish Troubadour
+	8 Poet Guardian
+	8 Explorer's Serenade
+	8 Nature's Inspiration
+	8 Lullaby
+	8 Prismatic Harp
+	8 Dragonwing Amplitheater
+[common | masterpiece(1)]
+	8 Siren's Melody
+	8 Chantey Zombie
+	8 Croak-a-ditty Hopper
+	8 Silent Angel
+	8 Wordless Chant
+	8 Hymn Giver
+	8 Sell Out
+	8 Mourner's Memory
+	8 Hell Diva
+	8 Strike a Chord
+	8 Thrilling Crescendo
+	8 Orcish Troubadour
+	8 Poet Guardian
+	8 Explorer's Serenade
+	8 Nature's Inspiration
+	8 Lullaby
+	8 Prismatic Harp
+	8 Dragonwing Amplitheater
+[foil(1)]
+	6 Utter Silence
+	2 Limelight Disciple
+	12 Siren's Melody
+	6 Play Your Heart Out
+	12 Chantey Zombie
+	12 Croak-a-ditty Hopper
+	6 Rhythm of the Waves
+	2 Polly, Plundering Songbird
+	6 Singing Whales
+	12 Silent Angel
+	6 Whisper Trap
+	12 Wordless Chant
+	6 Sound of Peace
+	2 Blessing to the Faithful
+	12 Hymn Giver
+	6 Curse of the Haunted Piano
+	12 Sell Out
+	12 Mourner's Memory
+	12 Hell Diva
+	6 Dirge Demon
+	12 Strike a Chord
+	12 Thrilling Crescendo
+	12 Orcish Troubadour
+	6 Moving Violinist
+	2 Hero's Ballad
+	6 Dual Melody Samurai
+	12 Poet Guardian
+	12 Explorer's Serenade
+	12 Nature's Inspiration
+	6 Preposterous Limerick
+	6 Earwurm
+	2 Songborn Muse
+	6 Drummers' March
+	6 Silent Flight
+	6 Voice of the Depths
+	12 Lullaby
+	6 Vedalken Critic
+	6 Sounds of Autumn
+	6 Hoot of the Horned Owl
+	6 Automaton Conductor
+	12 Prismatic Harp
+	6 Steal Your Voice
+	1 Cleff, Serpent of Sound
+	6 Five String Axe
+	12 Dragonwing Amplitheater
+[wildcard(1)]
+	15 Utter Silence
+	7 Limelight Disciple
+	6 Siren's Melody
+	15 Play Your Heart Out
+	6 Chantey Zombie
+	6 Croak-a-ditty Hopper
+	15 Rhythm of the Waves
+	7 Polly, Plundering Songbird
+	15 Singing Whales
+	6 Silent Angel
+	15 Whisper Trap
+	6 Wordless Chant
+	15 Sound of Peace
+	7 Blessing to the Faithful
+	6 Hymn Giver
+	15 Curse of the Haunted Piano
+	6 Sell Out
+	6 Mourner's Memory
+	6 Hell Diva
+	15 Dirge Demon
+	6 Strike a Chord
+	6 Thrilling Crescendo
+	6 Orcish Troubadour
+	15 Moving Violinist
+	7 Hero's Ballad
+	15 Dual Melody Samurai
+	6 Poet Guardian
+	6 Explorer's Serenade
+	6 Nature's Inspiration
+	15 Preposterous Limerick
+	15 Earwurm
+	7 Songborn Muse
+	15 Drummers' March
+	15 Silent Flight
+	15 Voice of the Depths
+	6 Lullaby
+	15 Vedalken Critic
+	15 Sounds of Autumn
+	15 Hoot of the Horned Owl
+	15 Automaton Conductor
+	6 Prismatic Harp
+	15 Steal Your Voice
+	4 Cleff, Serpent of Sound
+	15 Five String Axe
+	6 Dragonwing Amplitheater

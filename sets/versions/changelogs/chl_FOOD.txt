@@ -1,4 +1,1058 @@
-﻿VERSION 46 CHANGELOG
+﻿VERSION 48 CHANGELOG
+====================
+
+RG04 — Monster Within added.
+CG14 — Biomewide Migration added.
+
+RG04 — Biomewide Migration removed.
+CG14 — Thunderous Stomp removed.
+
+CU14 — Group Study
+cost: {3}{U} => {3}{U}{U}
+rules_text: Help [i](Other players can pay up to {3} of this spell's cost.)[/i]
+You draw two cards. Each other player who helped pay for this spell draws a card. => Help [i](Other players can pay up to {3} of this spell's cost.)[/i]
+You draw three cards. Each other player who helped pay for this spell draws a card.
+
+CW03 — Autocatalytic Hare
+
+CG05 — Beetle-Horned Rhino
+rules_text: When Beetle-Horned Rhino enters, put a +1/+1 counter on another target creature you control.
+Modified creatures you control have trample. [i](Equipment, Auras you control, and counters are modifications.)[/i] => When Beetle-Horned Rhino enters, put a +1/+1 counter on another target creature you control.
+Modified creatures you control have trample. [i](Equipment, Auras you control, bonds, mutations, and counters are modifications.)[/i]
+
+UU07 — Extemporized Recipie
+
+CG12 — Devour Whole
+
+CW14 — Oleaginous Portal
+cost: {3}{W} => {4}{W}
+rules_text: Help [i](Other players can pay up to {3} of this spell's cost.)[/i]
+When Oleaginous Portal enters, create a 2/2 white Food Knight artifact creature token with vigilance.Then you and each other player who helped pay for it gains 2 life.
+At the beginning of your end step, if you gained 3 or more life this turn, create a 2/2 white Food Knight artifact creature tokens with vigilance. => Help [i](Other players can pay up to {4} of this spell's cost.)[/i]
+When Oleaginous Portal enters, create a 2/2 white Food Knight artifact creature token with vigilance.Then you and each other player who helped pay for it gains 3 life.
+At the beginning of your end step, if you gained 3 or more life this turn, create a 2/2 white Food Knight artifact creature tokens with vigilance.
+
+UZ19 — Abscond the Golden Eggs
+
+UW11 — The Infection Offensive
+rules_text: [i](Any player may attack this battle.The nearest opponent to the left of the attacking player may protect it. When it's defeated, exile it, then cast it transformed.)[/i]
+When this battle enters, target player gets three poison counters. => [i](Any player may attack this battle.The nearest opponent to the left of the attacking player may protect it. When it's defeated, exile it, then cast it transformed.)[/i]
+When this battle enters, target player gets two poison counters.
+
+RG06 — Invasion of Ikoria
+
+RW06 — Ransack The Multiverse
+
+RR06 — Invasion of Bloomburrow
+
+RU06 — Final Exam
+
+RB06 — Heroes of Forgotten Tales
+
+UZ01 — Bibliochef
+
+Fractal Dragon
+
+RR04 — Flavor of Autumn
+
+CA05 — Lollihammer
+
+UA07 — Pericarp Wings
+
+UW04 — Auriok Saucier
+
+CB10 — Shadow Swap
+
+Archetypes
+
+RZ12 — Eriette of Love's Bite
+
+RZ19 — Greta, SweetArrow Avenger
+
+RZ16 — Lorb, Portal Waiter
+
+RZ11 — Jin-Gitaxias, Kitchen Tyrant
+
+RZ15 — Onyx, Lecturer to the Dead
+
+MZ02 — Shadrix Silverquill
+
+MZ04 — Beza, Herald of Spring
+
+MZ08 — Sheoldred, The Devourer
+
+MZ10 — Grumgully, the Bounteous
+
+Types of Battles
+
+MZ05 — Gyruda, Tidal Wave
+
+Rat Rogue
+
+Kogla, Inflamed
+
+MR14 — Mabel, Valley's Champion
+
+Inkling
+
+Myr
+
+RL01 — The Holy Oil Spring
+
+RB01 — Agatha, Cauldron Witch
+
+RL06 — The Stadium Kitchen
+rules_text: This land enters with three iron counters on it.
+{T}, Remove an iron counter from this land: Add one mana of any color. 
+At the beginning of combat on your turn, if there are no iron counters on this land, sacrifice it. Then each player reveals the top card of their library. If the mana value of the card you reveal plus the number of Chefs you control is greater than the highest mana value among cards your opponents revealed, draw three cards. Otherwise, each opponent draws a card. => This land enters with three iron counters on it.
+{T}, Remove an iron counter from this land: Add one mana of any color. 
+At the beginning of combat on your turn, if there are no iron counters on this land, sacrifice it. Then each player reveals the top card of their library. If the mana value of the card you reveal plus the number of Chefs and Food you control is greater than the highest mana value among cards your opponents revealed, draw three cards. Otherwise, each opponent draws a card.
+
+
+VERSION 47 CHANGELOG
+====================
+
+CW10 — Praetor's Glory added.
+UG08 — Vetch Elemental added.
+CZ04 — Oilfang Bonder added.
+CG12 — Devour Whole added.
+RZ04 — Wurmcoil Hydra added.
+CG13 — Survivor's Bond added.
+UR09 — Slay the Beast added.
+UZ11 — Siphon the Infinity Fountain added.
+RB06 — Heroes of Forgotten Tales added.
+Inkling added.
+Myr added.
+RL06 — The Stadium Kitchen added.
+
+CW10 — Preator's Glory removed.
+UG08 —Vetch Elemental removed.
+CZ04 — OilFang Bonder removed.
+CG11 — Devour Whole removed.
+RZ04 — Wormcoil Hydra removed.
+CG13 — Surivor's Bond removed.
+UR09 — Slay The Beast removed.
+UZ11 — Syphon the Infinity Fountain removed.
+RB06 — Heros of Forgotten Tales removed.
+
+UW02 — Porcelain Myr
+rules_text: When Porcelain Myr enters, create a Food token.
+Whenever you gain life, Porcelain Myr gains Toxic 2 until end of turn. [i](Players dealt combat damage by this creature also get two poison counters.)[/i] => When Porcelain Myr enters, create a Food token.
+Whenever you gain life, Porcelain Myr gains toxic 2 until end of turn. [i](Players dealt combat damage by this creature also get two poison counters.)[/i]
+
+UR07 — Heartfire Bolt
+rules_text: Heartfire Bolt deals 3 damage to target permanent.
+Madness {R} [i](If you discard this card, discard it into exile. When you do, cast it for its madness cost or put it into your graveyard.)[/i] => Heartfire Bolt deals 3 damage to target creature or battle.
+Madness {R} [i](If you discard this card, discard it into exile. When you do, cast it for its madness cost or put it into your graveyard.)[/i]
+
+RG04 — Biomewide Migration
+
+UG04 — Dualcat
+
+CR05 — Owl-Eyed Bowman
+
+CB01 — Brackish Fencer
+rules_text: Bargain [i](You may sacrifice an artifact, enchantment, or token as you cast this spell.)[/i]
+If Brackish Fencer was bargained, it enters with a +1/+1 counters on it.
+Menace
+Forage: Put a +1/+1 counter on Brackish Fencer. Activate only once each turn [i](To forage, exile three cards from your graveyard or sacrifice a Food.)[/i] => Bargain [i](You may sacrifice an artifact, enchantment, or token as you cast this spell.)[/i]
+If Brackish Fencer was bargained, it enters with a +1/+1 counter on it.
+Menace
+Forage: Put a +1/+1 counter on Brackish Fencer. Activate only once each turn [i](To forage, exile three cards from your graveyard or sacrifice a Food.)[/i]
+
+CU11 — Check your work!
+rules_text: Jump-start [i](You may cast this card from your graveyard by discarding a card in addition to paying its other costs. Then exile this card.)[/i]
+Choose two target nonland, nontoken permanents controlled by different players. Return them to their owners' hands. => Choose two target nonland, nontoken permanents controlled by different players. Return them to their owners' hands.
+Jump-start [i](You may cast this card from your graveyard by discarding a card in addition to paying its other costs. Then exile this card.)[/i]
+
+UU10 — Calculate A Prophecy
+rules_text: Draw two cards, then exile a card from your hand face down. It becomes foretold. Its foretell cost is its mana cost reduced by {2}.
+[i]Conjecture[/i] — If this card was cast from anywhere other than your hand. the exiled card is plotted instead of foretold. => Draw two cards, then exile a card from your hand face down. It becomes foretold. Its foretell cost is its mana cost reduced by {2}.
+[i]Conjecture[/i] — If this card was cast from anywhere other than your hand, the its foretell cost is {0} instead.
+
+CU09 — Missing Ingredient
+rules_text: Counter target noncreature spell unless its controller pays {1}. If this spell was cast from anywhere other than your hand exile target noncreature spell or ability instead.
+Foretell {U} [i](During your turn, you may pay {2} and exile this card from your hand face down. Cast it on a later turn for its foretell cost.)[/i] => Counter target noncreature spell unless its controller pays {1}. If this spell was cast from anywhere other than your hand, exile target noncreature spell or ability instead.
+Foretell {U} [i](During your turn, you may pay {2} and exile this card from your hand face down. Cast it on a later turn for its foretell cost.)[/i]
+
+CU05 — Professor of Culinary Arts
+rules_text: When Professor enters, Incubate Food 5. [i](Create a Food token with five +1/+1 counters on it and “{2}: Transform this Food.” It transforms into a 0/0 Phyrexian Food artifact creature.)[/i] => When Professor enters, incubate Food 5. [i](Create a Food token with five +1/+1 counters on it and “{2}: Transform this Food.” It transforms into a 0/0 Phyrexian Food artifact creature.)[/i]
+
+UW01 — Hosting Hawk
+rules_text: Flying, Toxic 1 [i](Players dealt combat damage by this creature also get a poison counter.)[/i]
+[i]Corrupted[/i] — As long as an opponent has three or more poison counters, Hosting Hawk has lifelink and vigilance. => Flying, toxic 1 [i](Players dealt combat damage by this creature also get a poison counter.)[/i]
+[i]Corrupted[/i] — As long as an opponent has three or more poison counters, Hosting Hawk has lifelink and vigilance.
+
+CU02 — Arithmetic Frogression
+rules_text: Gift a Scry 2 [i](You may promise an opponent a gift as you cast this spell. If you do, when it enters, they scry 2.”)[/i]
+When Arithmetic Frogression enters, put a +1/+1 counter on target creature. Then if a gift was promised, draw a card then discard a card. => Gift a Scry 2 [i](You may promise an opponent a gift as you cast this spell. If you do, when it enters, they scry 2.)[/i]
+When Arithmetic Frogression enters, put a +1/+1 counter on target creature. Then if the gift was promised, draw a card, then discard a card.
+
+CW02 — Bladed Ambassador
+
+CW03 — Autocatalytic Hare
+
+CW04 — Celestial Crier
+rules_text: Flying 
+When Celestial Crier deals combat damage to a player or battle, create Food token, then scry 1. => Flying 
+When Celestial Crier deals combat damage to a player or battle, create a Food token, then scry 1.
+
+UW03 — Charging Invader
+rules_text: Lifelink 
+Whenever you gain life, scry 2. This ability triggers only once each turn => Lifelink 
+Whenever you gain life, scry 2. This ability triggers only once each turn.
+
+CW05 — Elder Cenobite
+
+CG01 — Hungry Brushwagg
+rules_text: Trample 
+{3}{G}, sacrifice a token: Put three +1/+1 counters on Hungry Brushwagg. => Trample 
+{3}{G}, Sacrifice a Token: Put three +1/+1 counters on Hungry Brushwagg.
+
+CG09 — Indatha Ooze
+rules_text: Modified creatures you control have Toxic 1. [i](Equipment, Auras you control, bonds, mutations, and counters are modifications. Players dealt combat damage by this creature also get a poison counter.)[/i]
+Scavenge {4}{G} [i]({4}{G}, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card's power on target creature. Scavenge only as a sorcery.)[/i]
+Cycling {1} [i]({1}, Discard this card: Draw a card.)[/i] => Modified creatures you control have toxic 1. [i](Equipment, Auras you control, bonds, mutations, and counters are modifications. Players dealt combat damage by this creature also get a poison counter.)[/i]
+Scavenge {4}{G} [i]({4}{G}, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card's power on target creature. Scavenge only as a sorcery.)[/i]
+Cycling {1} [i]({1}, Discard this card: Draw a card.)[/i]
+
+CG04 — Webbonder
+rules_text: Wildbond [i](You may bond this creature with another unbonded nonhuman creature you control when either enters. They remain bonded for as long as you control both of them. Bonded creatures have all other abilities of the creature they are bonded with.)[/i]
+Reach => Wildbond [i](You may bond this creature with another unbonded Non-Human creature you control when either enters. They remain bonded for as long as you control both of them. Bonded creatures have all other abilities of the creature they are bonded with.)[/i]
+Reach
+
+CB06 — The Tooth Faerie
+rules_text: Flying
+Bargain: Put a +1/+1 counter on The Tooth Faerie . Activate only once each turn. [i](To bargain, sacrifice an artifact, enchantment, or token.)[/i] => Flying
+Bargain: Put a +1/+1 counter on The Tooth Faerie. Activate only once each turn. [i](To bargain, sacrifice an artifact, enchantment, or token.)[/i]
+
+CG03 — Symbiotic Shaman
+rules_text: Wildbond [i](You may bond this creature with another unbonded nonhuman creature you control when either enters. They remain bonded for as long as you control both of them. Bonded creatures have all other abilities of the creature they are bonded with.)[/i]
+When this creature deals combat damage to a player, create a Food token. => Wildbond [i](You may bond this creature with another unbonded Non-Human creature you control when either enters. They remain bonded for as long as you control both of them. Bonded creatures have all other abilities of the creature they are bonded with.)[/i]
+Whenever this creature deals combat damage to a player or battle, create a Food token.
+
+CG05 — Beetle-Horned Rhino
+rules_text: Whenever Beetle-Horned Rhino enters, put a +1/+1 counter on another target creature you control.
+Modified creatures you control have trample. [i](Equipment, Auras you control, bonds, mutations, and counters are modifications.)[/i] => When Beetle-Horned Rhino enters, put a +1/+1 counter on another target creature you control.
+Modified creatures you control have trample. [i](Equipment, Auras you control, and counters are modifications.)[/i]
+
+CG10 — Peckish Pinekraken
+rules_text: Devour tokens 1 [i](As this creature enters, you may sacrifice any number of tokenses. This creature enters with that many +1/+1 counters on it.)[/i]
+Peckish Pinekraken can't be blocked by creatures with power 3 or less.
+Forestcycling {2} [i]({2}, Discard this card: Search your library for a Forest card, reveal it, put it into your hand, then shuffle.)[/i] => Devour token 1 [i](As this creature enters, you may sacrifice any number of tokens. This creature enters with that many +1/+1 counters on it.)[/i]
+Peckish Pinekraken can't be blocked by creatures with power 3 or less.
+Forestcycling {2} [i]({2}, Discard this card: Search your library for a Forest card, reveal it, put it into your hand, then shuffle.)[/i]
+
+CR02 — Raging Marten
+rules_text: Gift a Food [i](You may promise an opponent a gift as you cast this spell. If you do, when it enters, they put a +1/+1 counter on a creature they control.)[/i]
+Haste
+When Raging Marten enters, if a gift was promised, it enters with a Battle Cry counter on it. [i](Whenever this creature attacks, each other attacking creature gets +1/+0 until end of turn.)[/i] => Gift a Food [i](You may promise an opponent a gift as you cast this spell. If you do, when it enters, they create a Food token.”)[/i]
+Haste
+When Raging Marten enters, if a gift was promised, it enters with a battle cry counter on it. [i](Whenever this creature attacks, each other attacking creature gets +1/+0 until end of turn.)[/i]
+
+CR04 — Sharp Clawed Scout
+
+UR04 — Seedbed Sentry
+rules_text: Trample
+Seedbed Sentry's power is equal to twice the number of creatures tokens you control. => Trample
+Seedbed Sentry's power is equal to twice the number of creature tokens you control.
+
+CZ03 — Consummate Bladetail
+rules_text: Haste, Double strike
+Creatures you control with base power and toughness 1/1 can't be blocked. => Haste, double strike
+Creatures you control with base power and toughness 1/1 can't be blocked.
+
+UZ10 — Gnaw Bonder
+rules_text: Wildbond [i](You may bond this creature with another unbonded nonhuman creature you control when either enters. They remain bonded for as long as you control both of them. Bonded creatures have all other abilities of the creature they are bonded with.)[/i]
+Foodwalk [i](This creature can't be blocked as long as defending player controls a Food.)[/i] => Wildbond [i](You may bond this creature with another unbonded Non-Human creature you control when either enters. They remain bonded for as long as you control both of them. Bonded creatures have all other abilities of the creature they are bonded with.)[/i]
+Foodwalk [i](This creature can't be blocked as long as defending player controls a Food.)[/i]
+
+UU07 — Extemporized Recipie
+rules_text: X can't be 0. Improvise [i](Your artifacts can help cast this spell. Each artifact you tap after you're done activating mana abilities pays for {1}.)[/i]
+• Surveil X, draw a card, create a Food token.
+• Incubate Food X twice [i](To incubate X, create a Food token with X +1/+1 counters on it and “{2}: Transform this Food.” It transforms into a 0/0 Phyrexian Food artifact creature.)[/i] => Improvise [i](Your artifacts can help cast this spell. Each artifact you tap after you're done activating mana abilities pays for {1}.)[/i]
+Choose one — 
+• Surveil X, draw a card, create a Food token.X can't be 0. 
+• Incubate Food X twice. X can't be 0. [i](To incubate X, create a Food token with X +1/+1 counters on it and “{2}: Transform this Food.” It transforms into a 0/0 Phyrexian Food artifact creature.)[/i]
+
+UB03 — Faerie Assassin
+
+CG11 — Advantageous Adaptation
+rules_text: Choose one:
+• Create a Food token.
+ • Put a +1/+1, vigilance, or reach counter on target creature you control.
+ • Search your library for a basic land card, put it into your hand, then shuffle.
+Cycling {G} [i]({G}, Discard this card: Draw a card.)[/i] => Choose one:
+• Create a Food token.
+• Put a +1/+1, vigilance, or reach counter on target creature you control.
+• Search your library for a basic land card, put it into your hand, then shuffle.
+Cycling {G} [i]({G}, Discard this card: Draw a card.)[/i]
+
+CG06 — Zagoth Snapper
+
+CG08 — Reynard Bonder
+
+CG14 — Thunderous Stomp
+rules_text: Help [i](Other players can pay up to {3} of this spell's cost.)[/i]
+For each opponent, stun up to one target creatures. 
+Draw a card.
+You and each other player who helped pay for this spell may untap a creature they control. => Help [i](Other players can pay up to {3} of this spell's cost.)[/i]
+For each opponent, stun up to one target creature. 
+Draw a card.
+You and each other player who helped pay for this spell may untap a creature they control.
+
+UG01 — Venom Meringue Pie
+
+CR06 — Micro Ecologist
+rules_text: Whenever you discard a card, create a 1/1 green Frog creature token. This ability triggers only once each turn.
+[i]Conjecture[/i] — Whenever you cast a spell from anywhere other than your hand other creatures you control get +2/+0 until end of turn. => Whenever you discard a card, create a 1/1 green Frog creature token. This ability triggers only once each turn.
+[i]Conjecture[/i] — Whenever you cast a spell from anywhere other than your hand, other creatures you control get +2/+0 until end of turn.
+
+CR07 — Burning Oak Duo
+type: Creature — Squirrl Mouse Knight => Creature — Squirrel Mouse Knight
+
+CR13 — Rally the Squirrels
+rules_text: Choose one — 
+• Create three 1/1 green Squirrel Rogue creature tokens. 
+• Exile two card from the top of your library. Until the end of your next turn, you may play those cards. => Choose one — 
+• Create three 1/1 green Squirrel Rogue creature tokens. 
+• Exile two cards from the top of your library. Until the end of your next turn, you may play those cards.
+
+CW06 — Lorehold Paleodietician
+rules_text: Vigilance, Reach
+Whenever Lorehold Paleodietician attacks, Incubate Food 2 [i](Create a Food token with two +1/+1 counters on it and “{2}: Transform this Food.” It transforms into a 0/0 Phyrexian Food artifact creature.)[/i] => Vigilance, Reach
+Whenever Lorehold Paleodietician attacks, incubate Food 2 [i](Create a Food token with two +1/+1 counters on it and “{2}: Transform this Food.” It transforms into a 0/0 Phyrexian Food artifact creature.)[/i]
+
+UU05 — Inspiring Lemma Beans
+rules_text: Affinity for artifacts [i](This spell costs {1} less to cast for each artifact you control.)[/i]
+When Inspiring Lemma Beans enters, if you cast it from your hand, create a Food token, then Discover X where X is the number of artifacts you control. => Affinity for artifacts [i](This spell costs {1} less to cast for each artifact you control.)[/i]
+When Inspiring Lemma Beans enters, if you cast it from your hand, create a Food token, then discover X, where X is the number of artifacts you control.
+
+CU01 — Quandrix Garden Gates
+
+CW14 — Oleaginous Portal
+rules_text: Help [i](Other players can pay up to {3} of this spell's cost.)[/i]
+When Oleaginous Portal enters, create a 2/2 white Food Knight token with vigilance.Then you and each other player who helped pay for it gains 2 life.
+At the beginning of your end step, if you gained 3 or more life this turn, create a 2/2 white Food Knight tokens with vigilance. => Help [i](Other players can pay up to {3} of this spell's cost.)[/i]
+When Oleaginous Portal enters, create a 2/2 white Food Knight artifact creature token with vigilance.Then you and each other player who helped pay for it gains 2 life.
+At the beginning of your end step, if you gained 3 or more life this turn, create a 2/2 white Food Knight artifact creature tokens with vigilance.
+
+CW13 — Open Wide
+
+RL05 — Living Great Tree
+rules_text: Mutate Land {3}{G}{G} [i](You may reveal this card from you had and pay its mutate cost, if you do, put it over or under target non-Human creature you own. They mutate into the creature on top plus all abilities from under it.)[/i]
+As long Living Great Tree is not mutated, it isn't a creature.
+[i]({T}: Add {G}.)[/i] => Mutate Land {3}{G}{G} [i](You may reveal this card from you had and pay its mutate land cost, if you do, put it over or under target non-Human creature you own. They mutate into the creature on top plus all abilities from under it.)[/i]
+As long Living Great Tree is not mutated, it isn't a creature.
+[i]({T}: Add {G}.)[/i]
+special_text: Mutate Land {3}{G}{G} [i](You may reveal this card from you had and pay its mutate cost, if you do, put it over or under target non-Human creature you own. They mutate into the creature on top plus all abilities from under it.)[/i]
+As long Living Great Tree is not mutated, it isn't a creature.
+[i]({T}: Add {G}.)[/i] => Mutate Land {3}{G}{G} [i](You may reveal this card from you had and pay its mutate land cost, if you do, put it over or under target non-Human creature you own. They mutate into the creature on top plus all abilities from under it.)[/i]
+As long Living Great Tree is not mutated, it isn't a creature.
+[i]({T}: Add {G}.)[/i]
+
+UU03 — Paperback Snake
+
+CU12 — Freshman Meal Plan
+rules_text: When Freshman Meal Plan enters, draw a card then discard a card.
+Whenever you discard a card, create a Food token. This ability triggers only once each turn.
+Sacrifice two Food: Create a 0/0 green and blue Fractal creature token and puts a +1/+1 counter on each Fractal you control. Activate only as a sorcery. => When Freshman Meal Plan enters, draw a card, then discard a card.
+Whenever you discard a card, create a Food token. This ability triggers only once each turn.
+Sacrifice two Food: Create a 0/0 green and blue Fractal creature token and then put a +1/+1 counter on each Fractal you control. Activate only as a sorcery.
+
+MW11 — Elesh Norn, Fidei Defensor
+rules_text: Vigilance
+At the beginning of each end step you gain 1 life. If you gained 2 or more life this turn, each opponent gets a poison counter. If you gained 7 or more life this turn, they get 5 poison counters instead. => Vigilance
+At the beginning of each end step, gain 1 life. If you gained 2 or more life this turn, each opponent gets a poison counter. If you gained 7 or more life this turn, they get 5 poison counters instead.
+
+MG15 — Umori, Glue Beast
+rules_text: Companion — Each card in your starting deck is a permanent type. [i](If this card is your chosen companion, you may put it into your hand from outside the game for {3} as a sorcery.)[/i]
+At the beginning of combat each turn, choose a creature you control. Then choose a kind of counter at random among deathtouch, reach, toxic 1, trample, vigilance, and +1/+1. Put a counter of that kind on that creature. => Companion — Each card in your starting deck is a permanent card [i](If this card is your chosen companion, you may put it into your hand from outside the game for {3} as a sorcery.)[/i]
+At the beginning of combat each turn, choose a creature you control. Then choose a kind of counter at random among deathtouch, reach, toxic 1, trample, vigilance, and +1/+1. Put a counter of that kind on that creature.
+
+MU12 — Zimone, Prohpehtic Calculist
+rules_text: When Zimone enters, Discover 2. [i](Exile cards from the top of your library until you exile a nonland card with mana value 2 or less. Cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order.)[/i]
+{2}{T}: Exile a nonland card from your hand face down. You may cast it on a later turn for its mana cost reduced by {2}. Activate this ability only as a sorcery. => When Zimone enters, discover 2. [i](Exile cards from the top of your library until you exile a nonland card with mana value 2 or less. Cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order.)[/i]
+{2},{T}: Exile a nonland card from your hand face down. You may cast it on a later turn for its mana cost reduced by {2}. Activate this ability only as a sorcery.
+
+RL04 — Emberheart Greatsword
+
+RZ01 — Holy Relics Masterclass
+
+RZ03 — Blight Rabbit
+
+RZ06 — Advanced Bravery 101
+
+RZ09 — Esdragot
+
+RZ10 — Find the Magic Acorn
+rules_text: Creatures you control gain Myriad until end of turn. [i](Whenever that creature attacks, for each opponent other than defending player, you may create a token copy of that creature that's tapped and attacking that player or a planeswalker they control. Exile the tokens at end of combat.)[/i] => Creatures you control gain myriad until end of turn. [i](Whenever that creature attacks, for each opponent other than defending player, you may create a token copy of that creature that's tapped and attacking that player or a planeswalker they control. Exile the tokens at end of combat.)[/i]
+
+RW01 — Mondrak, Impassable Horror
+
+RU01 — Larine Arneza, Valedictorian
+
+RU02 — Pensive Professor
+
+RR02 — Calamity Lavabuck
+
+RG03 — Wildcat Bonder
+rules_text: Flash
+Wildbond [i](You may bond this creature with another unbonded nonhuman creature you control when either enters. They remain bonded for as long as you control both of them. Bonded creatures have all other abilities of the creature they are bonded with.)[/i]
+As long as Wildcat Bonder is bonded with another non-human creature, both have double strike. If the other creature is a Cat, both get +3/+3. => Flash
+Wildbond [i](You may bond this creature with another unbonded Non-Human creature you control when either enters. They remain bonded for as long as you control both of them. Bonded creatures have all other abilities of the creature they are bonded with.)[/i]
+As long as this creature is bonded with another creature, both have double strike. If this creature is bonded to a Cat, both creatures get +3/+3.
+
+RG01 — Kogla, the Titan Ape
+
+RB02 — Gumdrop Poisoner
+
+UR03 — Riverbank Paladin
+
+RR03 — Sword from the Pond
+rules_text: When Sword from the Pond enters, create a 1/1 red Mouse Knight creature token, then attach this to it.
+Equipped creature gets +2/+1.
+Whenever equipped creature attacks with at least two other creatures, draw a card.
+Equip {1}{R} => When this artifact enters, create a 1/1 red Mouse Knight creature token, then attach this to it.
+Equipped creature gets +2/+1.
+Whenever equipped creature attacks with at least two other creatures, draw a card.
+Equip {1}{R}
+
+UR06 — Calamity Ember Owl
+
+UG02 — Chevill's Apprentice
+
+UG05 — Ravenous Hyena
+rules_text: Flash 
+Devour tokens 1 [i](As this creature enters, you may sacrifice any number of tokenses. This creature enters with that many +1/+1 counters on it.)[/i]
+Cycling {2}{G}{G} [i]({2}{G}{G}, Discard this card: Draw a card.)[/i]
+When you cycle this card, exile up to one target artifact or enchantment. => Flash 
+Devour token 1 [i](As this creature enters, you may sacrifice any number of tokens. This creature enters with that many +1/+1 counters on it.)[/i]
+Cycling {2}{G}{G} [i]({2}{G}{G}, Discard this card: Draw a card.)[/i]
+When you cycle this card, exile up to one target artifact or enchantment.
+
+UB09 — Graverob
+
+UB05 — Red Riding Hood
+rules_text: Protection from Beasts. [i](This creature can't be blocked, targeted or dealt damage by Beasts.)[/i] => Protection from Beasts [i](This creature can't be blocked, targeted or dealt damage by Beasts.)[/i]
+
+UZ03 — Soul Rodent
+
+UZ04 — Tithe Monster
+
+UZ09 — Itsy Bitey Spider
+
+UR05 — Wiskerbow Archer
+rules_text: Reach
+When Wiskerbow Archer enters you may discard your hand then forage. If you do, draw two cards. [i](To forage, exile three cards from your graveyard or sacrifice a Food.)[/i] => Reach
+When Wiskerbow Archer enters, you may discard your hand, then forage. If you do, draw two cards. [i](To forage, exile three cards from your graveyard or sacrifice a Food.)[/i]
+
+MB13 — Rankle, Trusted Borrower
+rules_text: Flying, First strike, haste
+When Rankle deals combat damage to a player, gain control of target creature that player controls until end of turn. You can't sacrifice it this turn. Put a decayed counter on it and goad it. [i](It can't block. When it attacks, sacrifice it at end of combat. Until your next turn, that creature attacks each combat if able and attacks a player other than you if able.)[/i] => Flying, first strike, haste
+When Rankle deals combat damage to a player, gain control of target creature that player controls until end of turn. You can't sacrifice it this turn. Put a decayed counter on it and goad it. [i](It can't block. When it attacks, sacrifice it at end of combat. Until your next turn, that creature attacks each combat if able and attacks a player other than you if able.)[/i]
+
+UU01 — Axiom Channeler
+
+CZ07 — Strix Bonder
+rules_text: Wildbond [i](You may bond this creature with another unbonded nonhuman creature you control when either enters. They remain bonded for as long as you control both of them. Bonded creatures have all other abilities of the creature they are bonded with.)[/i]
+Increment [i](Whenever you cast a spell, if the amount of mana you spent is greater than this creature's power or toughness, put a +1/+1 counter on this creature.)[/i] => Wildbond [i](You may bond this creature with another unbonded Non-Human creature you control when either enters. They remain bonded for as long as you control both of them. Bonded creatures have all other abilities of the creature they are bonded with.)[/i]
+Increment [i](Whenever you cast a spell, if the amount of mana you spent is greater than this creature's power or toughness, put a +1/+1 counter on this creature.)[/i]
+
+CZ09 —Beanstalk Bonder
+rules_text: Wildbond [i](You may bond this creature with another unbonded nonhuman creature you control when either enters. They remain bonded for as long as you control both of them. Bonded creatures have all other abilities of the creature they are bonded with.)[/i]
+At the beginning of combat on your turn, if this creature is bonded, it gains indestructible until end of turn. => Wildbond [i](You may bond this creature with another unbonded Non-Human creature you control when either enters. They remain bonded for as long as you control both of them. Bonded creatures have all other abilities of the creature they are bonded with.)[/i]
+At the beginning of combat on your turn, if this creature is bonded, it gains indestructible until end of turn.
+
+CZ10 — Exuberant Bonder
+rules_text: Whenever Exuberant Bonder attacks, you may have target non-Human creature you control gain trample and have it's base power and toughness become equal to Exuberant Bonder's power and toughness until end of turn. => Whenever Exuberant Bonder attacks, you may have target non-Human creature you control gain trample and have its base power and toughness become equal to Exuberant Bonder's power and toughness until end of turn.
+
+CB04 — Oilsworn Paladin
+rules_text: Bargain [i](You may sacrifice an artifact, enchantment, or token as you cast this spell.)[/i]
+During your turn Oilsworn Paladin has first strike. 
+When Oilsworn Paladin enters, if it was bargained, you gain 1 life and target opponent gets a poison counter. => Bargain [i](You may sacrifice an artifact, enchantment, or token as you cast this spell.)[/i]
+During your turn, Oilsworn Paladin has first strike. 
+When Oilsworn Paladin enters, if it was bargained, you gain 1 life and target opponent gets a poison counter.
+
+CZ02 — Liturgy Preparer
+
+CA01 — Egg BombBomb
+rules_text: When Egg BombBomb enters, create a Food token and exile target opponent's graveyard.
+{6},{T}, Sacrifice Egg BombBomb: Destroy target nonland permanent. this ability costs {2} less if you've sacrificed another Food this turn. => When Egg BombBomb enters, create a Food token and exile target opponent's graveyard.
+{6},{T}, Sacrifice Egg BombBomb: Destroy target nonland permanent. This ability costs {2} less if you've sacrificed another Food this turn.
+
+UA04 — Eriette's Tempting Apple
+
+CU03 — Quaildratic Formula
+rules_text: Flying
+As long as Quaildratic Formula is tapped, it has Increment. [i](Whenever you cast a spell, if the amount of mana you spent is greater than this creature's power or toughness, put a +1/+1 counter on this creature.)[/i] => Flying
+As long as Quaildratic Formula is tapped, it has increment. [i](Whenever you cast a spell, if the amount of mana you spent is greater than this creature's power or toughness, put a +1/+1 counter on this creature.)[/i]
+
+UU06 — Stress of Finals Week
+rules_text: When Stress enters, draw a card then discard a card.
+Each card you own that isn't on the battlefield has madness. The madness cost is equal to its mana cost.
+Spells you cast from anywhere other than your hand cost {1} less to cast. => When Stress enters, draw a card, then discard a card.
+Each card you own that isn't on the battlefield has madness. The madness cost is equal to its mana cost.
+Spells you cast from anywhere other than your hand cost {1} less to cast.
+
+UW10 — Call to Compleation
+
+UW09 — Punishment Sphere
+
+CR09 — Oilslick Watchfrog
+
+CB12 — Baked into a Pie
+
+UR08 — Return the Flavor
+rules_text: Gift one Food or Gift two Food to different opponents.
+Choose one for each gift promised —
+• Copy target instant spell, sorcery spell, activated ability, or triggered ability. You may choose new targets for the copy.
+• Change the target of target spell or ability with a single target. => Gift a Food to up to two opponents [i](You may promise up to two opponents a gift as you cast this spell. If you do, they each create a Food token before its other effects.”)[/i]
+Choose one for each gift promised —
+• Copy target instant spell, sorcery spell, activated ability, or triggered ability. You may choose new targets for the copy.
+• Change the target of target spell or ability with a single target.
+
+UU09 — Doesn't Count
+
+UA02 — Giant Loaf
+
+UZ02 — Dawn Knight
+
+CZ01 — Biblioplex Caterer
+rules_text: [i]Conjecture[/i] — Whenever you cast a spell from anywhere other than your hand, Incubate Food 3 [i](Create a Food token with three +1/+1 counters on it and “{2}: Transform this Food.” It transforms into a 0/0 Phyrexian Food artifact creature.)[/i] => [i]Conjecture[/i] — Whenever you cast a spell from anywhere other than your hand, incubate Food 3 [i](Create a Food token with three +1/+1 counters on it and “{2}: Transform this Food.” It transforms into a 0/0 Phyrexian Food artifact creature.)[/i]
+
+RZ07 — Quandrix Illusionist
+rules_text: When Quandrix Illusionist enters, create two 0/0 green and blue Fractal creature tokens. Put a +1/+1 counters on each Fractal you control.
+Fractals you control have Ward {1}. => When Quandrix Illusionist enters, create two 0/0 green and blue Fractal creature tokens. Put a +1/+1 counters on each Fractal you control.
+Fractals you control have ward {1}. [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {1}.)[/i]
+
+UB07 — Back for Seconds
+
+RB03 — Little Pig
+rules_text: When this creature dies, create a 3/3 black Boar Citizen creature token with “When this creature dies, create a 6/6 black Boar Warrior creature token with an Indestructible counter and a Defender counter on it and “Whenever this creature is dealt damage, it deals that much damage to target opponent.” “ => When this creature dies, create a 3/3 black Boar Citizen creature token with “When this creature dies, create a 6/6 black Boar Warrior creature token with an indestructible counter and a defender counter on it and “Whenever this creature is dealt damage, it deals that much damage to target opponent.” “
+
+UB04 — Hell's Sous Chef
+
+UZ23 — Nightwatch Blade
+
+UZ06 — Mace The Exam
+rules_text: When Mace The Exam enters 1/1 blue Frog creature token, then attach this to it. 
+[i]Conjecture[/i] — Whenever you cast a spell from anywhere other your hand, make a 1/1 token copy of equipped creature that is a Fractal in addition to its other types.
+Equip {2} => When Mace The Exam enters, create a 1/1 blue Frog creature token, then attach this to it. 
+[i]Conjecture[/i] — Whenever you cast a spell from anywhere other your hand, make a 1/1 token copy of equipped creature that is a Fractal in addition to its other types.
+Equip {2}
+
+UZ24 — Colossal Corruption
+
+UZ25 — Plagiarism
+
+UW06 — Oily Shimmer
+rules_text: Exile target permanent you control, then return it battlefield under your control.
+Rebound [i](If you cast this spell from your hand, exile it as it resolves. At the beginning of your next upkeep, you may cast this card from exile without paying its mana cost.)[/i] => Exile target permanent you control, then return it to the battlefield under your control.
+Rebound [i](If you cast this spell from your hand, exile it as it resolves. At the beginning of your next upkeep, you may cast this card from exile without paying its mana cost.)[/i]
+
+CL01 — Raugrin Lavaflats
+
+CL02 — The Woods at Twilight
+
+CL03 — Department of Environmental Sciences
+
+CL04 — Phyrexian Passage
+
+CL05 — The Valley Market
+
+UZ29 — Back for More
+
+UZ30 — Mythos of Kogla
+rules_text: As an additional cost to cast this spell, pay {2} or behold a Beast [i](Choose a Beast you control or reveal a Beast card from your hand.)[/i]
+Create Kogla, Inflamed, a legendary 7/6 red Ape creature token, with haste, “When Kogla enters, it fights up to one target creature an opponent controls.” and “Kolga attacks each combat if able.”
+Cycling {1} [i]({1}, Discard this card: Draw a card.)[/i] => As an additional cost to cast this spell, pay {2} or behold a Beast [i](Choose a Beast you control or reveal a Beast card from your hand.)[/i]
+Create Kogla, Inflamed, a legendary 7/6 red Ape creature token, with haste. It has “When Kogla enters, it fights up to one target creature an opponent controls.” and “Kolga attacks each combat if able.”
+Cycling {1} [i]({1}, Discard this card: Draw a card.)[/i]
+
+CL06 — Norn's Basilica
+
+CL07 — Biblioplex
+
+CL08 — Witches Hut
+
+CL09 — Oystershroom Lodge
+
+CL10 — Ketria Bosque
+
+UG09 — Snap Up
+rules_text: Choose one:
+• Deal 7 damage to target creature with flying.
+• Target creature you control fights target creature you don't control. If the creature you didn't control was a Fractal or Human, draw a card. => Choose one:
+• Snap Up deals 7 damage to target creature with flying.
+• Target creature you control fights target creature you don't control. If the creature you didn't control was a Fractal or Human, draw a card.
+
+CU08 — Tater Tot Monitor
+rules_text: Affinity for artifacts [i](This spell costs {1} less to cast for each artifact you control.)[/i]
+Flying
+When Tater Tot Monitor enters, draw three cards then discard a card. => Affinity for artifacts [i](This spell costs {1} less to cast for each artifact you control.)[/i]
+Flying
+When Tater Tot Monitor enters, draw three cards, then discard a card.
+
+CA02 — Magic Fruit Stand
+
+CA03 — Cabbatrice
+
+UA08 — Ginger Snaposaurus
+rules_text: Reach, Trample
+Basic landcycling {2} [i]({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)[/i] => Reach, trample
+Basic landcycling {2} [i]({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)[/i]
+
+UA01 — Chef's Knife
+
+UA03 — Triple Berry Patrol
+
+UA05 — Her Royal Meringue
+rules_text: Ward—sacrifice a token. [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player sacrifices a token.)[/i]
+Vigilance
+Other Food creatures you control +1/+1. => Ward—Sacrifice a token. [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player sacrifices a token.)[/i]
+Vigilance
+Other Food creatures you control +1/+1.
+
+UA06 — Toffee Golem
+
+UG07 — Voyaging Reefshell
+
+RZ02 — Duskhunter Bat
+
+RW03 — Chef of Machines
+
+RR01 — Whisker, the Fearless
+rules_text: First strike, menace
+Whenever a 1/1 creature you control enters under your control, double Whisker's power until end of turn. => First strike, menace
+Whenever a 1/1 creature enters under your control, double Whisker's power until end of turn.
+
+UR02 — Agate Instigator
+
+RU03 — Cosmophysicist
+rules_text: Ward—Stun a creature [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player stun a creature.)[/i]
+Flying
+When Cosmophysicist attacks, draw a card. => Ward—Stun an untapped creature [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player stun an untapped creature.)[/i]
+Flying
+When Cosmophysicist attacks, draw a card.
+
+UG06 — Razorback Bonder
+rules_text: Wildbond [i](You may bond this creature with another unbonded nonhuman creature you control when either enters. They remain bonded for as long as you control both of them. Bonded creatures have all other abilities of the creature they are bonded with.)[/i]
+Razorback Bonder can't be blocked by creatures with base power 2 or less. => Wildbond [i](You may bond this creature with another unbonded Non-Human creature you control when either enters. They remain bonded for as long as you control both of them. Bonded creatures have all other abilities of the creature they are bonded with.)[/i]
+This creature can't be blocked by creatures with base power 2 or less.
+
+UB02 — Night Knight
+
+RL02 — Atollpology
+rules_text: [i](Gain the next level as a sorcery to add its ability.)[/i]
+As long as Atollpology is at level 1, it isn't an enchantment.
+[i]({T}: Add {U}.)[/i]
+{1}{U}{U}: Level 2
+When Atollpology becomes level 2, draw two cards then discard two cards.
+{3}{U}{U}: Level 3
+Atollpology gains “{T}: Target instant or sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost.” 
+{2}{U}{R} => [i](Gain the next level as a sorcery to add its ability.)[/i]
+As long as Atollpology is at level 1, it isn't an enchantment.
+[i]({T}: Add {U}.)[/i]
+{1}{U}{U}: Level 2
+When Atollpology becomes level 2, draw two cards, then discard two cards.
+{3}{U}{U}: Level 3
+Atollpology gains “{T}: Target instant or sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost.” 
+{2}{U}{R}
+special_text: [i](Gain the next level as a sorcery to add its ability.)[/i]
+As long as Atollpology is at level 1, it isn't an enchantment.
+[i]({T}: Add {U}.)[/i]
+{1}{U}{U}: Level 2
+When Atollpology becomes level 2, draw two cards then discard two cards.
+{3}{U}{U}: Level 3
+Atollpology gains “{T}: Target instant or sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost.” 
+{2}{U}{R} => [i](Gain the next level as a sorcery to add its ability.)[/i]
+As long as Atollpology is at level 1, it isn't an enchantment.
+[i]({T}: Add {U}.)[/i]
+{1}{U}{U}: Level 2
+When Atollpology becomes level 2, draw two cards, then discard two cards.
+{3}{U}{U}: Level 3
+Atollpology gains “{T}: Target instant or sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost.” 
+{2}{U}{R}
+
+RZ08 — Sand Witch
+
+UB01 — Gingerbread Cabin
+
+UB06 — Dark Lilly Ambushers
+
+UW05 — Mite Overseer
+
+RU05 — Isometric Transformation
+
+RR05 — Topple The Tall
+
+RB05 — Wicked Famine
+rules_text: Choose one:
+• Destroy all creatures
+• Destroy all Food => Choose one:
+• Destroy all creatures.
+• Destroy all Food.
+
+RG05 — Savai Stampede
+
+UB10 — Lord Skitter's Brood
+
+UW08 — Uncork
+
+UZ08 — The Girl Who Cried Ouphe
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)[/i]
+I — Choose a creature type, then create a black 1/1 Human Rogue creature token with menace.
+II, III — Discard a card then draw a card.
+IV — Return target creature card of the chosen type from a graveyard to the battlefield. It gains haste until end of turn. => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)[/i]
+I — Choose a creature type, then create a black 1/1 Human Rogue creature token with menace.
+II, III — Discard a card, then draw a card.
+IV — Return target creature card of the chosen type from a graveyard to the battlefield. It gains haste until end of turn.
+special_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)[/i]
+I — Choose a creature type, then create a black 1/1 Human Rogue creature token with menace.
+II, III — Discard a card then draw a card.
+IV — Return target creature card of the chosen type from a graveyard to the battlefield. It gains haste until end of turn. => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)[/i]
+I — Choose a creature type, then create a black 1/1 Human Rogue creature token with menace.
+II, III — Discard a card, then draw a card.
+IV — Return target creature card of the chosen type from a graveyard to the battlefield. It gains haste until end of turn.
+
+UZ26 — Safety in Numbers
+
+UZ22 — Glistening Rites
+
+CW08 — Phyrexian Health Inspector
+
+UZ28 — Feed the Throng
+rules_text: Kicker— sacrifice one or more Food [i](You may sacrifice one or more Food in addition to any other costs as you cast this spell.)[/i]
+Create X 1/1 black Rat creature token with “This token can't block.” where X is one plus the the number of Food sacrificed. Until end of turn, creatures you control get +2/+0 and gain haste and menace until end of turn. => Kicker— Sacrifice one or more Food [i](You may Sacrifice one or more Food in addition to any other costs as you cast this spell.)[/i]
+Create X 1/1 black Rat creature token with “This token can't block.” where X is one plus the the number of Food sacrificed. Until end of turn, creatures you control get +2/+0 and gain haste and menace until end of turn.
+
+RG02 — River Boa Bonder
+rules_text: Wildbond [i](You may bond this creature with another unbonded nonhuman creature you control when either enters. They remain bonded for as long as you control both of them. Bonded creatures have all other abilities of the creature they are bonded with.)[/i]
+At the beginning of combat on your turn, choose a type from among: Beast, Fractal, Knight, Phyrexian, and Rogue.
+River Boa Bonder has protection from the last chosen type. => Wildbond [i](You may bond this creature with another unbonded Non-Human creature you control when either enters. They remain bonded for as long as you control both of them. Bonded creatures have all other abilities of the creature they are bonded with.)[/i]
+At the beginning of combat on your turn, choose a type from among: Beast, Fractal, Knight, Phyrexian, and Rogue.
+This creature has protection from the last chosen type.
+
+CR16 — Ransack the Emberheart-Oven
+
+RL03 — The Dusk Woods
+
+MZ01 — Yorion, Cloud Coatl
+rules_text: Flying
+Whenever Yorion enters or attacks, exile another target nonland permanent you own. Until the end of your turn you may cast it without paying its mana cost. => Flying
+Whenever Yorion enters or attacks, exile another target nonland permanent you own. Until the end of the turn, you may cast it without paying its mana cost.
+
+RZ18 — Cruelclaw, Leader of the Red Scarves
+
+RZ20 — Kaheera, Monster Paragon
+
+RZ14 — Jirina, Humanity's General
+
+RZ13 — Urabrask, Rebel Praetor
+rules_text: Creatures you control with base power and toughness 1/1 have Toxic 1.
+At the beginning of combat on your turn, put an oil counter on Urabrask, then create a 1/1 white and red Mouse Knight creature token with haste for each oil counter on Urabrask. => Creatures you control with base power and toughness 1/1 have toxic 1.
+At the beginning of combat on your turn, put an oil counter on Urabrask, then create a 1/1 white and red Mouse Knight creature token with haste for each oil counter on Urabrask.
+
+RZ17 — Quandrix, Resonance Maestro
+rules_text: Flying, trample
+The first creature spell you cast each turn has Affinity for Food. [i](This spell costs {1} less to cast for each Food you control.)[/i] => Flying, trample
+The first creature spell you cast each turn has affinity for Food. [i](This spell costs {1} less to cast for each Food you control.)[/i]
+
+MZ03 — Quintorious, Defender of History
+
+MZ06 — Brudiclad, Telchor Engineer
+
+MZ07 — The Golden Goose
+
+MZ09 — Ygra, Eater of Infinity
+
+CR15 — Scuffle of Scurry
+rules_text: [i](Your opponents may attack this battle and any non-attacking player may protect it. When it's defeated, it transformed then you and the victor form an alliance.)[/i]
+When this Trial enters,create a Food token then it deals 3 damage to target player or another target battle.
+Food you control have “{1}, {T}, Sacrifice this token: Discard a card then draw a card,” => [i](Your opponents may attack this battle and any non-attacking player may protect it. When it's defeated, it transformed then you and the victor form an alliance.)[/i]
+When this Trial enters, create a Food token then it deals 3 damage to target player or another target battle.
+Food tokens you control have “{1}, {T}, Sacrifice this token: Discard a card, then draw a card,”
+
+CB15 — Trial of Guile
+
+CB16 — Ransack the Faerie Garden
+
+CG15 — Fight of Might
+rules_text: [i](Your opponents may attack this battle and any non-attacking player may protect it. When it's defeated, it transformed then you and the victor form an alliance.)[/i]
+When this Trial enters, create a Food token then, search your library for a basic land card. Put it onto the battlefield tapped, then shuffle.
+Food tokens you control have “{2}, {T}, Sacrifice this token: Put a +1/+1 and a Trample counter on target creature.” Activate only as a sorcery. => [i](Your opponents may attack this battle and any non-attacking player may protect it. When it's defeated, it transformed then you and the victor form an alliance.)[/i]
+When this Trial enters, create a Food token then, search your library for a basic land card, reveal it, put it into your hand, then shuffle.
+Food tokens you control have “{2}, {T}, Sacrifice this token: Put a +1/+1 and a Trample counter on target creature. Activate only as a sorcery.”
+
+CG16 — Ransack the Ketria Gemgrove
+
+CW16 — Ransack the Fifth Sphere
+
+CU15 — Test of Intellect
+rules_text: [i](Your opponents may attack this battle and any non-attacking player may protect it. When it's defeated, it transformed then you and the victor form an alliance.)[/i]
+When this Trial enters, create a Food token then draw a card.
+Food tokens you control have “{1}, {T}, Sacrifice this token: Target creature gains flying until end of turn.” Activate only as a sorcery. => [i](Your opponents may attack this battle and any non-attacking player may protect it. When it's defeated, it transformed then you and the victor form an alliance.)[/i]
+When this Trial enters, create a Food token, then draw a card.
+Food tokens you control have “{1}, {T}, Sacrifice this token: Target creature gains flying until end of turn.” Activate only as a sorcery.
+
+CU16 — Ransack the Library
+
+UZ12 — Polemics of Apostasy
+
+UZ13 — Guard the Fountainport Parapet
+
+UZ14 — Enter the Hunter Maze
+rules_text: [i](As a Siege enters, choose an opponent to protect it. You and others can attack it. When it's defeated, exile it, then cast it transformed.)[/i]
+When this battle enters, destroy up to one target creature. => [i](As a Siege enters, choose an opponent to protect it. You and others can attack it. When it's defeated, exile it, then cast it transformed.)[/i]
+When this battle enters, destroy up to one target tapped creature.
+
+UZ15 — Beset Your Dreams
+
+UZ16 — Thesis Defense
+
+UZ17 — Traverse The Ketria Great Tree
+
+UZ18 — Bargain with the Faye Court
+rules_text: [i](As a Siege enters, choose an opponent to protect it. You and others can attack it. When it's defeated, exile it, then cast it transformed.)[/i]
+When this Siege enters, you may bargain. When you do, each opponent sacrifices a non-token creature they control at random. [i](To bargain, sacrifice an artifact, enchantment, or token.)[/i] => [i](As a Siege enters, choose an opponent to protect it. You and others can attack it. When it's defeated, exile it, then cast it transformed.)[/i]
+When this Siege enters, you may bargain. When you do, each opponent sacrifices a nontoken creature they control at random. [i](To bargain, sacrifice an artifact, enchantment, or token.)[/i]
+
+UZ19 — Abscond the Golden Eggs
+
+UZ20 — Hunt in the Raugrin Shoals
+
+CU10 — Recursive Research
+rules_text: Draw a card. 
+[i]Conjecture[/i] — If this spell was cast from anywhere other than you hand, surveil 1 then draw a card instead. 
+Flashback {1}{U} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i] => Draw a card. 
+[i]Conjecture[/i] — If this spell was cast from anywhere other than you hand, surveil 1, then draw a card instead. 
+Flashback {1}{U} [i](You may cast this card from your graveyard for its flashback cost. Then exile it.)[/i]
+
+CW15 — Ceremony of Faith
+
+Food
+
+Faerie Rogue
+
+Fish
+
+Fractal Beast
+
+Phyrexian Mite
+
+Mouse Knight
+
+Autocatalytic Hare
+
+Food Knight
+type: Token Creature — Food Knight => Token Artifact Creature — Food Knight
+
+Fractal
+
+Pest
+
+Boar Citizen
+
+Boar Warrior
+
+Gingerbrute
+
+CR03 — Emberheart Mouster
+
+Lizard Elemental
+
+Agate Instigator
+
+Ooze
+
+Cat Beast
+
+Mouse Knight
+
+Elephant Spirit
+
+Phyrexian Wurm
+
+Frog
+
+Otter
+
+Elemental
+
+Human Rogue
+
+Rat
+
+Squirrel
+
+Oilslick Watchfrog
+
+RW04 — White Sundae's Solstice
+
+UR11 — The Valley's Charge
+rules_text: [i](Any player may attack this battle.The nearest opponent to the left of the attacking player may protect it. When it's defeated, exile it, then cast it transformed.)[/i]
+When this battle enters it deals 5 damage to target opponent. => [i](Any player may attack this battle.The nearest opponent to the left of the attacking player may protect it. When it's defeated, exile it, then cast it transformed.)[/i]
+When this battle enters, it deals 5 damage to target opponent.
+
+Food Creature
+
+Incubated Food
+rules_text: {2}, {T}, sacrifice this token: You gain 3 life.
+{0}: Transform this token. => {2}, {T}, Sacrifice this token: You gain 3 life.
+{2}: Transform this token.
+
+UU11 — The March of Knowledge
+rules_text: [i](Any player may attack this battle.The nearest opponent to the left of the attacking player may protect it. When it's defeated, exile it, then cast it transformed.)[/i]
+When this battle enters, target player mills 8 cards. => [i](Any player may attack this battle.The nearest opponent to the left of the attacking player may protect it. When it's defeated, exile it, then cast it transformed.)[/i]
+When this battle enters, target player mills eight cards.
+
+UG11 — The Horned Stampede
+
+UW11 — The Infection Offensive
+
+UB11 — The Confection Confliction
+
+RG06 — Invasion of Ikoria
+
+RW06 — Ransack The Multiverse
+
+RR06 — Invasion of Bloomburrow
+rules_text: [i](As a Siege enters, choose an opponent to protect it. You and others can attack it. When it's defeated, exile it, then cast it transformed.)[/i]
+When this Siege enters, it deals two times X damage to up to two target creatures or players. => [i](As a Siege enters, choose an opponent to protect it. You and others can attack it. When it's defeated, exile it, then cast it transformed.)[/i]
+When this Siege enters, it deals twice X damage to up to two target creatures or players.
+
+RU06 — Final Exam
+rules_text: [i](Your opponents may attack this battle and any non-attacking player may protect it. When it's defeated, it transformed then you and the victor form an alliance.)[/i]
+When this Trial enters, stun up to two times X target creatures.
+Whenever one or more creatures you control deal combat damage to one or more players, Discover Y where Y is the total amount of combat damage dealt to players this turn. => [i](Your opponents may attack this battle and any non-attacking player may protect it. When it's defeated, it transformed then you and the victor form an alliance.)[/i]
+When this Trial enters, stun up to two times X target creatures.
+Whenever one or more creatures you control deal combat damage to one or more players, discover Y where Y is the total amount of combat damage dealt to players this turn.
+
+UZ01 — Bibliochef
+rules_text: Flying
+When Bibliochef enters, put two +1/+1 counters on to each Food you control. Then transform all non-creature Food tokens you control into 0/0 Phyrexian Artifact creatures. => Flying
+When Bibliochef enters, put two +1/+1 counters on to each Food you control. Then transform all noncreature Food you control into 0/0 Phyrexian Food artifact creatures.
+
+Fractal Dragon
+
+RR04 — Flavor of Autumn
+
+CA05 — Lollihammer
+
+UA07 — Pericarp Wings
+
+UW04 — Auriok Saucier
+
+CB10 — Shadow Swap
+
+Archetypes
+rules_text: {W}{U}: Incubate and Stockpile Food
+
+{W}{B}: Life Gain
+
+{R}{W}: Mites and Mice go-wide
+
+{G}{W}: Toxic Beatdown
+
+{U}{B}: Adventure [/i][i]Conjecture[/i] Control
+[i]
+{U}{R}: Token Madness
+
+{G}{U}: Fractals and Counters
+
+{B}{R}: The AristocRATs
+
+{B}{G}: Haggle Re-animator
+
+{R}{G}: Monsters big and small => {W}{U}: Stockpile and Incubate Food
+
+{W}{B}: Life Gain
+
+{R}{W}: Mites and Mice go-wide
+
+{G}{W}: Toxic Beatdown
+
+{U}{B}: Adventure [/i][i]Conjecture[/i] Control
+[i]
+{U}{R}: Token Madness
+
+{G}{U}: Fractals and Counters
+
+{B}{R}: The AristocRATs
+
+{B}{G}: Haggle Re-animator
+
+{R}{G}: Monsters big and small
+
+RZ12 — Eriette of Love's Bite
+
+RZ19 — Greta, SweetArrow Avenger
+
+RZ16 — Lorb, Portal Waiter
+rules_text: Foodwalk [i](This creature can't be blocked as long as defending player controls a Food.)[/i]
+Whenever Lorb deals combat damage to an opponent, draw a card, discard a card, then exile a non-creature card from your graveyard and put a splash counter on it.
+You may play lands and cast spells from among cards you own in exile with splash counters on them. => Foodwalk [i](This creature can't be blocked as long as defending player controls a Food.)[/i]
+Whenever Lorb deals combat damage to an opponent, draw a card, discard a card, then exile a noncreature card from your graveyard and put a splash counter on it.
+You may play lands and cast spells from among cards you own in exile with splash counters on them.
+
+RZ11 — Jin-Gitaxias, Kitchen Tyrant
+rules_text: Phyrexian creatures you control have vigilance. 
+Whenever an opponent casts a spell, they choose one that hasn't been chosen yet this turn — 
+• Counter that spell
+• You draw a card
+• You Incubate Food 3 [i](Create a Food token with three +1/+1 counters on it and “{2}: Transform this Food.” It transforms into a 0/0 Phyrexian Food artifact creature.)[/i] => Phyrexian creatures you control have vigilance. 
+Whenever an opponent casts a spell, they choose one that hasn't been chosen yet this turn — 
+• Counter that spell.
+• You draw a card.
+• You incubate Food 3. [i](Create a Food token with three +1/+1 counters on it and “{2}: Transform this Food.” It transforms into a 0/0 Phyrexian Food artifact creature.)[/i]
+
+RZ15 — Onyx, Lecturer to the Dead
+
+MZ02 — Shadrix Silverquill
+
+MZ04 — Beza, Herald of Spring
+rules_text: When Beza enters, you may put a land card from your hand onto the battlefield tapped. Then draw a card for each opponent who has more cards in hand than you. => When Beza enters, you may put a land card from your hand onto the battlefield tapped. Then, draw a card for each opponent who has more cards in hand than you.
+
+MZ08 — Sheoldred, The Devourer
+
+MZ10 — Grumgully, the Bounteous
+
+Types of Battles
+
+MZ05 — Gyruda, Tidal Wave
+rules_text: When Gyruda enters, exile up to two target non-land permanents with even mana values. You may cast those cards for as long as they remain exiled, and mana of any type can be spent to cast them.
+[i]Conjecture[/i] — Whenever you cast a spell with an even mana value from anywhere other than your hand, copy it. => When Gyruda enters, exile up to two target nonland permanents with even mana values. You may cast those cards for as long as they remain exiled, and mana of any type can be spent to cast them.
+[i]Conjecture[/i] — Whenever you cast a spell with an even mana value from anywhere other than your hand, copy it.
+
+Rat Rogue
+
+Kogla, Inflamed
+
+MR14 — Mabel, Valley's Champion
+rules_text: Double strike, battle cry [i](Whenever this creature attacks, each other attacking creature gets +1/+0 until end of turn.)[/i]
+Whenever you expend 4, you may discard a card. If you do, creatures you control gain first strike and trample until end of turn. [i](You expend 4 as you spend your fourth total mana to cast spells during a turn.)[/i] => Double strike
+Battle cry [i](Whenever this creature attacks, each other attacking creature gets +1/+0 until end of turn.)[/i]
+Whenever you expend 4, you may discard a card. If you do, creatures you control gain first strike and trample until end of turn. [i](You expend 4 as you spend your fourth total mana to cast spells during a turn.)[/i]
+
+RL01 — The Holy Oil Spring
+rules_text: [i]Corrupted[/i] — Unless an opponent has three or more poison counters, The Holy Oil Spring isn't an enchantment.
+[i]({T}: Add {W}. )[/i]
+If The Holy Oil Spring is an enchantment, creatures you control have Toxic 1. [i](Players dealt combat damage by that creature also get a poison counter.)[/i] => [i]Corrupted[/i] — Unless an opponent has three or more poison counters, The Holy Oil Spring isn't an enchantment.
+[i]({T}: Add {W}. )[/i]
+If The Holy Oil Spring is an enchantment, creatures you control have toxic 1. [i](Players dealt combat damage by that creature also get a poison counter.)[/i]
+
+RB01 — Agatha, Cauldron Witch
+rules_text: {T}, Sacrifice a token: For each opponent, choose a creature they control. For each creature choose and apply a different effect: 
+• [i]Love — [/i]Goad them.
+• [i]Sleep [/i]— Stun them.
+• [i]Transform [/i]— Until your next turn they lose all abilities and become a 0/1 green Salamander. => {T}, Sacrifice a token: For each opponent, choose a creature they control. For each creature choose one: 
+• [i]Love — [/i]Goad them.
+• [i]Sleep [/i]— Stun them.
+• [i]Transform [/i]— Until your next turn they lose all abilities and become a 0/1 green Salamander.
+
+
+VERSION 46 CHANGELOG
 ====================
 
 
