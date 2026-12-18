@@ -89,7 +89,7 @@
 			}
 		},
 		{
-			"name": "Singing Whales",
+			"name": "Singing Whale",
 			"rarity": "uncommon",
 			"mana_cost": "{6}{U}",
 			"type": "Creature — Whale",
@@ -144,9 +144,9 @@
 			}
 		},
 		{
-			"name": "Blessing to the Faithful",
+			"name": "Blessings to the Faithful",
 			"rarity": "rare",
-			"mana_cost": "{3}{W}{W}",
+			"mana_cost": "{2}{W}{W}",
 			"type": "Instant",
 			"collector_number": "1",
 			"rating": 4,
@@ -168,7 +168,7 @@
 		{
 			"name": "Curse of the Haunted Piano",
 			"rarity": "uncommon",
-			"mana_cost": "{4}{B}{B}",
+			"mana_cost": "{3}{B}{B}",
 			"type": "Enchantment — Aura Curse",
 			"collector_number": "13",
 			"rating": 3,
@@ -190,7 +190,7 @@
 		{
 			"name": "Mourner's Memory",
 			"rarity": "common",
-			"mana_cost": "{B}{B}{B}",
+			"mana_cost": "{1}{B}{B}",
 			"type": "Enchantment",
 			"collector_number": "17",
 			"rating": 2,
@@ -212,7 +212,7 @@
 		{
 			"name": "Dirge Demon",
 			"rarity": "uncommon",
-			"mana_cost": "{8}{B}{B}",
+			"mana_cost": "{9}{B}{B}{B}",
 			"type": "Creature — Demon Bard",
 			"collector_number": "14",
 			"rating": 3,
@@ -519,11 +519,11 @@
 		},
 		{
 			"name": "Dragonwing Amplitheater",
-			"rarity": "common",
+			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land",
 			"collector_number": "45",
-			"rating": 2,
+			"rating": 3,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/47.png"
 			}
@@ -577,7 +577,7 @@
 [rare(1)]
 	2 Limelight Disciple
 	2 Polly, Plundering Songbird
-	2 Blessing to the Faithful
+	2 Blessings to the Faithful
 	2 Hero's Ballad
 	2 Songborn Muse
 	1 Cleff, Serpent of Sound
@@ -585,7 +585,7 @@
 	4 Utter Silence
 	4 Play Your Heart Out
 	4 Rhythm of the Waves
-	4 Singing Whales
+	4 Singing Whale
 	4 Whisper Trap
 	4 Sound of Peace
 	4 Curse of the Haunted Piano
@@ -603,6 +603,7 @@
 	4 Automaton Conductor
 	4 Steal Your Voice
 	4 Five String Axe
+	4 Dragonwing Amplitheater
 [common(6)]
 	8 Siren's Melody
 	8 Chantey Zombie
@@ -621,7 +622,6 @@
 	8 Nature's Inspiration
 	8 Lullaby
 	8 Prismatic Harp
-	8 Dragonwing Amplitheater
 [common | masterpiece(1)]
 	8 Siren's Melody
 	8 Chantey Zombie
@@ -640,7 +640,6 @@
 	8 Nature's Inspiration
 	8 Lullaby
 	8 Prismatic Harp
-	8 Dragonwing Amplitheater
 [foil(1)]
 	6 Utter Silence
 	2 Limelight Disciple
@@ -650,12 +649,12 @@
 	12 Croak-a-ditty Hopper
 	6 Rhythm of the Waves
 	2 Polly, Plundering Songbird
-	6 Singing Whales
+	6 Singing Whale
 	12 Silent Angel
 	6 Whisper Trap
 	12 Wordless Chant
 	6 Sound of Peace
-	2 Blessing to the Faithful
+	2 Blessings to the Faithful
 	12 Hymn Giver
 	6 Curse of the Haunted Piano
 	12 Sell Out
@@ -686,7 +685,7 @@
 	6 Steal Your Voice
 	1 Cleff, Serpent of Sound
 	6 Five String Axe
-	12 Dragonwing Amplitheater
+	6 Dragonwing Amplitheater
 [wildcard(1)]
 	15 Utter Silence
 	7 Limelight Disciple
@@ -696,12 +695,12 @@
 	6 Croak-a-ditty Hopper
 	15 Rhythm of the Waves
 	7 Polly, Plundering Songbird
-	15 Singing Whales
+	15 Singing Whale
 	6 Silent Angel
 	15 Whisper Trap
 	6 Wordless Chant
 	15 Sound of Peace
-	7 Blessing to the Faithful
+	7 Blessings to the Faithful
 	6 Hymn Giver
 	15 Curse of the Haunted Piano
 	6 Sell Out
@@ -732,4 +731,4 @@
 	15 Steal Your Voice
 	4 Cleff, Serpent of Sound
 	15 Five String Axe
-	6 Dragonwing Amplitheater
+	15 Dragonwing Amplitheater

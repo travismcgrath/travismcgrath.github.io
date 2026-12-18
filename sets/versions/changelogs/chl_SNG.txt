@@ -1,4 +1,41 @@
-﻿VERSION 1 CHANGELOG
+﻿VERSION 2 CHANGELOG
+====================
+
+Singing Whale added.
+Blessings to the Faithful added.
+
+Singing Whales removed.
+Blessing to the Faithful removed.
+
+Curse of the Haunted Piano
+cost: {4}{B}{B} => {3}{B}{B}
+rules_text: Enchant player
+At the beginning of enchanted players upkeep, reveal cards from the top of their library until they reveal a nonland card. They cast that card and pay life equal to its mana value rather than pay its mana cost. Put the rest on the bottom of your library in a random order.
+Madness {1}{B}{B} [i](If you discard this card, discard it into exile. When you do, cast it for its madness cost or put it into your graveyard.)[/i] => Enchant player
+At the beginning of enchanted players upkeep, reveal cards from the top of their library until they reveal a nonland card. They cast that card and pay life equal to its mana value rather than pay its mana cost. Put the rest on the bottom of your library in a random order.
+
+Mourner's Memory
+cost: {B}{B}{B} => {1}{B}{B}
+rules_text: At the beginning of your upkeep, you may pay 5 life. If you do, put target creature card from a graveyard onto the battlefield under your control. It is a Skeleton in addition to its other types and it gains decayed and finality. [i](It can't block. When it attacks, sacrifice it at end of combat. If a creature with finality would die, exile it instead.)[/i] => At the beginning of your upkeep, you may pay 3 life. If you do, put target creature card from a graveyard onto the battlefield under your control. It is a Skeleton in addition to its other types and it gains decayed and finality. [i](It can't block. When it attacks, sacrifice it at end of combat. If a creature with finality would die, exile it instead.)[/i]
+
+Dirge Demon
+cost: {8}{B}{B} => {9}{B}{B}{B}
+
+Moving Violinist
+rules_text: Exalted [i](Whenever a creature you control attacks alone, that creature gets +1/+1 until end of turn.)[/i]
+{3}{R}, {T}: Gain control of target creature an opponent controls until end of turn. Untap that creature. It gains haste until end of turn. => Exalted [i](Whenever a creature you control attacks alone, that creature gets +1/+1 until end of turn.)[/i]
+{3}{R}{R}, {T}: Gain control of target creature an opponent controls until end of turn. Untap that creature. It gains haste until end of turn.
+
+Dragonwing Amplitheater
+rules_text: {T}: Add {C}.
+{1}, {T}, Tap an untapped Song you control: Add two mana of different colors. => {T}: Add {C}.
+{5}, {T}: Create a tapped Song token. [i](It's an enchantment with “{T}, Sacrifice this enchantment: Target permanent card in your graveyard gains resonance until end of turn. Its resonance cost is equal to its mana cost. “)[/i]
+Tap two untapped Songs you control: Add two mana of different colors.
+
+Whale
+
+
+VERSION 1 CHANGELOG
 ====================
 
 First version published.

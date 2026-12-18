@@ -3,9 +3,9 @@
 	<sets>
 		<set>
 			<name>SNG</name>
-			<longname>Song</longname>
+			<longname>Song of Magic</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-03</releasedate>
+			<releasedate>2026-12-04</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -153,8 +153,8 @@ Whenever one or more tokens your opponents control enter, for each of them, crea
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Singing Whales</name>
-			<text>When Singing Whales enters, create a 4/4 blue Whale creature token with vigilance. If it entered from the graveyard create a 8/8 blue Elder Whale creature token with trample instead.
+			<name>Singing Whale</name>
+			<text>When Singing Whale enters, create a 4/4 blue Whale creature token with vigilance. If it entered from the graveyard create a 8/8 blue Elder Whale creature token with trample instead.
 Resonance {8}{U}{U} (You may cast this card from your graveyard for its resonance cost. You may tap a creature you control to reduce that cost by {X}, where X is its power. If you cast it, it enters with a finality counter on it.)</text>
 			<set rarity="uncommon" picurl="https://travismcgrath.github.io/sets/SNG-files/img/8.png" num="11">SNG</set>
 			<prop>
@@ -240,7 +240,7 @@ Prevent all damage that would be dealt to you and creatures you control this tur
 			<tablerow>3</tablerow>
 		</card>
 		<card>
-			<name>Blessing to the Faithful</name>
+			<name>Blessings to the Faithful</name>
 			<text>Cast only during combat and only if you are being attacked by creatures with total power greater than your life total.
 You gain 5 life. Take an extra turn after this one.</text>
 			<set rarity="rare" picurl="https://travismcgrath.github.io/sets/SNG-files/img/13.png" num="1">SNG</set>
@@ -249,8 +249,8 @@ You gain 5 life. Take an extra turn after this one.</text>
 				<side>front</side>
 				<type>Instant</type>
 				<maintype>Instant</maintype>
-				<manacost>3WW</manacost>
-				<cmc>5</cmc>
+				<manacost>2WW</manacost>
+				<cmc>4</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
 			</prop>
@@ -277,16 +277,15 @@ When Hymn Giver enters, put a +1/+1 counter on another target creature you contr
 		<card>
 			<name>Curse of the Haunted Piano</name>
 			<text>Enchant player
-At the beginning of enchanted players upkeep, reveal cards from the top of their library until they reveal a nonland card. They cast that card and pay life equal to its mana value rather than pay its mana cost. Put the rest on the bottom of your library in a random order.
-Madness {1}{B}{B} (If you discard this card, discard it into exile. When you do, cast it for its madness cost or put it into your graveyard.)</text>
+At the beginning of enchanted players upkeep, reveal cards from the top of their library until they reveal a nonland card. They cast that card and pay life equal to its mana value rather than pay its mana cost. Put the rest on the bottom of your library in a random order.</text>
 			<set rarity="uncommon" picurl="https://travismcgrath.github.io/sets/SNG-files/img/15.png" num="13">SNG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Enchantment — Aura Curse</type>
 				<maintype>Enchantment</maintype>
-				<manacost>4BB</manacost>
-				<cmc>6</cmc>
+				<manacost>3BB</manacost>
+				<cmc>5</cmc>
 				<colors>B</colors>
 				<coloridentity>B</coloridentity>
 			</prop>
@@ -311,14 +310,14 @@ Sacrifice a creature. If you do, create a tapped Song token. (It&apos;s an encha
 		</card>
 		<card>
 			<name>Mourner&apos;s Memory</name>
-			<text>At the beginning of your upkeep, you may pay 5 life. If you do, put target creature card from a graveyard onto the battlefield under your control. It is a Skeleton in addition to its other types and it gains decayed and finality. (It can&apos;t block. When it attacks, sacrifice it at end of combat. If a creature with finality would die, exile it instead.)</text>
+			<text>At the beginning of your upkeep, you may pay 3 life. If you do, put target creature card from a graveyard onto the battlefield under your control. It is a Skeleton in addition to its other types and it gains decayed and finality. (It can&apos;t block. When it attacks, sacrifice it at end of combat. If a creature with finality would die, exile it instead.)</text>
 			<set rarity="common" picurl="https://travismcgrath.github.io/sets/SNG-files/img/17.png" num="17">SNG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Enchantment</type>
 				<maintype>Enchantment</maintype>
-				<manacost>BBB</manacost>
+				<manacost>1BB</manacost>
 				<cmc>3</cmc>
 				<colors>B</colors>
 				<coloridentity>B</coloridentity>
@@ -354,8 +353,8 @@ When Dirge Demon enters, each opponent sacrifices two creatures.</text>
 				<side>front</side>
 				<type>Creature — Demon Bard</type>
 				<maintype>Creature</maintype>
-				<manacost>8BB</manacost>
-				<cmc>10</cmc>
+				<manacost>9BBB</manacost>
+				<cmc>12</cmc>
 				<colors>B</colors>
 				<coloridentity>B</coloridentity>
 				<pt>7/7</pt>
@@ -419,7 +418,7 @@ When Orcish Troubadour enters, goad target creature an opponent controls. (Until
 		<card>
 			<name>Moving Violinist</name>
 			<text>Exalted (Whenever a creature you control attacks alone, that creature gets +1/+1 until end of turn.)
-{3}{R}, {T}: Gain control of target creature an opponent controls until end of turn. Untap that creature. It gains haste until end of turn.</text>
+{3}{R}{R}, {T}: Gain control of target creature an opponent controls until end of turn. Untap that creature. It gains haste until end of turn.</text>
 			<set rarity="uncommon" picurl="https://travismcgrath.github.io/sets/SNG-files/img/23.png" num="21">SNG</set>
 			<prop>
 				<layout>normal</layout>
@@ -837,8 +836,9 @@ Equip {2}</text>
 		<card>
 			<name>Dragonwing Amplitheater</name>
 			<text>{T}: Add {C}.
-{1}, {T}, Tap an untapped Song you control: Add two mana of different colors.</text>
-			<set rarity="common" picurl="https://travismcgrath.github.io/sets/SNG-files/img/47.png" num="45">SNG</set>
+{5}, {T}: Create a tapped Song token. (It&apos;s an enchantment with &quot;{T}, Sacrifice this enchantment: Target permanent card in your graveyard gains resonance until end of turn. Its resonance cost is equal to its mana cost. &quot;)
+Tap two untapped Songs you control: Add two mana of different colors.</text>
+			<set rarity="uncommon" picurl="https://travismcgrath.github.io/sets/SNG-files/img/47.png" num="45">SNG</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
