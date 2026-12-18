@@ -1,4 +1,456 @@
-﻿VERSION 2 CHANGELOG
+﻿VERSION 3 CHANGELOG
+====================
+
+RZ11 — Utter Silence added.
+RB01 — Limelight Disciple added.
+CU03 — Siren's Melody added.
+UZ12 — Play Your Heart Out added.
+CU01 — Chantey Zombie added.
+RZ07 — Croak-a-ditty Hopper added.
+UU02 — Rhythm of the Waves added.
+RU01 — Polly, Plundering Songbird added.
+UU01 — Singing Whale added.
+CW02 — Silent Angel added.
+UW01 — Whisper Trap added.
+CW03 — Wordless Chant added.
+UW02 — Sound of Peace added.
+RW01 — Blessings to the Faithful added.
+CW01 — Hymn Giver added.
+UB02 — Curse of the Haunted Piano added.
+CB02 — Sell Out added.
+CB03 — Mourner's Memory added.
+CB01 — Hell Diva added.
+UB01 — Dirge Demon added.
+CR02 — Strike a Chord added.
+CR03 — Thrilling Crescendo added.
+CR01 — added.
+UZ03 — added.
+RR01 — Hero's Ballad added.
+UZ10 — Dual Melody Samurai added.
+CG04 — Poet Guardian added.
+CG02 — Explorer's Serenade added.
+UG03 — Nature's Inspiration added.
+UG02 — Preposterous Limerick added.
+UG01 — Earwurm added.
+RG01 — Songborn Muse added.
+UZ13 — Drummers' March added.
+UZ14 — Silent Flight added.
+UZ05 — Voice of the Depths added.
+CU02 — Lullaby added.
+UZ07 — Vedalken Critic added.
+UZ20 — Sounds of Autumn added.
+UZ19 — Hoot of the Horned Owl added.
+UA02 — Automaton Conductor added.
+CA01 — Prismatic Harp added.
+RZ18 — Steal Your Voice added.
+MZ21 — Cleff, Serpent of Sound added.
+UA01 — Five String Axe added.
+UL31 — Dragonwing Amplitheater added.
+Limerick Full Rules Text added.
+UR03 — added.
+CG03 — Awaken the Artist added.
+UZ06 — added.
+CZ08 — Raving Youth added.
+CZ07 — added.
+CL07 — added.
+CL06 — added.
+CL30 — added.
+CL10 — added.
+UZ04 — added.
+RZ04 — added.
+CB05 — added.
+UB04 — added.
+RB03 — XXX, Queen of the Punks added.
+CZ11 — added.
+CL12 — The Melodic Way added.
+UZ02 — added.
+RG04 — added.
+CW05 — added.
+CA02 — added.
+CZ03 — The Royal Brass added.
+RB02 — added.
+UZ09 — added.
+RZ18 — Blow Your Mind added.
+CL19 — added.
+RG03 — Moonlight Fiddler added.
+UU04 — added.
+CZ02 — Challenge Death added.
+CZ12 — added.
+CZ09 — WereGrowl added.
+UZ15 — Drowned Balad added.
+CL44 — added.
+CA14 — Feel the Music added.
+CL14 — added.
+CG01 — Whisker Whistler added.
+CZ18 — added.
+UB05 — added.
+CZ13 — added.
+RW02 — added.
+UR04 — added.
+CL08 — added.
+MR01 — Chandra, Inferno Impresario added.
+RZ03 — Roar of Victory added.
+CL20 — added.
+RZ02 — added.
+CG06 — added.
+UZ18 — Tormenting Tango added.
+MG01 — Nissa, Forest Laureate added.
+CW04 — Laconic Owl added.
+MB01 — Liliana, Necro Prima Donna added.
+MU01 — Araumi, Undertow Artist added.
+MW01 — Avacyn, Cursemute Harmonist added.
+UA09 — Decipher Sheet Music added.
+UG06 — added.
+UG04 — Sour Note added.
+RG02 — Lotus Constricter added.
+UL17 — Orca Island added.
+CZ17 — March of Crustaceans added.
+CL16 — added.
+CL18 — added.
+CL11 — added.
+CL17 — added.
+CL13 — added.
+CL15 — added.
+CB04 — added.
+CU04 — added.
+UL26 — added.
+UR01 — Dragon Dance added.
+UR02 — Phoenix Summoning added.
+UZ01 — Songbird's Libretto added.
+CG05 — Cost of Hubris added.
+UB07 — Bloody Duet added.
+UZ16 — added.
+CZ19 — added.
+UZ17 — Song of Ancestry added.
+RZ27 — Song of Creation added.
+UL11 — added.
+UG05 — Elven Festival added.
+RR04 — Pyrodancer added.
+CR05 — Find Your Voice added.
+UW03 — Stop added.
+UU03 — Refrain added.
+MZ13 — Captive Audience added.
+UW04 — All That Resonates added.
+UW05 — added.
+UW06 — added.
+UW07 — added.
+UW08 — added.
+UW09 — added.
+UW10 — added.
+RW03 — added.
+RW04 — added.
+RW05 — added.
+RW06 — added.
+RW07 — added.
+CW07 — added.
+CW09 — added.
+CW08 — added.
+CW10 — added.
+CW11 — added.
+CW12 — added.
+CW13 — added.
+CW06 — added.
+UL25 — added.
+CL21 — added.
+CL24 — added.
+CL28 — added.
+CL09 — added.
+CL33 — added.
+CL22 — added.
+CL25 — added.
+CL27 — added.
+CL31 — added.
+CL34 — added.
+CL23 — added.
+CL26 — added.
+CL29 — added.
+CL32 — added.
+CL35 — added.
+CL36 — added.
+CL39 — added.
+CL38 — added.
+CL37 — added.
+CL40 — added.
+CL41 — added.
+CL42 — added.
+CL43 — added.
+CL45 — added.
+UU05 — added.
+UU06 — added.
+UU07 — added.
+UU08 — added.
+UU09 — added.
+UU10 — added.
+CU05 — added.
+CU06 — added.
+CU07 — added.
+CU08 — added.
+CU09 — added.
+CU10 — added.
+CU11 — added.
+CU12 — added.
+CU13 — added.
+CR06 — Whirling Dwarvish added.
+CR04 — added.
+CR07 — added.
+CR08 — added.
+CR09 — added.
+CR10 — added.
+CR11 — added.
+CR12 — added.
+CR13 — added.
+CB06 — Mushroom Cap Dancer added.
+CB07 — added.
+CB08 — added.
+CB09 — added.
+CB10 — added.
+CB11 — added.
+CB12 — added.
+CB13 — added.
+CG11 — added.
+CG08 — added.
+CG07 — added.
+CG09 — added.
+CG12 — added.
+CG10 — added.
+CG13 — added.
+CZ01 — added.
+CZ04 — added.
+CZ14 — added.
+CZ05 — added.
+CZ06 — added.
+CZ15 — added.
+UZ08 — added.
+CZ16 — Crowd Surf added.
+CZ10 — added.
+CZ20 — added.
+CA11 — added.
+CA12 — added.
+CA15 — added.
+CA13 — added.
+CA18 — added.
+CA17 — added.
+CA16 — added.
+CA20 — added.
+CA19 — added.
+CA03 — added.
+CA04 — added.
+CA05 — added.
+CA07 — added.
+CA06 — added.
+CA10 — added.
+CA08 — added.
+CA09 — added.
+UG07 — added.
+UG08 — added.
+UG09 — added.
+UG10 — added.
+UR05 — added.
+UR07 — added.
+UR06 — added.
+UR08 — added.
+UR10 — added.
+UR09 — added.
+UB03 — added.
+UB09 — added.
+UB08 — added.
+UB06 — added.
+UB10 — added.
+UA06 — added.
+UA03 — Over-Eager Poser added.
+UA04 — added.
+UA07 — added.
+UA08 — added.
+UA10 — added.
+UA05 — added.
+UZ21 — added.
+RZ24 — added.
+RZ25 — added.
+UZ26 — The Dancing Dead added.
+RZ28 — added.
+RZ29 — added.
+RZ30 — added.
+RU03 — added.
+RU02 — added.
+RU04 — added.
+RU05 — added.
+RU07 — added.
+RU06 — added.
+RR03 — added.
+RR02 — added.
+RR05 — added.
+RR06 — added.
+RR07 — added.
+RG05 — added.
+RG06 — added.
+RG07 — added.
+RB04 — added.
+RB05 — added.
+RB06 — added.
+RB07 — added.
+MZ06 — added.
+MZ08 — added.
+MZ07 — added.
+MZ09 — added.
+MZ10 — added.
+MZ11 — added.
+MZ12 — added.
+MZ14 — added.
+MZ15 — added.
+MA01 — added.
+RZ21 — added.
+RZ22 — added.
+RZ23 — added.
+RZ26 — added.
+UZ27 — added.
+UZ28 — added.
+UZ29 — added.
+UZ30 — added.
+RZ01 — added.
+RZ15 — added.
+RZ06 — added.
+RZ09 — added.
+RZ10 — Moving Mountain added.
+UZ11 — Tense Crackling added.
+RZ12 — added.
+RZ13 — added.
+RZ14 — Wishflower Dryad added.
+RZ05 — added.
+RZ16 — added.
+RZ17 — added.
+RZ19 — added.
+RZ20 — added.
+RA01 — added.
+RA02 — added.
+RA03 — added.
+RA04 — added.
+RA05 — added.
+RA06 — added.
+RA07 — added.
+RA08 — added.
+RA10 — added.
+RA09 — added.
+UL30 — added.
+UL22 — added.
+UL28 — added.
+UL29 — added.
+UL21 — added.
+UL23 — added.
+UL24 — added.
+UL27 — added.
+UL32 — added.
+UL33 — added.
+UL34 — added.
+UL35 — added.
+UL12 — added.
+UL13 — added.
+UL14 — added.
+UL15 — added.
+UL16 — added.
+UL18 — added.
+UL19 — added.
+UL20 — added.
+UL01 — added.
+UL02 — added.
+UL03 — added.
+UL04 — added.
+UL05 — added.
+UL06 — added.
+UL07 — added.
+UL08 — added.
+UL09 — added.
+UL10 — added.
+RL21 — added.
+UZ22 — added.
+UZ23 — added.
+UZ24 — added.
+UZ25 — added.
+RL22 — added.
+RL23 — added.
+RL24 — added.
+RL25 — added.
+RL26 — added.
+RL27 — added.
+RL28 — added.
+RL29 — added.
+RL30 — added.
+RL11 — added.
+RL12 — added.
+RL14 — added.
+RL13 — added.
+RL15 — added.
+RL16 — added.
+RL17 — added.
+RL18 — added.
+RL19 — added.
+RL20 — added.
+RL31 — added.
+RL32 — added.
+RL33 — added.
+RL34 — added.
+RL35 — added.
+RL01 — added.
+RL02 — added.
+RL03 — added.
+RL04 — added.
+RL05 — added.
+RL06 — added.
+RL07 — added.
+RL08 — added.
+RL09 — added.
+RL10 — added.
+
+Utter Silence removed.
+Limelight Disciple removed.
+Siren's Melody removed.
+Play Your Heart Out removed.
+Chantey Zombie removed.
+Croak-a-ditty Hopper removed.
+Rhythm of the Waves removed.
+Polly, Plundering Songbird removed.
+Singing Whale removed.
+Silent Angel removed.
+Whisper Trap removed.
+Wordless Chant removed.
+Sound of Peace removed.
+Blessings to the Faithful removed.
+Hymn Giver removed.
+Curse of the Haunted Piano removed.
+Sell Out removed.
+Mourner's Memory removed.
+Hell Diva removed.
+Dirge Demon removed.
+Strike a Chord removed.
+Thrilling Crescendo removed.
+Orcish Troubadour removed.
+Moving Violinist removed.
+Hero's Ballad removed.
+Dual Melody Samurai removed.
+Poet Guardian removed.
+Explorer's Serenade removed.
+Nature's Inspiration removed.
+Preposterous Limerick removed.
+Earwurm removed.
+Songborn Muse removed.
+Drummers' March removed.
+Silent Flight removed.
+Voice of the Depths removed.
+Lullaby removed.
+Vedalken Critic removed.
+Sounds of Autumn removed.
+Hoot of the Horned Owl removed.
+Automaton Conductor removed.
+Prismatic Harp removed.
+Steal Your Voice removed.
+Cleff, Serpent of Sound removed.
+Five String Axe removed.
+Dragonwing Amplitheater removed.
+
+Song
+rules_text: {T}, Sacrifice this enchantment: Target non-land permanent card in your graveyard gains resonance until end of turn. Its resonance cost is equal to its mana cost. [i](You may cast this card from your graveyard for its resonance cost. You may tap a creature you control to reduce that cost by {X}, where X is its power. If you cast it, it enters with a finality counter on it.)[/i] => {T}, Sacrifice this enchantment: Target nonland permanent card in your graveyard gains resonance until end of turn. Its resonance cost is equal to its mana cost. Activate this ability only as a sorcery. [i](You may cast this card from your graveyard for its resonance cost. You may tap a creature you control to reduce that cost by {X}, where X is its power. If you cast it, it enters with a finality counter on it.)[/i]
+
+
+VERSION 2 CHANGELOG
 ====================
 
 Singing Whale added.

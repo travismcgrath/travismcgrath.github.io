@@ -1,4 +1,129 @@
-﻿VERSION 48 CHANGELOG
+﻿VERSION 49 CHANGELOG
+====================
+
+CR16 — Mabel's Rise added.
+RL03 — Rankle's Greatest Trick added.
+CR15 — Campfire Companions added.
+CB15 — Sweet Associates added.
+CB16 — Rankle's Reveal added.
+CG15 — Kindred Packmates added.
+CG16 — Umori Snaps Back added.
+CW15 — The Porcelain Legion added.
+CW16 — Mother's Retribution added.
+CU15 — Collaborative Scholars added.
+CU16 — Zimone Gets Even added.
+UZ11 — All They Can Eat added.
+UZ12 — Sibyls in Rapture added.
+UZ13 — Ember Festival Revelry added.
+UZ14 — Prey to Apex of the Swarm added.
+UZ15 — Sleep Study added.
+UZ16 — Prismari Flourish added.
+UZ17 —Wild Flock of Abundance added.
+UZ18 — Dice & Daggers added.
+UZ19 — Collect on Promises added.
+UZ20 — Mutative Advantage added.
+UR11 — Firestorm Cheetah added.
+Phyrexian Food added.
+UU11 — Graduate Cryptologist added.
+UG11 — Thornwood Crasher added.
+UW11 — Cankerbreath Dragon added.
+UB11 — Gluttonfeeder added.
+RG06 — Zilortha, Apex of Ikoria added.
+RW06 — Activate the Sleepers added.
+RR06 — Rho Rho, Macetail Venteran added.
+RU06 — Co-Authors added.
+RB06 — Decadent Retellings added.
+
+
+UZ05 — Book Thief
+rules_text: [i]Conjecture[/i] — This creature can't be blocked if you've cast a spell from anywhere other than your hand this turn. 
+When Book Thief deals combat damage to a player, draw a card. => Sneak {UB} [i](You may cast this spell for {UB} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)[/i]
+[i]Conjecture[/i] — This creature can't be blocked if you've cast a spell from anywhere other than your hand this turn.
+When Book Thief deals combat damage to a player, draw a card.
+pt: 2/3 => 1/3
+
+CG14 — Biomewide Migration
+rules_text: Help [i](Other players can pay up to {3} of this spell's cost.)[/i]
+Choose up to three target creatures you control. Each other player who helped cast this spell may choose a creature they control. Those creatures explore. [i](Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on that creature, then put the card back or put it into your graveyard.)[/i]
+Draw a card for each modified creature you control with power 4 or greater. [i](Equipment, Auras you control, and counters are modifications.)[/i] => Help [i](Other players can pay up to {3} of this spell's cost.)[/i]
+Choose up to three target creatures you control. Each other player who helped cast this spell may choose a creature they control. Those creatures explore. [i](Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on that creature, then put the card back or put it into your graveyard.)[/i]
+Draw a card for each modified creature you control with power 4 or greater. [i](Equipment, Auras you control, bonds, mutations, and counters are modifications.)[/i]
+
+MW11 — Elesh Norn, Fidei Defensor
+
+CR16 — Ransack the Emberheart-Oven
+
+RL03 — The Dusk Woods
+
+CR15 — Scuffle of Scurry
+
+CB15 — Trial of Guile
+
+CB16 — Ransack the Faerie Garden
+
+CG15 — Fight of Might
+
+CG16 — Ransack the Ketria Gemgrove
+
+CW16 — Ransack the Fifth Sphere
+
+CU15 — Test of Intellect
+
+CU16 — Ransack the Library
+
+UZ11 — Siphon the Infinity Fountain
+
+UZ12 — Polemics of Apostasy
+
+UZ13 — Guard the Fountainport Parapet
+
+UZ14 — Enter the Hunter Maze
+
+UZ15 — Beset Your Dreams
+
+UZ16 — Thesis Defense
+
+UZ17 — Traverse The Ketria Great Tree
+
+UZ18 — Bargain with the Faye Court
+
+UZ19 — Abscond the Golden Eggs
+
+UZ20 — Hunt in the Raugrin Shoals
+
+CW15 — Ceremony of Faith
+
+UR11 — The Valley's Charge
+
+Incubated Food
+
+UU11 — The March of Knowledge
+
+UG11 — The Horned Stampede
+
+UW11 — The Infection Offensive
+
+UB11 — The Confection Confliction
+
+RG06 — Invasion of Ikoria
+
+RW06 — Ransack The Multiverse
+
+RR06 — Invasion of Bloomburrow
+
+RU06 — Final Exam
+
+RB06 — Heroes of Forgotten Tales
+
+MZ08 — Sheoldred, The Devourer
+rules_text: Menace
+When Sheoldred enters, each opponent sacrifices a nonartifact creature and makes a Food token.
+Whenever an opponent gains life, put that many +1/+1 counters on Sheoldred. => Menace
+Whenever a player gains life, put that many +1/+1 counters on Sheoldred.
+When Sheoldred dies, she deals damage equal to its power to any target.
+
+
+VERSION 48 CHANGELOG
 ====================
 
 RG04 — Monster Within added.

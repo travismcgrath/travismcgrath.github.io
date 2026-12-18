@@ -1,473 +1,473 @@
 ﻿[CustomCards]
 	[
 		{
-			"name": "Utter Silence",
-			"rarity": "uncommon",
+			"name": "RZ11 — Utter Silence",
+			"rarity": "rare",
 			"mana_cost": "{1}{W}{U}{U}",
 			"type": "Instant",
-			"collector_number": "39",
-			"rating": 3,
+			"collector_number": "217",
+			"rating": 4,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/0.png"
 			}
 		},
 		{
-			"name": "Limelight Disciple",
+			"name": "RB01 — Limelight Disciple",
 			"rarity": "rare",
 			"mana_cost": "{3}{B}",
 			"type": "Creature — Tiefling Cleric",
-			"collector_number": "16",
+			"collector_number": "98",
 			"rating": 4,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/1.png"
 			}
 		},
 		{
-			"name": "Siren's Melody",
+			"name": "CU03 — Siren's Melody",
 			"rarity": "common",
 			"mana_cost": "{2}{U}",
 			"type": "Enchantment — Aura Curse",
-			"collector_number": "12",
+			"collector_number": "55",
 			"rating": 2,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/2.png"
 			}
 		},
 		{
-			"name": "Play Your Heart Out",
+			"name": "UZ12 — Play Your Heart Out",
 			"rarity": "uncommon",
 			"mana_cost": "{W}{B}",
 			"type": "Sorcery",
-			"collector_number": "35",
+			"collector_number": "249",
 			"rating": 3,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/3.png"
 			}
 		},
 		{
-			"name": "Chantey Zombie",
+			"name": "CU01 — Chantey Zombie",
 			"rarity": "common",
 			"mana_cost": "{1}{U}",
 			"type": "Creature — Zombie Pirate",
-			"collector_number": "7",
+			"collector_number": "53",
 			"rating": 2,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/4.png"
 			}
 		},
 		{
-			"name": "Croak-a-ditty Hopper",
-			"rarity": "common",
-			"mana_cost": "{1}{U}{R}",
+			"name": "RZ07 — Croak-a-ditty Hopper",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}{U}",
 			"type": "Creature — Frog Bard",
-			"collector_number": "32",
-			"rating": 2,
+			"collector_number": "214",
+			"rating": 4,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/5.png"
 			}
 		},
 		{
-			"name": "Rhythm of the Waves",
+			"name": "UU02 — Rhythm of the Waves",
 			"rarity": "uncommon",
 			"mana_cost": "{2}{U}",
 			"type": "Enchantment",
-			"collector_number": "10",
+			"collector_number": "75",
 			"rating": 3,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/6.png"
 			}
 		},
 		{
-			"name": "Polly, Plundering Songbird",
+			"name": "RU01 — Polly, Plundering Songbird",
 			"rarity": "rare",
 			"mana_cost": "{2}{U}",
 			"type": "Legendary Creature — Bird Pirate",
-			"collector_number": "9",
+			"collector_number": "67",
 			"rating": 4,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/7.png"
 			}
 		},
 		{
-			"name": "Singing Whale",
+			"name": "UU01 — Singing Whale",
 			"rarity": "uncommon",
 			"mana_cost": "{6}{U}",
 			"type": "Creature — Whale",
-			"collector_number": "11",
+			"collector_number": "74",
 			"rating": 3,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/8.png"
 			}
 		},
 		{
-			"name": "Silent Angel",
+			"name": "CW02 — Silent Angel",
 			"rarity": "common",
 			"mana_cost": "{3}{W}{W}",
 			"type": "Creature — Angle",
-			"collector_number": "3",
+			"collector_number": "23",
 			"rating": 2,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/9.png"
 			}
 		},
 		{
-			"name": "Whisper Trap",
+			"name": "UW01 — Whisper Trap",
 			"rarity": "uncommon",
 			"mana_cost": "{W}",
 			"type": "Enchantment",
-			"collector_number": "5",
+			"collector_number": "43",
 			"rating": 3,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/10.png"
 			}
 		},
 		{
-			"name": "Wordless Chant",
+			"name": "CW03 — Wordless Chant",
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
 			"type": "Sorcery",
-			"collector_number": "6",
+			"collector_number": "24",
 			"rating": 2,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/11.png"
 			}
 		},
 		{
-			"name": "Sound of Peace",
+			"name": "UW02 — Sound of Peace",
 			"rarity": "uncommon",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
-			"collector_number": "4",
+			"collector_number": "44",
 			"rating": 3,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/12.png"
 			}
 		},
 		{
-			"name": "Blessings to the Faithful",
+			"name": "RW01 — Blessings to the Faithful",
 			"rarity": "rare",
 			"mana_cost": "{2}{W}{W}",
 			"type": "Instant",
-			"collector_number": "1",
+			"collector_number": "36",
 			"rating": 4,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/13.png"
 			}
 		},
 		{
-			"name": "Hymn Giver",
+			"name": "CW01 — Hymn Giver",
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
 			"type": "Creature — Human Cleric",
-			"collector_number": "2",
+			"collector_number": "22",
 			"rating": 2,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/14.png"
 			}
 		},
 		{
-			"name": "Curse of the Haunted Piano",
+			"name": "UB02 — Curse of the Haunted Piano",
 			"rarity": "uncommon",
 			"mana_cost": "{3}{B}{B}",
 			"type": "Enchantment — Aura Curse",
-			"collector_number": "13",
+			"collector_number": "106",
 			"rating": 3,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/15.png"
 			}
 		},
 		{
-			"name": "Sell Out",
+			"name": "CB02 — Sell Out",
 			"rarity": "common",
 			"mana_cost": "{1}{B}",
 			"type": "Sorcery",
-			"collector_number": "18",
+			"collector_number": "85",
 			"rating": 2,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/16.png"
 			}
 		},
 		{
-			"name": "Mourner's Memory",
+			"name": "CB03 — Mourner's Memory",
 			"rarity": "common",
 			"mana_cost": "{1}{B}{B}",
 			"type": "Enchantment",
-			"collector_number": "17",
+			"collector_number": "86",
 			"rating": 2,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/17.png"
 			}
 		},
 		{
-			"name": "Hell Diva",
+			"name": "CB01 — Hell Diva",
 			"rarity": "common",
 			"mana_cost": "{1}{B}",
 			"type": "Creature — Tiefling Bard",
-			"collector_number": "15",
+			"collector_number": "84",
 			"rating": 2,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/18.png"
 			}
 		},
 		{
-			"name": "Dirge Demon",
+			"name": "UB01 — Dirge Demon",
 			"rarity": "uncommon",
 			"mana_cost": "{9}{B}{B}{B}",
 			"type": "Creature — Demon Bard",
-			"collector_number": "14",
+			"collector_number": "105",
 			"rating": 3,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/19.png"
 			}
 		},
 		{
-			"name": "Strike a Chord",
+			"name": "CR02 — Strike a Chord",
 			"rarity": "common",
 			"mana_cost": "{R}",
-			"type": "Sorcery",
-			"collector_number": "23",
+			"type": "Sorcery — Lesson",
+			"collector_number": "116",
 			"rating": 2,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/20.png"
 			}
 		},
 		{
-			"name": "Thrilling Crescendo",
+			"name": "CR03 — Thrilling Crescendo",
 			"rarity": "common",
 			"mana_cost": "{1}{R}",
 			"type": "Sorcery",
-			"collector_number": "24",
+			"collector_number": "117",
 			"rating": 2,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/21.png"
 			}
 		},
 		{
-			"name": "Orcish Troubadour",
+			"name": "CR01 —",
 			"rarity": "common",
 			"mana_cost": "{4}{R}",
-			"type": "Creature — Orc Bard",
-			"collector_number": "22",
+			"type": "Creature",
+			"collector_number": "115",
 			"rating": 2,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/22.png"
 			}
 		},
 		{
-			"name": "Moving Violinist",
+			"name": "UZ03 —",
 			"rarity": "uncommon",
-			"mana_cost": "{2}{R}",
+			"mana_cost": "{1}{R}{W}",
 			"type": "Creature — Human Bard",
-			"collector_number": "21",
+			"collector_number": "240",
 			"rating": 3,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/23.png"
 			}
 		},
 		{
-			"name": "Hero's Ballad",
+			"name": "RR01 — Hero's Ballad",
 			"rarity": "rare",
 			"mana_cost": "{2}{R}{R}",
 			"type": "Sorcery",
-			"collector_number": "20",
+			"collector_number": "129",
 			"rating": 4,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/24.png"
 			}
 		},
 		{
-			"name": "Dual Melody Samurai",
+			"name": "UZ10 — Dual Melody Samurai",
 			"rarity": "uncommon",
-			"mana_cost": "{1}{R}",
+			"mana_cost": "{R}{G}",
 			"type": "Creature — Samurai",
-			"collector_number": "19",
+			"collector_number": "247",
 			"rating": 3,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/25.png"
 			}
 		},
 		{
-			"name": "Poet Guardian",
+			"name": "CG04 — Poet Guardian",
 			"rarity": "common",
 			"mana_cost": "{4}{G}",
 			"type": "Enchantment Creature — Shapeshifter",
-			"collector_number": "28",
+			"collector_number": "149",
 			"rating": 2,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/26.png"
 			}
 		},
 		{
-			"name": "Explorer's Serenade",
+			"name": "CG02 — Explorer's Serenade",
 			"rarity": "common",
 			"mana_cost": "{1}{G}",
 			"type": "Sorcery",
-			"collector_number": "26",
+			"collector_number": "147",
 			"rating": 2,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/27.png"
 			}
 		},
 		{
-			"name": "Nature's Inspiration",
-			"rarity": "common",
+			"name": "UG03 — Nature's Inspiration",
+			"rarity": "uncommon",
 			"mana_cost": "{1}{G}",
 			"type": "Sorcery",
-			"collector_number": "27",
-			"rating": 2,
+			"collector_number": "169",
+			"rating": 3,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/28.png"
 			}
 		},
 		{
-			"name": "Preposterous Limerick",
+			"name": "UG02 — Preposterous Limerick",
 			"rarity": "uncommon",
 			"mana_cost": "{G}",
 			"type": "Enchantment",
-			"collector_number": "29",
+			"collector_number": "168",
 			"rating": 3,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/29.png"
 			}
 		},
 		{
-			"name": "Earwurm",
+			"name": "UG01 — Earwurm",
 			"rarity": "uncommon",
 			"mana_cost": "{6}{G}",
 			"type": "Enchantment Creature — Wurm",
-			"collector_number": "25",
+			"collector_number": "167",
 			"rating": 3,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/30.png"
 			}
 		},
 		{
-			"name": "Songborn Muse",
+			"name": "RG01 — Songborn Muse",
 			"rarity": "rare",
 			"mana_cost": "{2}{G}{G}",
 			"type": "Creature — Spirit",
-			"collector_number": "30",
+			"collector_number": "160",
 			"rating": 4,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/31.png"
 			}
 		},
 		{
-			"name": "Drummers' March",
+			"name": "UZ13 — Drummers' March",
 			"rarity": "uncommon",
 			"mana_cost": "{2}{R}{W}",
 			"type": "Sorcery",
-			"collector_number": "33",
+			"collector_number": "250",
 			"rating": 3,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/32.png"
 			}
 		},
 		{
-			"name": "Silent Flight",
+			"name": "UZ14 — Silent Flight",
 			"rarity": "uncommon",
 			"mana_cost": "{1}{G}{W}",
 			"type": "Instant",
-			"collector_number": "36",
+			"collector_number": "251",
 			"rating": 3,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/33.png"
 			}
 		},
 		{
-			"name": "Voice of the Depths",
+			"name": "UZ05 — Voice of the Depths",
 			"rarity": "uncommon",
 			"mana_cost": "{6}{U}{B}",
 			"type": "Creature — Merfolk Horror",
-			"collector_number": "41",
+			"collector_number": "242",
 			"rating": 3,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/34.png"
 			}
 		},
 		{
-			"name": "Lullaby",
+			"name": "CU02 — Lullaby",
 			"rarity": "common",
-			"mana_cost": "{1}{U}{U}",
-			"type": "Sorcery",
-			"collector_number": "8",
+			"mana_cost": "{2}{U}",
+			"type": "Sorcery — Lesson",
+			"collector_number": "54",
 			"rating": 2,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/35.png"
 			}
 		},
 		{
-			"name": "Vedalken Critic",
+			"name": "UZ07 — Vedalken Critic",
 			"rarity": "uncommon",
 			"mana_cost": "{2}{G}{U}",
 			"type": "Creature — Vedalken Druid",
-			"collector_number": "40",
+			"collector_number": "244",
 			"rating": 3,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/36.png"
 			}
 		},
 		{
-			"name": "Sounds of Autumn",
+			"name": "UZ20 — Sounds of Autumn",
 			"rarity": "uncommon",
 			"mana_cost": "{2}{R}{G}",
 			"type": "Sorcery",
-			"collector_number": "37",
+			"collector_number": "257",
 			"rating": 3,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/37.png"
 			}
 		},
 		{
-			"name": "Hoot of the Horned Owl",
+			"name": "UZ19 — Hoot of the Horned Owl",
 			"rarity": "uncommon",
 			"mana_cost": "{4}{B}{G}",
 			"type": "Enchantment — Aura",
-			"collector_number": "34",
+			"collector_number": "256",
 			"rating": 3,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/38.png"
 			}
 		},
 		{
-			"name": "Automaton Conductor",
+			"name": "UA02 — Automaton Conductor",
 			"rarity": "uncommon",
-			"mana_cost": "{5}",
+			"mana_cost": "{4}",
 			"type": "Artifact Creature — Construct",
-			"collector_number": "42",
+			"collector_number": "284",
 			"rating": 3,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/39.png"
 			}
 		},
 		{
-			"name": "Prismatic Harp",
+			"name": "CA01 — Prismatic Harp",
 			"rarity": "common",
 			"mana_cost": "{3}",
 			"type": "Artifact",
-			"collector_number": "44",
+			"collector_number": "268",
 			"rating": 2,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/40.png"
 			}
 		},
 		{
-			"name": "Steal Your Voice",
-			"rarity": "uncommon",
+			"name": "RZ18 — Steal Your Voice",
+			"rarity": "rare",
 			"mana_cost": "{3}{B}{R}",
 			"type": "Sorcery",
-			"collector_number": "38",
-			"rating": 3,
+			"collector_number": "225",
+			"rating": 4,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/41.png"
 			}
 		},
 		{
-			"name": "Cleff, Serpent of Sound",
+			"name": "MZ21 — Cleff, Serpent of Sound",
 			"rarity": "mythic",
 			"mana_cost": "{2/W}{2/U}{2/B}{2/R}{2/G}",
-			"type": "Legendary Creature — Dragon Elder",
-			"collector_number": "31",
+			"type": "Legendary Creature — Elder Dragon",
+			"collector_number": "207",
 			"rating": 5,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/42.png"
@@ -475,11 +475,11 @@
 		},
 		{
 			"name": "Song",
-			"rarity": "common",
+			"rarity": "special",
 			"mana_cost": "",
 			"type": "Token Enchantment — Song",
-			"collector_number": "7",
-			"rating": 2,
+			"collector_number": "8",
+			"rating": 1,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/43.png"
 			}
@@ -489,7 +489,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Token Creature — Solider",
-			"collector_number": "5",
+			"collector_number": "6",
 			"rating": 3,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/44.png"
@@ -500,29 +500,29 @@
 			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Token Creature — Solider",
-			"collector_number": "6",
+			"collector_number": "7",
 			"rating": 3,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/45.png"
 			}
 		},
 		{
-			"name": "Five String Axe",
+			"name": "UA01 — Five String Axe",
 			"rarity": "uncommon",
 			"mana_cost": "{2}",
 			"type": "Artifact — Equipment",
-			"collector_number": "43",
+			"collector_number": "283",
 			"rating": 3,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/46.png"
 			}
 		},
 		{
-			"name": "Dragonwing Amplitheater",
+			"name": "UL31 — Dragonwing Amplitheater",
 			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "45",
+			"collector_number": "428",
 			"rating": 3,
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/47.png"
@@ -571,164 +571,5616 @@
 			"image_uris": {
 				"en": "https://travismcgrath.github.io/sets/SNG-files/img/51.png"
 			}
+		},
+		{
+			"name": "Limerick Full Rules Text",
+			"rarity": "uncommon",
+			"mana_cost": "{G}",
+			"type": "Token Enchantment",
+			"collector_number": "5",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/52.png"
+			}
+		},
+		{
+			"name": "UR03 —",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Human Bard",
+			"collector_number": "138",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/53.png"
+			}
+		},
+		{
+			"name": "CG03 — Awaken the Artist",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "",
+			"collector_number": "148",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/54.png"
+			}
+		},
+		{
+			"name": "UZ06 —",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{R}",
+			"type": "Creature",
+			"collector_number": "243",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/55.png"
+			}
+		},
+		{
+			"name": "CZ08 — Raving Youth",
+			"rarity": "common",
+			"mana_cost": "{B}{R}",
+			"type": "Creature — Human Berserker",
+			"collector_number": "184",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/56.png"
+			}
+		},
+		{
+			"name": "CZ07 —",
+			"rarity": "common",
+			"mana_cost": "{G}{U}",
+			"type": "",
+			"collector_number": "183",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/57.png"
+			}
+		},
+		{
+			"name": "CL03 — Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "303",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/58.png"
+			}
+		},
+		{
+			"name": "CL03 — Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "308",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/59.png"
+			}
+		},
+		{
+			"name": "CL03 — Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "304",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/60.png"
+			}
+		},
+		{
+			"name": "CL03 — Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "305",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/61.png"
+			}
+		},
+		{
+			"name": "CL03 — Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "302",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/62.png"
+			}
+		},
+		{
+			"name": "CL03 — Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "306",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/63.png"
+			}
+		},
+		{
+			"name": "CL03 — Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "307",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/64.png"
+			}
+		},
+		{
+			"name": "CL01 — Plains",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Plains",
+			"collector_number": "294",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/65.png"
+			}
+		},
+		{
+			"name": "CL01 — Plains",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Plains",
+			"collector_number": "292",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/66.png"
+			}
+		},
+		{
+			"name": "CL01 — Plains",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Plains",
+			"collector_number": "293",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/67.png"
+			}
+		},
+		{
+			"name": "CL01 — Plains",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Plains",
+			"collector_number": "288",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/68.png"
+			}
+		},
+		{
+			"name": "CL01 — Plains",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Plains",
+			"collector_number": "289",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/69.png"
+			}
+		},
+		{
+			"name": "CL01 — Plains",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Plains",
+			"collector_number": "290",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/70.png"
+			}
+		},
+		{
+			"name": "CL01 — Plains",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Plains",
+			"collector_number": "291",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/71.png"
+			}
+		},
+		{
+			"name": "CL02 — Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "300",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/72.png"
+			}
+		},
+		{
+			"name": "CL02 — Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "301",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/73.png"
+			}
+		},
+		{
+			"name": "CL02 — Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "299",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/74.png"
+			}
+		},
+		{
+			"name": "CL02 — Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "298",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/75.png"
+			}
+		},
+		{
+			"name": "CL02 — Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "297",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/76.png"
+			}
+		},
+		{
+			"name": "CL02 — Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "296",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/77.png"
+			}
+		},
+		{
+			"name": "CL02 — Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "295",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/78.png"
+			}
+		},
+		{
+			"name": "CL04 — Mountain",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Mountain",
+			"collector_number": "315",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/79.png"
+			}
+		},
+		{
+			"name": "CL04 — Mountain",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Mountain",
+			"collector_number": "312",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/80.png"
+			}
+		},
+		{
+			"name": "CL04 — Mountain",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Mountain",
+			"collector_number": "309",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/81.png"
+			}
+		},
+		{
+			"name": "CL04 — Mountain",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Mountain",
+			"collector_number": "310",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/82.png"
+			}
+		},
+		{
+			"name": "CL04 — Mountain",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Mountain",
+			"collector_number": "314",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/83.png"
+			}
+		},
+		{
+			"name": "CL04 — Mountain",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Mountain",
+			"collector_number": "313",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/84.png"
+			}
+		},
+		{
+			"name": "CL04 — Mountain",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Mountain",
+			"collector_number": "311",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/85.png"
+			}
+		},
+		{
+			"name": "CL05 — Forest",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Forest",
+			"collector_number": "322",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/86.png"
+			}
+		},
+		{
+			"name": "CL05 — Forest",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Forest",
+			"collector_number": "316",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/87.png"
+			}
+		},
+		{
+			"name": "CL05 — Forest",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Forest",
+			"collector_number": "317",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/88.png"
+			}
+		},
+		{
+			"name": "CL05 — Forest",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Forest",
+			"collector_number": "318",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/89.png"
+			}
+		},
+		{
+			"name": "CL05 — Forest",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Forest",
+			"collector_number": "321",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/90.png"
+			}
+		},
+		{
+			"name": "CL05 — Forest",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Forest",
+			"collector_number": "320",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/91.png"
+			}
+		},
+		{
+			"name": "CL05 — Forest",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Forest",
+			"collector_number": "319",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/92.png"
+			}
+		},
+		{
+			"name": "CL07 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Enchantment Land",
+			"collector_number": "324",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/93.png"
+			}
+		},
+		{
+			"name": "CL06 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Enchantment Land",
+			"collector_number": "323",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/94.png"
+			}
+		},
+		{
+			"name": "CL30 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "347",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/95.png"
+			}
+		},
+		{
+			"name": "CL10 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Enchantment Land",
+			"collector_number": "327",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/96.png"
+			}
+		},
+		{
+			"name": "UZ04 —",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{W}",
+			"type": "Creature — Elf Cleric",
+			"collector_number": "241",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/97.png"
+			}
+		},
+		{
+			"name": "RZ04 —",
+			"rarity": "rare",
+			"mana_cost": "{G}{W}",
+			"type": "Creature — Elf Druid",
+			"collector_number": "211",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/98.png"
+			}
+		},
+		{
+			"name": "CB05 —",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "",
+			"collector_number": "88",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/99.png"
+			}
+		},
+		{
+			"name": "UB04 —",
+			"rarity": "uncommon",
+			"mana_cost": "{B}",
+			"type": "",
+			"collector_number": "108",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/100.png"
+			}
+		},
+		{
+			"name": "RB03 — XXX, Queen of the Punks",
+			"rarity": "rare",
+			"mana_cost": "{B}",
+			"type": "Legendary Creature — Gorgon",
+			"collector_number": "100",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/101.png"
+			}
+		},
+		{
+			"name": "CZ11 —",
+			"rarity": "common",
+			"mana_cost": "{W}{U}",
+			"type": "",
+			"collector_number": "187",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/102.png"
+			}
+		},
+		{
+			"name": "CL12 — The Melodic Way",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Enchantment Land",
+			"collector_number": "329",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/103.png"
+			}
+		},
+		{
+			"name": "UZ02 —",
+			"rarity": "uncommon",
+			"mana_cost": "{W}{B}",
+			"type": "Creature — Angle Performer",
+			"collector_number": "239",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/104.png"
+			}
+		},
+		{
+			"name": "RG04 —",
+			"rarity": "rare",
+			"mana_cost": "{3}{G}{G}",
+			"type": "Enchantment — Creature",
+			"collector_number": "163",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/105.png"
+			}
+		},
+		{
+			"name": "CW05 —",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "",
+			"collector_number": "26",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/106.png"
+			}
+		},
+		{
+			"name": "CA02 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Artifact — Equipment",
+			"collector_number": "269",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/107.png"
+			}
+		},
+		{
+			"name": "CZ03 — The Royal Brass",
+			"rarity": "common",
+			"mana_cost": "{R}{W}",
+			"type": "",
+			"collector_number": "179",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/108.png"
+			}
+		},
+		{
+			"name": "RB02 —",
+			"rarity": "rare",
+			"mana_cost": "{B}",
+			"type": "",
+			"collector_number": "99",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/109.png"
+			}
+		},
+		{
+			"name": "UZ09 —",
+			"rarity": "uncommon",
+			"mana_cost": "{B}{G}",
+			"type": "Enchantment Creature — Saga Human Bard",
+			"collector_number": "246",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/110.png"
+			}
+		},
+		{
+			"name": "RZ18 — Blow Your Mind",
+			"rarity": "rare",
+			"mana_cost": "{B}{R}",
+			"type": "Instant",
+			"collector_number": "224",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/111.png"
+			}
+		},
+		{
+			"name": "CL19 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Enchantment Land",
+			"collector_number": "336",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/112.png"
+			}
+		},
+		{
+			"name": "RG03 — Moonlight Fiddler",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Human Bard",
+			"collector_number": "162",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/113.png"
+			}
+		},
+		{
+			"name": "UU04 —",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{U}",
+			"type": "Enchantment Creature — Saga Merfolk",
+			"collector_number": "77",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/114.png"
+			}
+		},
+		{
+			"name": "CZ02 — Challenge Death",
+			"rarity": "common",
+			"mana_cost": "{W}{B}",
+			"type": "",
+			"collector_number": "178",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/115.png"
+			}
+		},
+		{
+			"name": "CZ12 —",
+			"rarity": "common",
+			"mana_cost": "{W}{B}",
+			"type": "",
+			"collector_number": "188",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/116.png"
+			}
+		},
+		{
+			"name": "CZ09 — WereGrowl",
+			"rarity": "common",
+			"mana_cost": "{B}{G}",
+			"type": "",
+			"collector_number": "185",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/117.png"
+			}
+		},
+		{
+			"name": "UZ15 — Drowned Balad",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{B}",
+			"type": "",
+			"collector_number": "252",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/118.png"
+			}
+		},
+		{
+			"name": "CL44 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "361",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/119.png"
+			}
+		},
+		{
+			"name": "CA14 — Feel the Music",
+			"rarity": "common",
+			"mana_cost": "{5}",
+			"type": "Sorcery — Lesson",
+			"collector_number": "4",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/120.png"
+			}
+		},
+		{
+			"name": "CL14 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Enchantment Land",
+			"collector_number": "331",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/121.png"
+			}
+		},
+		{
+			"name": "CG01 — Whisker Whistler",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Mouse Bard",
+			"collector_number": "146",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/122.png"
+			}
+		},
+		{
+			"name": "CZ18 —",
+			"rarity": "common",
+			"mana_cost": "{B}{R}",
+			"type": "",
+			"collector_number": "194",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/123.png"
+			}
+		},
+		{
+			"name": "UB05 —",
+			"rarity": "uncommon",
+			"mana_cost": "{B}",
+			"type": "",
+			"collector_number": "109",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/124.png"
+			}
+		},
+		{
+			"name": "CZ13 —",
+			"rarity": "common",
+			"mana_cost": "{R}{W}",
+			"type": "",
+			"collector_number": "189",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/125.png"
+			}
+		},
+		{
+			"name": "RW02 —",
+			"rarity": "rare",
+			"mana_cost": "{W}",
+			"type": "",
+			"collector_number": "37",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/126.png"
+			}
+		},
+		{
+			"name": "UR04 —",
+			"rarity": "uncommon",
+			"mana_cost": "{R}",
+			"type": "Enchantment Creature — Saga Wizard",
+			"collector_number": "139",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/127.png"
+			}
+		},
+		{
+			"name": "CL08 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Enchantment Land",
+			"collector_number": "325",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/128.png"
+			}
+		},
+		{
+			"name": "MR01 — Chandra, Inferno Impresario",
+			"rarity": "mythic",
+			"mana_cost": "{4}{R}{R}",
+			"type": "Planeswalker — Chandra",
+			"collector_number": "128",
+			"rating": 5,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/129.png"
+			}
+		},
+		{
+			"name": "RZ03 — Roar of Victory",
+			"rarity": "rare",
+			"mana_cost": "{R}{W}",
+			"type": "",
+			"collector_number": "210",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/130.png"
+			}
+		},
+		{
+			"name": "CL20 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Enchantment Land",
+			"collector_number": "337",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/131.png"
+			}
+		},
+		{
+			"name": "RZ02 —",
+			"rarity": "rare",
+			"mana_cost": "{W}{B}",
+			"type": "",
+			"collector_number": "209",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/132.png"
+			}
+		},
+		{
+			"name": "CG06 —",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "",
+			"collector_number": "151",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/133.png"
+			}
+		},
+		{
+			"name": "UZ18 — Tormenting Tango",
+			"rarity": "uncommon",
+			"mana_cost": "{B}{R}",
+			"type": "Instant",
+			"collector_number": "255",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/134.png"
+			}
+		},
+		{
+			"name": "MG01 — Nissa, Forest Laureate",
+			"rarity": "mythic",
+			"mana_cost": "{4}{G}{G}",
+			"type": "Planeswalker — Nissa",
+			"collector_number": "159",
+			"rating": 5,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/135.png"
+			}
+		},
+		{
+			"name": "CW04 — Laconic Owl",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Creature — Bird",
+			"collector_number": "25",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/136.png"
+			}
+		},
+		{
+			"name": "MB01 — Liliana, Necro Prima Donna",
+			"rarity": "mythic",
+			"mana_cost": "{4}{B}{B}",
+			"type": "Planeswalker — Liliana",
+			"collector_number": "97",
+			"rating": 5,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/137.png"
+			}
+		},
+		{
+			"name": "MU01 — Araumi, Undertow Artist",
+			"rarity": "mythic",
+			"mana_cost": "{4}{U}{U}",
+			"type": "Planeswalker — Araumi",
+			"collector_number": "66",
+			"rating": 5,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/138.png"
+			}
+		},
+		{
+			"name": "MW01 — Avacyn, Cursemute Harmonist",
+			"rarity": "mythic",
+			"mana_cost": "{4}{W}{W}",
+			"type": "Planeswalker — Avacyn",
+			"collector_number": "35",
+			"rating": 5,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/139.png"
+			}
+		},
+		{
+			"name": "UA09 — Decipher Sheet Music",
+			"rarity": "uncommon",
+			"mana_cost": "{2}",
+			"type": "Sorcery — Lesson",
+			"collector_number": "20",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/140.png"
+			}
+		},
+		{
+			"name": "UG06 —",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Human",
+			"collector_number": "172",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/141.png"
+			}
+		},
+		{
+			"name": "UG04 — Sour Note",
+			"rarity": "uncommon",
+			"mana_cost": "{G}",
+			"type": "Instant",
+			"collector_number": "170",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/142.png"
+			}
+		},
+		{
+			"name": "RG02 — Lotus Constricter",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}",
+			"type": "Enchantment Creature — Snake",
+			"collector_number": "161",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/143.png"
+			}
+		},
+		{
+			"name": "UL17 — Orca Island",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land — Island Forest",
+			"collector_number": "414",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/144.png"
+			}
+		},
+		{
+			"name": "CZ17 — March of Crustaceans",
+			"rarity": "common",
+			"mana_cost": "{G}{U}",
+			"type": "",
+			"collector_number": "193",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/145.png"
+			}
+		},
+		{
+			"name": "CL16 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Enchantment Land",
+			"collector_number": "333",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/146.png"
+			}
+		},
+		{
+			"name": "CL18 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Enchantment Land",
+			"collector_number": "335",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/147.png"
+			}
+		},
+		{
+			"name": "CL11 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Enchantment Land",
+			"collector_number": "328",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/148.png"
+			}
+		},
+		{
+			"name": "CL17 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Enchantment Land",
+			"collector_number": "334",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/149.png"
+			}
+		},
+		{
+			"name": "CL13 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Enchantment Land",
+			"collector_number": "330",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/150.png"
+			}
+		},
+		{
+			"name": "CL15 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Enchantment Land",
+			"collector_number": "332",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/151.png"
+			}
+		},
+		{
+			"name": "CB04 —",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "",
+			"collector_number": "87",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/152.png"
+			}
+		},
+		{
+			"name": "CU04 —",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "",
+			"collector_number": "56",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/153.png"
+			}
+		},
+		{
+			"name": "UL26 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land — Island Mountain",
+			"collector_number": "423",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/154.png"
+			}
+		},
+		{
+			"name": "UR01 — Dragon Dance",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{R}{R}",
+			"type": "Enchantment",
+			"collector_number": "136",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/155.png"
+			}
+		},
+		{
+			"name": "UR02 — Phoenix Summoning",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}{R}",
+			"type": "Instant",
+			"collector_number": "137",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/156.png"
+			}
+		},
+		{
+			"name": "UZ01 — Songbird's Libretto",
+			"rarity": "uncommon",
+			"mana_cost": "{W}{U}",
+			"type": "",
+			"collector_number": "238",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/157.png"
+			}
+		},
+		{
+			"name": "CG05 — Cost of Hubris",
+			"rarity": "common",
+			"mana_cost": "{3}{G}",
+			"type": "Sorcery — Lesson",
+			"collector_number": "150",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/158.png"
+			}
+		},
+		{
+			"name": "UB07 — Bloody Duet",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}",
+			"type": "Sorcery",
+			"collector_number": "111",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/159.png"
+			}
+		},
+		{
+			"name": "UZ16 —",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{R}",
+			"type": "Enchantment Creature — Saga Elemental",
+			"collector_number": "253",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/160.png"
+			}
+		},
+		{
+			"name": "CZ19 —",
+			"rarity": "common",
+			"mana_cost": "{B}{G}",
+			"type": "",
+			"collector_number": "195",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/161.png"
+			}
+		},
+		{
+			"name": "UZ17 — Song of Ancestry",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{U}",
+			"type": "Enchantment — Saga",
+			"collector_number": "254",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/162.png"
+			}
+		},
+		{
+			"name": "RZ27 — Song of Creation",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}{U}{R}",
+			"type": "Enchantment",
+			"collector_number": "234",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/163.png"
+			}
+		},
+		{
+			"name": "UL11 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "408",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/164.png"
+			}
+		},
+		{
+			"name": "UG05 — Elven Festival",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}",
+			"type": "Sorcery",
+			"collector_number": "171",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/165.png"
+			}
+		},
+		{
+			"name": "RR04 — Pyrodancer",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}",
+			"type": "Creature",
+			"collector_number": "132",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/166.png"
+			}
+		},
+		{
+			"name": "CR05 — Find Your Voice",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Instant",
+			"collector_number": "119",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/167.png"
+			}
+		},
+		{
+			"name": "UW03 — Stop",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}",
+			"type": "Instant",
+			"collector_number": "45",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/168.png"
+			}
+		},
+		{
+			"name": "UU03 — Refrain",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}",
+			"type": "Instant",
+			"collector_number": "76",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/169.png"
+			}
+		},
+		{
+			"name": "MZ13 — Captive Audience",
+			"rarity": "mythic",
+			"mana_cost": "{5}{B}{R}",
+			"type": "Enchantment",
+			"collector_number": "204",
+			"rating": 5,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/170.png"
+			}
+		},
+		{
+			"name": "UW04 — All That Resonates",
+			"rarity": "uncommon",
+			"mana_cost": "{W}",
+			"type": "Enchantment — Aura",
+			"collector_number": "46",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/171.png"
+			}
+		},
+		{
+			"name": "UW05 —",
+			"rarity": "uncommon",
+			"mana_cost": "{W}",
+			"type": "",
+			"collector_number": "47",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/172.png"
+			}
+		},
+		{
+			"name": "UW06 —",
+			"rarity": "uncommon",
+			"mana_cost": "{W}",
+			"type": "",
+			"collector_number": "48",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/173.png"
+			}
+		},
+		{
+			"name": "UW07 —",
+			"rarity": "uncommon",
+			"mana_cost": "{W}",
+			"type": "",
+			"collector_number": "49",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/174.png"
+			}
+		},
+		{
+			"name": "UW08 —",
+			"rarity": "uncommon",
+			"mana_cost": "{W}",
+			"type": "",
+			"collector_number": "50",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/175.png"
+			}
+		},
+		{
+			"name": "UW09 —",
+			"rarity": "uncommon",
+			"mana_cost": "{W}",
+			"type": "",
+			"collector_number": "51",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/176.png"
+			}
+		},
+		{
+			"name": "UW10 —",
+			"rarity": "uncommon",
+			"mana_cost": "{W}",
+			"type": "",
+			"collector_number": "52",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/177.png"
+			}
+		},
+		{
+			"name": "RW03 —",
+			"rarity": "rare",
+			"mana_cost": "{W}",
+			"type": "",
+			"collector_number": "38",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/178.png"
+			}
+		},
+		{
+			"name": "RW04 —",
+			"rarity": "rare",
+			"mana_cost": "{W}",
+			"type": "",
+			"collector_number": "39",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/179.png"
+			}
+		},
+		{
+			"name": "RW05 —",
+			"rarity": "rare",
+			"mana_cost": "{W}",
+			"type": "",
+			"collector_number": "40",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/180.png"
+			}
+		},
+		{
+			"name": "RW06 —",
+			"rarity": "rare",
+			"mana_cost": "{W}",
+			"type": "",
+			"collector_number": "41",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/181.png"
+			}
+		},
+		{
+			"name": "RW07 —",
+			"rarity": "rare",
+			"mana_cost": "{W}",
+			"type": "",
+			"collector_number": "42",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/182.png"
+			}
+		},
+		{
+			"name": "CW07 —",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "",
+			"collector_number": "28",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/183.png"
+			}
+		},
+		{
+			"name": "CW09 —",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "",
+			"collector_number": "30",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/184.png"
+			}
+		},
+		{
+			"name": "CW08 —",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "",
+			"collector_number": "29",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/185.png"
+			}
+		},
+		{
+			"name": "CW10 —",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "",
+			"collector_number": "31",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/186.png"
+			}
+		},
+		{
+			"name": "CW11 —",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "",
+			"collector_number": "32",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/187.png"
+			}
+		},
+		{
+			"name": "CW12 —",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "",
+			"collector_number": "33",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/188.png"
+			}
+		},
+		{
+			"name": "CW13 —",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "",
+			"collector_number": "34",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/189.png"
+			}
+		},
+		{
+			"name": "CW06 —",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "",
+			"collector_number": "27",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/190.png"
+			}
+		},
+		{
+			"name": "UL25 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land — Island Swamp",
+			"collector_number": "422",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/191.png"
+			}
+		},
+		{
+			"name": "CL21 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "338",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/192.png"
+			}
+		},
+		{
+			"name": "CL24 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "341",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/193.png"
+			}
+		},
+		{
+			"name": "CL28 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "345",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/194.png"
+			}
+		},
+		{
+			"name": "CL09 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Enchantment Land",
+			"collector_number": "326",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/195.png"
+			}
+		},
+		{
+			"name": "CL33 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "350",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/196.png"
+			}
+		},
+		{
+			"name": "CL22 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "339",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/197.png"
+			}
+		},
+		{
+			"name": "CL25 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "342",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/198.png"
+			}
+		},
+		{
+			"name": "CL27 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "344",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/199.png"
+			}
+		},
+		{
+			"name": "CL31 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "348",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/200.png"
+			}
+		},
+		{
+			"name": "CL34 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "351",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/201.png"
+			}
+		},
+		{
+			"name": "CL23 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "340",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/202.png"
+			}
+		},
+		{
+			"name": "CL26 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "343",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/203.png"
+			}
+		},
+		{
+			"name": "CL29 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "346",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/204.png"
+			}
+		},
+		{
+			"name": "CL32 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "349",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/205.png"
+			}
+		},
+		{
+			"name": "CL35 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "352",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/206.png"
+			}
+		},
+		{
+			"name": "CL36 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "353",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/207.png"
+			}
+		},
+		{
+			"name": "CL39 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "356",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/208.png"
+			}
+		},
+		{
+			"name": "CL38 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "355",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/209.png"
+			}
+		},
+		{
+			"name": "CL37 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "354",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/210.png"
+			}
+		},
+		{
+			"name": "CL40 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "357",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/211.png"
+			}
+		},
+		{
+			"name": "CL41 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "358",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/212.png"
+			}
+		},
+		{
+			"name": "CL42 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "359",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/213.png"
+			}
+		},
+		{
+			"name": "CL43 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "360",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/214.png"
+			}
+		},
+		{
+			"name": "CL45 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "362",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/215.png"
+			}
+		},
+		{
+			"name": "UU05 —",
+			"rarity": "uncommon",
+			"mana_cost": "{U}",
+			"type": "",
+			"collector_number": "78",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/216.png"
+			}
+		},
+		{
+			"name": "UU06 —",
+			"rarity": "uncommon",
+			"mana_cost": "{U}",
+			"type": "",
+			"collector_number": "79",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/217.png"
+			}
+		},
+		{
+			"name": "UU07 —",
+			"rarity": "uncommon",
+			"mana_cost": "{U}",
+			"type": "",
+			"collector_number": "80",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/218.png"
+			}
+		},
+		{
+			"name": "UU08 —",
+			"rarity": "uncommon",
+			"mana_cost": "{U}",
+			"type": "",
+			"collector_number": "81",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/219.png"
+			}
+		},
+		{
+			"name": "UU09 —",
+			"rarity": "uncommon",
+			"mana_cost": "{U}",
+			"type": "",
+			"collector_number": "82",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/220.png"
+			}
+		},
+		{
+			"name": "UU10 —",
+			"rarity": "uncommon",
+			"mana_cost": "{U}",
+			"type": "",
+			"collector_number": "83",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/221.png"
+			}
+		},
+		{
+			"name": "CU05 —",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "",
+			"collector_number": "57",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/222.png"
+			}
+		},
+		{
+			"name": "CU06 —",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "",
+			"collector_number": "58",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/223.png"
+			}
+		},
+		{
+			"name": "CU07 —",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "",
+			"collector_number": "59",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/224.png"
+			}
+		},
+		{
+			"name": "CU08 —",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "",
+			"collector_number": "60",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/225.png"
+			}
+		},
+		{
+			"name": "CU09 —",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "",
+			"collector_number": "61",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/226.png"
+			}
+		},
+		{
+			"name": "CU10 —",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "",
+			"collector_number": "62",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/227.png"
+			}
+		},
+		{
+			"name": "CU11 —",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "",
+			"collector_number": "63",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/228.png"
+			}
+		},
+		{
+			"name": "CU12 —",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "",
+			"collector_number": "64",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/229.png"
+			}
+		},
+		{
+			"name": "CU13 —",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "",
+			"collector_number": "65",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/230.png"
+			}
+		},
+		{
+			"name": "CR06 — Whirling Dwarvish",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Dwarf Performer",
+			"collector_number": "120",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/231.png"
+			}
+		},
+		{
+			"name": "CR04 —",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "",
+			"collector_number": "118",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/232.png"
+			}
+		},
+		{
+			"name": "CR07 —",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "",
+			"collector_number": "121",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/233.png"
+			}
+		},
+		{
+			"name": "CR08 —",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "",
+			"collector_number": "122",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/234.png"
+			}
+		},
+		{
+			"name": "CR09 —",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "",
+			"collector_number": "123",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/235.png"
+			}
+		},
+		{
+			"name": "CR10 —",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "",
+			"collector_number": "124",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/236.png"
+			}
+		},
+		{
+			"name": "CR11 —",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "",
+			"collector_number": "125",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/237.png"
+			}
+		},
+		{
+			"name": "CR12 —",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "",
+			"collector_number": "126",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/238.png"
+			}
+		},
+		{
+			"name": "CR13 —",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "",
+			"collector_number": "127",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/239.png"
+			}
+		},
+		{
+			"name": "CB06 — Mushroom Cap Dancer",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Goblin Performer",
+			"collector_number": "89",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/240.png"
+			}
+		},
+		{
+			"name": "CB07 —",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "",
+			"collector_number": "90",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/241.png"
+			}
+		},
+		{
+			"name": "CB08 —",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "",
+			"collector_number": "91",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/242.png"
+			}
+		},
+		{
+			"name": "CB09 —",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "",
+			"collector_number": "92",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/243.png"
+			}
+		},
+		{
+			"name": "CB10 —",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "",
+			"collector_number": "93",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/244.png"
+			}
+		},
+		{
+			"name": "CB11 —",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "",
+			"collector_number": "94",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/245.png"
+			}
+		},
+		{
+			"name": "CB12 —",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "",
+			"collector_number": "95",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/246.png"
+			}
+		},
+		{
+			"name": "CB13 —",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "",
+			"collector_number": "96",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/247.png"
+			}
+		},
+		{
+			"name": "CG11 —",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "",
+			"collector_number": "156",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/248.png"
+			}
+		},
+		{
+			"name": "CG08 —",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "",
+			"collector_number": "153",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/249.png"
+			}
+		},
+		{
+			"name": "CG07 —",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "",
+			"collector_number": "152",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/250.png"
+			}
+		},
+		{
+			"name": "CG09 —",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "",
+			"collector_number": "154",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/251.png"
+			}
+		},
+		{
+			"name": "CG12 —",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "",
+			"collector_number": "157",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/252.png"
+			}
+		},
+		{
+			"name": "CG10 —",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "",
+			"collector_number": "155",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/253.png"
+			}
+		},
+		{
+			"name": "CG13 —",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "",
+			"collector_number": "158",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/254.png"
+			}
+		},
+		{
+			"name": "CZ01 —",
+			"rarity": "common",
+			"mana_cost": "{W}{U}",
+			"type": "",
+			"collector_number": "177",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/255.png"
+			}
+		},
+		{
+			"name": "CZ04 —",
+			"rarity": "common",
+			"mana_cost": "{G}{W}",
+			"type": "",
+			"collector_number": "180",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/256.png"
+			}
+		},
+		{
+			"name": "CZ14 —",
+			"rarity": "common",
+			"mana_cost": "{G}{W}",
+			"type": "",
+			"collector_number": "190",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/257.png"
+			}
+		},
+		{
+			"name": "CZ05 —",
+			"rarity": "common",
+			"mana_cost": "{U}{B}",
+			"type": "",
+			"collector_number": "181",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/258.png"
+			}
+		},
+		{
+			"name": "CZ06 —",
+			"rarity": "common",
+			"mana_cost": "{U}{R}",
+			"type": "",
+			"collector_number": "182",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/259.png"
+			}
+		},
+		{
+			"name": "CZ15 —",
+			"rarity": "common",
+			"mana_cost": "{U}{B}",
+			"type": "",
+			"collector_number": "191",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/260.png"
+			}
+		},
+		{
+			"name": "UZ08 —",
+			"rarity": "uncommon",
+			"mana_cost": "{B}{R}",
+			"type": "",
+			"collector_number": "245",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/261.png"
+			}
+		},
+		{
+			"name": "CZ16 — Crowd Surf",
+			"rarity": "common",
+			"mana_cost": "{U}{R}",
+			"type": "",
+			"collector_number": "192",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/262.png"
+			}
+		},
+		{
+			"name": "CZ10 —",
+			"rarity": "common",
+			"mana_cost": "{R}{G}",
+			"type": "",
+			"collector_number": "186",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/263.png"
+			}
+		},
+		{
+			"name": "CZ20 —",
+			"rarity": "common",
+			"mana_cost": "{R}{G}",
+			"type": "",
+			"collector_number": "196",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/264.png"
+			}
+		},
+		{
+			"name": "CA11 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Sorcery — Lesson",
+			"collector_number": "1",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/265.png"
+			}
+		},
+		{
+			"name": "CA12 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Sorcery — Lesson",
+			"collector_number": "2",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/266.png"
+			}
+		},
+		{
+			"name": "CA15 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Sorcery — Lesson",
+			"collector_number": "5",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/267.png"
+			}
+		},
+		{
+			"name": "CA13 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Sorcery — Lesson",
+			"collector_number": "3",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/268.png"
+			}
+		},
+		{
+			"name": "CA18 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Sorcery — Lesson",
+			"collector_number": "8",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/269.png"
+			}
+		},
+		{
+			"name": "CA17 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Sorcery — Lesson",
+			"collector_number": "7",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/270.png"
+			}
+		},
+		{
+			"name": "CA16 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Sorcery — Lesson",
+			"collector_number": "6",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/271.png"
+			}
+		},
+		{
+			"name": "CA20 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Sorcery — Lesson",
+			"collector_number": "10",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/272.png"
+			}
+		},
+		{
+			"name": "CA19 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Sorcery — Lesson",
+			"collector_number": "9",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/273.png"
+			}
+		},
+		{
+			"name": "CA03 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Artifact",
+			"collector_number": "270",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/274.png"
+			}
+		},
+		{
+			"name": "CA04 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Artifact",
+			"collector_number": "271",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/275.png"
+			}
+		},
+		{
+			"name": "CA05 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Artifact",
+			"collector_number": "272",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/276.png"
+			}
+		},
+		{
+			"name": "CA07 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Artifact",
+			"collector_number": "274",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/277.png"
+			}
+		},
+		{
+			"name": "CA06 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Artifact",
+			"collector_number": "273",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/278.png"
+			}
+		},
+		{
+			"name": "CA10 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Artifact",
+			"collector_number": "277",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/279.png"
+			}
+		},
+		{
+			"name": "CA08 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Artifact",
+			"collector_number": "275",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/280.png"
+			}
+		},
+		{
+			"name": "CA09 —",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Artifact",
+			"collector_number": "276",
+			"rating": 2,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/281.png"
+			}
+		},
+		{
+			"name": "UG07 —",
+			"rarity": "uncommon",
+			"mana_cost": "{G}",
+			"type": "",
+			"collector_number": "173",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/282.png"
+			}
+		},
+		{
+			"name": "UG08 —",
+			"rarity": "uncommon",
+			"mana_cost": "{G}",
+			"type": "",
+			"collector_number": "174",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/283.png"
+			}
+		},
+		{
+			"name": "UG09 —",
+			"rarity": "uncommon",
+			"mana_cost": "{G}",
+			"type": "",
+			"collector_number": "175",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/284.png"
+			}
+		},
+		{
+			"name": "UG10 —",
+			"rarity": "uncommon",
+			"mana_cost": "{G}",
+			"type": "",
+			"collector_number": "176",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/285.png"
+			}
+		},
+		{
+			"name": "UR05 —",
+			"rarity": "uncommon",
+			"mana_cost": "{R}",
+			"type": "",
+			"collector_number": "140",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/286.png"
+			}
+		},
+		{
+			"name": "UR07 —",
+			"rarity": "uncommon",
+			"mana_cost": "{R}",
+			"type": "",
+			"collector_number": "142",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/287.png"
+			}
+		},
+		{
+			"name": "UR06 —",
+			"rarity": "uncommon",
+			"mana_cost": "{R}",
+			"type": "",
+			"collector_number": "141",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/288.png"
+			}
+		},
+		{
+			"name": "UR08 —",
+			"rarity": "uncommon",
+			"mana_cost": "{R}",
+			"type": "",
+			"collector_number": "143",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/289.png"
+			}
+		},
+		{
+			"name": "UR10 —",
+			"rarity": "uncommon",
+			"mana_cost": "{R}",
+			"type": "",
+			"collector_number": "145",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/290.png"
+			}
+		},
+		{
+			"name": "UR09 —",
+			"rarity": "uncommon",
+			"mana_cost": "{R}",
+			"type": "",
+			"collector_number": "144",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/291.png"
+			}
+		},
+		{
+			"name": "UB03 —",
+			"rarity": "uncommon",
+			"mana_cost": "{B}",
+			"type": "",
+			"collector_number": "107",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/292.png"
+			}
+		},
+		{
+			"name": "UB09 —",
+			"rarity": "uncommon",
+			"mana_cost": "{B}",
+			"type": "",
+			"collector_number": "113",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/293.png"
+			}
+		},
+		{
+			"name": "UB08 —",
+			"rarity": "uncommon",
+			"mana_cost": "{B}",
+			"type": "",
+			"collector_number": "112",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/294.png"
+			}
+		},
+		{
+			"name": "UB06 —",
+			"rarity": "uncommon",
+			"mana_cost": "{B}",
+			"type": "",
+			"collector_number": "110",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/295.png"
+			}
+		},
+		{
+			"name": "UB10 —",
+			"rarity": "uncommon",
+			"mana_cost": "{B}",
+			"type": "",
+			"collector_number": "114",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/296.png"
+			}
+		},
+		{
+			"name": "UA06 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Sorcery — Lesson",
+			"collector_number": "17",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/297.png"
+			}
+		},
+		{
+			"name": "UA03 — Over-Eager Poser",
+			"rarity": "uncommon",
+			"mana_cost": "{2}",
+			"type": "Artifact — Construct",
+			"collector_number": "285",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/298.png"
+			}
+		},
+		{
+			"name": "UA04 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Artifact",
+			"collector_number": "286",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/299.png"
+			}
+		},
+		{
+			"name": "UA07 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Sorcery — Lesson",
+			"collector_number": "18",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/300.png"
+			}
+		},
+		{
+			"name": "UA08 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Sorcery — Lesson",
+			"collector_number": "19",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/301.png"
+			}
+		},
+		{
+			"name": "UA10 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Sorcery — Lesson",
+			"collector_number": "21",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/302.png"
+			}
+		},
+		{
+			"name": "UA05 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Artifact",
+			"collector_number": "287",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/303.png"
+			}
+		},
+		{
+			"name": "UZ21 —",
+			"rarity": "uncommon",
+			"mana_cost": "{W}{U}{B}",
+			"type": "",
+			"collector_number": "258",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/304.png"
+			}
+		},
+		{
+			"name": "RZ24 —",
+			"rarity": "rare",
+			"mana_cost": "{R}{G}{W}",
+			"type": "",
+			"collector_number": "231",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/305.png"
+			}
+		},
+		{
+			"name": "RZ25 —",
+			"rarity": "rare",
+			"mana_cost": "{G}{W}{U}",
+			"type": "",
+			"collector_number": "232",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/306.png"
+			}
+		},
+		{
+			"name": "UZ26 — The Dancing Dead",
+			"rarity": "uncommon",
+			"mana_cost": "{R}{W}{B}",
+			"type": "",
+			"collector_number": "263",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/307.png"
+			}
+		},
+		{
+			"name": "RZ28 —",
+			"rarity": "rare",
+			"mana_cost": "{W}{B}{G}",
+			"type": "",
+			"collector_number": "235",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/308.png"
+			}
+		},
+		{
+			"name": "RZ29 —",
+			"rarity": "rare",
+			"mana_cost": "{U}{R}{W}",
+			"type": "",
+			"collector_number": "236",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/309.png"
+			}
+		},
+		{
+			"name": "RZ30 —",
+			"rarity": "rare",
+			"mana_cost": "{B}{G}{U}",
+			"type": "",
+			"collector_number": "237",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/310.png"
+			}
+		},
+		{
+			"name": "RU03 —",
+			"rarity": "rare",
+			"mana_cost": "{U}",
+			"type": "",
+			"collector_number": "69",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/311.png"
+			}
+		},
+		{
+			"name": "RU02 —",
+			"rarity": "rare",
+			"mana_cost": "{U}",
+			"type": "",
+			"collector_number": "68",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/312.png"
+			}
+		},
+		{
+			"name": "RU04 —",
+			"rarity": "rare",
+			"mana_cost": "{U}",
+			"type": "",
+			"collector_number": "70",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/313.png"
+			}
+		},
+		{
+			"name": "RU05 —",
+			"rarity": "rare",
+			"mana_cost": "{U}",
+			"type": "",
+			"collector_number": "71",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/314.png"
+			}
+		},
+		{
+			"name": "RU07 —",
+			"rarity": "rare",
+			"mana_cost": "{U}",
+			"type": "",
+			"collector_number": "73",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/315.png"
+			}
+		},
+		{
+			"name": "RU06 —",
+			"rarity": "rare",
+			"mana_cost": "{U}",
+			"type": "",
+			"collector_number": "72",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/316.png"
+			}
+		},
+		{
+			"name": "RR03 —",
+			"rarity": "rare",
+			"mana_cost": "{R}",
+			"type": "",
+			"collector_number": "131",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/317.png"
+			}
+		},
+		{
+			"name": "RR02 —",
+			"rarity": "rare",
+			"mana_cost": "{R}",
+			"type": "",
+			"collector_number": "130",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/318.png"
+			}
+		},
+		{
+			"name": "RR05 —",
+			"rarity": "rare",
+			"mana_cost": "{R}",
+			"type": "",
+			"collector_number": "133",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/319.png"
+			}
+		},
+		{
+			"name": "RR06 —",
+			"rarity": "rare",
+			"mana_cost": "{R}",
+			"type": "",
+			"collector_number": "134",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/320.png"
+			}
+		},
+		{
+			"name": "RR07 —",
+			"rarity": "rare",
+			"mana_cost": "{R}",
+			"type": "",
+			"collector_number": "135",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/321.png"
+			}
+		},
+		{
+			"name": "RG05 —",
+			"rarity": "rare",
+			"mana_cost": "{G}",
+			"type": "",
+			"collector_number": "164",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/322.png"
+			}
+		},
+		{
+			"name": "RG06 —",
+			"rarity": "rare",
+			"mana_cost": "{G}",
+			"type": "",
+			"collector_number": "165",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/323.png"
+			}
+		},
+		{
+			"name": "RG07 —",
+			"rarity": "rare",
+			"mana_cost": "{G}",
+			"type": "",
+			"collector_number": "166",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/324.png"
+			}
+		},
+		{
+			"name": "RB04 —",
+			"rarity": "rare",
+			"mana_cost": "{B}",
+			"type": "",
+			"collector_number": "101",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/325.png"
+			}
+		},
+		{
+			"name": "RB05 —",
+			"rarity": "rare",
+			"mana_cost": "{B}",
+			"type": "",
+			"collector_number": "102",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/326.png"
+			}
+		},
+		{
+			"name": "RB06 —",
+			"rarity": "rare",
+			"mana_cost": "{B}",
+			"type": "",
+			"collector_number": "103",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/327.png"
+			}
+		},
+		{
+			"name": "RB07 —",
+			"rarity": "rare",
+			"mana_cost": "{B}",
+			"type": "",
+			"collector_number": "104",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/328.png"
+			}
+		},
+		{
+			"name": "MZ06 —",
+			"rarity": "mythic",
+			"mana_cost": "{W}{U}",
+			"type": "",
+			"collector_number": "197",
+			"rating": 5,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/329.png"
+			}
+		},
+		{
+			"name": "MZ08 —",
+			"rarity": "mythic",
+			"mana_cost": "{R}{W}",
+			"type": "",
+			"collector_number": "199",
+			"rating": 5,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/330.png"
+			}
+		},
+		{
+			"name": "MZ07 —",
+			"rarity": "mythic",
+			"mana_cost": "{W}{U}",
+			"type": "",
+			"collector_number": "198",
+			"rating": 5,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/331.png"
+			}
+		},
+		{
+			"name": "MZ09 —",
+			"rarity": "mythic",
+			"mana_cost": "{G}{W}",
+			"type": "",
+			"collector_number": "200",
+			"rating": 5,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/332.png"
+			}
+		},
+		{
+			"name": "MZ10 —",
+			"rarity": "mythic",
+			"mana_cost": "{U}{B}",
+			"type": "",
+			"collector_number": "201",
+			"rating": 5,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/333.png"
+			}
+		},
+		{
+			"name": "MZ11 —",
+			"rarity": "mythic",
+			"mana_cost": "{U}{R}",
+			"type": "",
+			"collector_number": "202",
+			"rating": 5,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/334.png"
+			}
+		},
+		{
+			"name": "MZ12 —",
+			"rarity": "mythic",
+			"mana_cost": "{G}{U}",
+			"type": "",
+			"collector_number": "203",
+			"rating": 5,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/335.png"
+			}
+		},
+		{
+			"name": "MZ14 —",
+			"rarity": "mythic",
+			"mana_cost": "{B}{G}",
+			"type": "",
+			"collector_number": "205",
+			"rating": 5,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/336.png"
+			}
+		},
+		{
+			"name": "MZ15 —",
+			"rarity": "mythic",
+			"mana_cost": "{R}{G}",
+			"type": "",
+			"collector_number": "206",
+			"rating": 5,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/337.png"
+			}
+		},
+		{
+			"name": "MA01 —",
+			"rarity": "mythic",
+			"mana_cost": "{1}",
+			"type": "Sorcery — Lesson",
+			"collector_number": "11",
+			"rating": 5,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/338.png"
+			}
+		},
+		{
+			"name": "RZ21 —",
+			"rarity": "rare",
+			"mana_cost": "{W}{U}{B}",
+			"type": "",
+			"collector_number": "228",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/339.png"
+			}
+		},
+		{
+			"name": "RZ22 —",
+			"rarity": "rare",
+			"mana_cost": "{U}{B}{R}",
+			"type": "",
+			"collector_number": "229",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/340.png"
+			}
+		},
+		{
+			"name": "RZ23 —",
+			"rarity": "rare",
+			"mana_cost": "{B}{R}{G}",
+			"type": "",
+			"collector_number": "230",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/341.png"
+			}
+		},
+		{
+			"name": "RZ26 —",
+			"rarity": "rare",
+			"mana_cost": "{R}{W}{B}",
+			"type": "",
+			"collector_number": "233",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/342.png"
+			}
+		},
+		{
+			"name": "UZ27 —",
+			"rarity": "uncommon",
+			"mana_cost": "{G}{U}{R}",
+			"type": "",
+			"collector_number": "264",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/343.png"
+			}
+		},
+		{
+			"name": "UZ28 —",
+			"rarity": "uncommon",
+			"mana_cost": "{W}{B}{G}",
+			"type": "",
+			"collector_number": "265",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/344.png"
+			}
+		},
+		{
+			"name": "UZ29 —",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{R}{W}",
+			"type": "",
+			"collector_number": "266",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/345.png"
+			}
+		},
+		{
+			"name": "UZ30 —",
+			"rarity": "uncommon",
+			"mana_cost": "{B}{G}{U}",
+			"type": "",
+			"collector_number": "267",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/346.png"
+			}
+		},
+		{
+			"name": "RZ01 —",
+			"rarity": "rare",
+			"mana_cost": "{W}{U}",
+			"type": "",
+			"collector_number": "208",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/347.png"
+			}
+		},
+		{
+			"name": "RZ15 —",
+			"rarity": "rare",
+			"mana_cost": "{U}{B}",
+			"type": "Instant",
+			"collector_number": "221",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/348.png"
+			}
+		},
+		{
+			"name": "RZ06 —",
+			"rarity": "rare",
+			"mana_cost": "{U}{R}",
+			"type": "",
+			"collector_number": "213",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/349.png"
+			}
+		},
+		{
+			"name": "RZ09 —",
+			"rarity": "rare",
+			"mana_cost": "{B}{G}",
+			"type": "",
+			"collector_number": "215",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/350.png"
+			}
+		},
+		{
+			"name": "RZ10 — Moving Mountain",
+			"rarity": "rare",
+			"mana_cost": "{8}{R}{G}",
+			"type": "Creature — Elemental",
+			"collector_number": "216",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/351.png"
+			}
+		},
+		{
+			"name": "UZ11 — Tense Crackling",
+			"rarity": "uncommon",
+			"mana_cost": "{W}{U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "248",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/352.png"
+			}
+		},
+		{
+			"name": "RZ12 —",
+			"rarity": "rare",
+			"mana_cost": "{W}{B}",
+			"type": "",
+			"collector_number": "218",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/353.png"
+			}
+		},
+		{
+			"name": "RZ13 —",
+			"rarity": "rare",
+			"mana_cost": "{R}{W}",
+			"type": "",
+			"collector_number": "219",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/354.png"
+			}
+		},
+		{
+			"name": "RZ14 — Wishflower Dryad",
+			"rarity": "rare",
+			"mana_cost": "{G}{W}",
+			"type": "Enchantment Creature — Dryad",
+			"collector_number": "220",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/355.png"
+			}
+		},
+		{
+			"name": "RZ05 —",
+			"rarity": "rare",
+			"mana_cost": "{U}{B}",
+			"type": "",
+			"collector_number": "212",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/356.png"
+			}
+		},
+		{
+			"name": "RZ16 —",
+			"rarity": "rare",
+			"mana_cost": "{U}{R}",
+			"type": "",
+			"collector_number": "222",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/357.png"
+			}
+		},
+		{
+			"name": "RZ17 —",
+			"rarity": "rare",
+			"mana_cost": "{G}{U}",
+			"type": "",
+			"collector_number": "223",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/358.png"
+			}
+		},
+		{
+			"name": "RZ19 —",
+			"rarity": "rare",
+			"mana_cost": "{B}{G}",
+			"type": "",
+			"collector_number": "226",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/359.png"
+			}
+		},
+		{
+			"name": "RZ20 —",
+			"rarity": "rare",
+			"mana_cost": "{R}{G}",
+			"type": "",
+			"collector_number": "227",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/360.png"
+			}
+		},
+		{
+			"name": "RA01 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Artifact",
+			"collector_number": "278",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/361.png"
+			}
+		},
+		{
+			"name": "RA02 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Artifact",
+			"collector_number": "279",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/362.png"
+			}
+		},
+		{
+			"name": "RA03 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Artifact",
+			"collector_number": "280",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/363.png"
+			}
+		},
+		{
+			"name": "RA04 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Artifact",
+			"collector_number": "281",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/364.png"
+			}
+		},
+		{
+			"name": "RA05 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Artifact",
+			"collector_number": "282",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/365.png"
+			}
+		},
+		{
+			"name": "RA06 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Sorcery — Lesson",
+			"collector_number": "12",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/366.png"
+			}
+		},
+		{
+			"name": "RA07 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Sorcery — Lesson",
+			"collector_number": "13",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/367.png"
+			}
+		},
+		{
+			"name": "RA08 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Sorcery — Lesson",
+			"collector_number": "14",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/368.png"
+			}
+		},
+		{
+			"name": "RA10 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Sorcery — Lesson",
+			"collector_number": "16",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/369.png"
+			}
+		},
+		{
+			"name": "RA09 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Sorcery — Lesson",
+			"collector_number": "15",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/370.png"
+			}
+		},
+		{
+			"name": "UL30 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land — Forest Mountain",
+			"collector_number": "427",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/371.png"
+			}
+		},
+		{
+			"name": "UL22 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land — Plains Swamp",
+			"collector_number": "419",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/372.png"
+			}
+		},
+		{
+			"name": "UL28 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land — Mountain Swamp",
+			"collector_number": "425",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/373.png"
+			}
+		},
+		{
+			"name": "UL29 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land — Forest Swamp",
+			"collector_number": "426",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/374.png"
+			}
+		},
+		{
+			"name": "UL21 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land — Island Plains",
+			"collector_number": "418",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/375.png"
+			}
+		},
+		{
+			"name": "UL23 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land — Plains Mountain",
+			"collector_number": "420",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/376.png"
+			}
+		},
+		{
+			"name": "UL24 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land — Forest Plains",
+			"collector_number": "421",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/377.png"
+			}
+		},
+		{
+			"name": "UL27 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land — Forest Island",
+			"collector_number": "424",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/378.png"
+			}
+		},
+		{
+			"name": "UL32 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "429",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/379.png"
+			}
+		},
+		{
+			"name": "UL33 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "430",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/380.png"
+			}
+		},
+		{
+			"name": "UL34 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "431",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/381.png"
+			}
+		},
+		{
+			"name": "UL35 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "432",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/382.png"
+			}
+		},
+		{
+			"name": "UL12 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "409",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/383.png"
+			}
+		},
+		{
+			"name": "UL13 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "410",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/384.png"
+			}
+		},
+		{
+			"name": "UL14 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "411",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/385.png"
+			}
+		},
+		{
+			"name": "UL15 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "412",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/386.png"
+			}
+		},
+		{
+			"name": "UL16 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "413",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/387.png"
+			}
+		},
+		{
+			"name": "UL18 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "415",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/388.png"
+			}
+		},
+		{
+			"name": "UL19 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "416",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/389.png"
+			}
+		},
+		{
+			"name": "UL20 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "417",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/390.png"
+			}
+		},
+		{
+			"name": "UL01 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "398",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/391.png"
+			}
+		},
+		{
+			"name": "UL02 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "399",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/392.png"
+			}
+		},
+		{
+			"name": "UL03 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "400",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/393.png"
+			}
+		},
+		{
+			"name": "UL04 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "401",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/394.png"
+			}
+		},
+		{
+			"name": "UL05 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "402",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/395.png"
+			}
+		},
+		{
+			"name": "UL06 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "403",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/396.png"
+			}
+		},
+		{
+			"name": "UL07 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "404",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/397.png"
+			}
+		},
+		{
+			"name": "UL08 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "405",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/398.png"
+			}
+		},
+		{
+			"name": "UL09 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "406",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/399.png"
+			}
+		},
+		{
+			"name": "UL10 —",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "407",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/400.png"
+			}
+		},
+		{
+			"name": "RL21 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "383",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/401.png"
+			}
+		},
+		{
+			"name": "UZ22 —",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{B}{R}",
+			"type": "",
+			"collector_number": "259",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/402.png"
+			}
+		},
+		{
+			"name": "UZ23 —",
+			"rarity": "uncommon",
+			"mana_cost": "{B}{R}{G}",
+			"type": "",
+			"collector_number": "260",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/403.png"
+			}
+		},
+		{
+			"name": "UZ24 —",
+			"rarity": "uncommon",
+			"mana_cost": "{R}{G}{W}",
+			"type": "",
+			"collector_number": "261",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/404.png"
+			}
+		},
+		{
+			"name": "UZ25 —",
+			"rarity": "uncommon",
+			"mana_cost": "{G}{W}{U}",
+			"type": "",
+			"collector_number": "262",
+			"rating": 3,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/405.png"
+			}
+		},
+		{
+			"name": "RL22 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "384",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/406.png"
+			}
+		},
+		{
+			"name": "RL23 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "385",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/407.png"
+			}
+		},
+		{
+			"name": "RL24 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "386",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/408.png"
+			}
+		},
+		{
+			"name": "RL25 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "387",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/409.png"
+			}
+		},
+		{
+			"name": "RL26 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "388",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/410.png"
+			}
+		},
+		{
+			"name": "RL27 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "389",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/411.png"
+			}
+		},
+		{
+			"name": "RL28 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "390",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/412.png"
+			}
+		},
+		{
+			"name": "RL29 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "391",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/413.png"
+			}
+		},
+		{
+			"name": "RL30 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "392",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/414.png"
+			}
+		},
+		{
+			"name": "RL11 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "373",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/415.png"
+			}
+		},
+		{
+			"name": "RL12 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "374",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/416.png"
+			}
+		},
+		{
+			"name": "RL14 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "376",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/417.png"
+			}
+		},
+		{
+			"name": "RL13 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "375",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/418.png"
+			}
+		},
+		{
+			"name": "RL15 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "377",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/419.png"
+			}
+		},
+		{
+			"name": "RL16 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "378",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/420.png"
+			}
+		},
+		{
+			"name": "RL17 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "379",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/421.png"
+			}
+		},
+		{
+			"name": "RL18 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "380",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/422.png"
+			}
+		},
+		{
+			"name": "RL19 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "381",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/423.png"
+			}
+		},
+		{
+			"name": "RL20 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "382",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/424.png"
+			}
+		},
+		{
+			"name": "RL31 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "393",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/425.png"
+			}
+		},
+		{
+			"name": "RL32 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "394",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/426.png"
+			}
+		},
+		{
+			"name": "RL33 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "395",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/427.png"
+			}
+		},
+		{
+			"name": "RL34 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "396",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/428.png"
+			}
+		},
+		{
+			"name": "RL35 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "397",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/429.png"
+			}
+		},
+		{
+			"name": "RL01 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "363",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/430.png"
+			}
+		},
+		{
+			"name": "RL02 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "364",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/431.png"
+			}
+		},
+		{
+			"name": "RL03 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "365",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/432.png"
+			}
+		},
+		{
+			"name": "RL04 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "366",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/433.png"
+			}
+		},
+		{
+			"name": "RL05 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "367",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/434.png"
+			}
+		},
+		{
+			"name": "RL06 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "368",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/435.png"
+			}
+		},
+		{
+			"name": "RL07 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "369",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/436.png"
+			}
+		},
+		{
+			"name": "RL08 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "370",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/437.png"
+			}
+		},
+		{
+			"name": "RL09 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "371",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/438.png"
+			}
+		},
+		{
+			"name": "RL10 —",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "372",
+			"rating": 4,
+			"image_uris": {
+				"en": "https://travismcgrath.github.io/sets/SNG-files/img/439.png"
+			}
 		}
 	]
 
 [rare(1)]
-	2 Limelight Disciple
-	2 Polly, Plundering Songbird
-	2 Blessings to the Faithful
-	2 Hero's Ballad
-	2 Songborn Muse
-	1 Cleff, Serpent of Sound
+	2 RZ11 — Utter Silence
+	2 RB01 — Limelight Disciple
+	2 RZ07 — Croak-a-ditty Hopper
+	2 RU01 — Polly, Plundering Songbird
+	2 RW01 — Blessings to the Faithful
+	2 RR01 — Hero's Ballad
+	2 RG01 — Songborn Muse
+	2 RZ18 — Steal Your Voice
+	1 MZ21 — Cleff, Serpent of Sound
+	2 RZ04 —
+	2 RB03 — XXX, Queen of the Punks
+	2 RG04 —
+	2 RB02 —
+	2 RZ18 — Blow Your Mind
+	2 RG03 — Moonlight Fiddler
+	2 RW02 —
+	1 MR01 — Chandra, Inferno Impresario
+	2 RZ03 — Roar of Victory
+	2 RZ02 —
+	1 MG01 — Nissa, Forest Laureate
+	1 MB01 — Liliana, Necro Prima Donna
+	1 MU01 — Araumi, Undertow Artist
+	1 MW01 — Avacyn, Cursemute Harmonist
+	2 RG02 — Lotus Constricter
+	2 RZ27 — Song of Creation
+	2 RR04 — Pyrodancer
+	1 MZ13 — Captive Audience
+	2 RW03 —
+	2 RW04 —
+	2 RW05 —
+	2 RW06 —
+	2 RW07 —
+	2 RZ24 —
+	2 RZ25 —
+	2 RZ28 —
+	2 RZ29 —
+	2 RZ30 —
+	2 RU03 —
+	2 RU02 —
+	2 RU04 —
+	2 RU05 —
+	2 RU07 —
+	2 RU06 —
+	2 RR03 —
+	2 RR02 —
+	2 RR05 —
+	2 RR06 —
+	2 RR07 —
+	2 RG05 —
+	2 RG06 —
+	2 RG07 —
+	2 RB04 —
+	2 RB05 —
+	2 RB06 —
+	2 RB07 —
+	1 MZ06 —
+	1 MZ08 —
+	1 MZ07 —
+	1 MZ09 —
+	1 MZ10 —
+	1 MZ11 —
+	1 MZ12 —
+	1 MZ14 —
+	1 MZ15 —
+	1 MA01 —
+	2 RZ21 —
+	2 RZ22 —
+	2 RZ23 —
+	2 RZ26 —
+	2 RZ01 —
+	2 RZ15 —
+	2 RZ06 —
+	2 RZ09 —
+	2 RZ10 — Moving Mountain
+	2 RZ12 —
+	2 RZ13 —
+	2 RZ14 — Wishflower Dryad
+	2 RZ05 —
+	2 RZ16 —
+	2 RZ17 —
+	2 RZ19 —
+	2 RZ20 —
+	2 RA01 —
+	2 RA02 —
+	2 RA03 —
+	2 RA04 —
+	2 RA05 —
+	2 RA06 —
+	2 RA07 —
+	2 RA08 —
+	2 RA10 —
+	2 RA09 —
+	2 RL21 —
+	2 RL22 —
+	2 RL23 —
+	2 RL24 —
+	2 RL25 —
+	2 RL26 —
+	2 RL27 —
+	2 RL28 —
+	2 RL29 —
+	2 RL30 —
+	2 RL11 —
+	2 RL12 —
+	2 RL14 —
+	2 RL13 —
+	2 RL15 —
+	2 RL16 —
+	2 RL17 —
+	2 RL18 —
+	2 RL19 —
+	2 RL20 —
+	2 RL31 —
+	2 RL32 —
+	2 RL33 —
+	2 RL34 —
+	2 RL35 —
+	2 RL01 —
+	2 RL02 —
+	2 RL03 —
+	2 RL04 —
+	2 RL05 —
+	2 RL06 —
+	2 RL07 —
+	2 RL08 —
+	2 RL09 —
+	2 RL10 —
 [uncommon(3)]
-	4 Utter Silence
-	4 Play Your Heart Out
-	4 Rhythm of the Waves
-	4 Singing Whale
-	4 Whisper Trap
-	4 Sound of Peace
-	4 Curse of the Haunted Piano
-	4 Dirge Demon
-	4 Moving Violinist
-	4 Dual Melody Samurai
-	4 Preposterous Limerick
-	4 Earwurm
-	4 Drummers' March
-	4 Silent Flight
-	4 Voice of the Depths
-	4 Vedalken Critic
-	4 Sounds of Autumn
-	4 Hoot of the Horned Owl
-	4 Automaton Conductor
-	4 Steal Your Voice
-	4 Five String Axe
-	4 Dragonwing Amplitheater
+	4 UZ12 — Play Your Heart Out
+	4 UU02 — Rhythm of the Waves
+	4 UU01 — Singing Whale
+	4 UW01 — Whisper Trap
+	4 UW02 — Sound of Peace
+	4 UB02 — Curse of the Haunted Piano
+	4 UB01 — Dirge Demon
+	4 UZ03 —
+	4 UZ10 — Dual Melody Samurai
+	4 UG03 — Nature's Inspiration
+	4 UG02 — Preposterous Limerick
+	4 UG01 — Earwurm
+	4 UZ13 — Drummers' March
+	4 UZ14 — Silent Flight
+	4 UZ05 — Voice of the Depths
+	4 UZ07 — Vedalken Critic
+	4 UZ20 — Sounds of Autumn
+	4 UZ19 — Hoot of the Horned Owl
+	4 UA02 — Automaton Conductor
+	4 UA01 — Five String Axe
+	4 UL31 — Dragonwing Amplitheater
+	4 UR03 —
+	4 UZ06 —
+	4 UZ04 —
+	4 UB04 —
+	4 UZ02 —
+	4 UZ09 —
+	4 UU04 —
+	4 UZ15 — Drowned Balad
+	4 UB05 —
+	4 UR04 —
+	4 UZ18 — Tormenting Tango
+	4 UA09 — Decipher Sheet Music
+	4 UG06 —
+	4 UG04 — Sour Note
+	4 UL17 — Orca Island
+	4 UL26 —
+	4 UR01 — Dragon Dance
+	4 UR02 — Phoenix Summoning
+	4 UZ01 — Songbird's Libretto
+	4 UB07 — Bloody Duet
+	4 UZ16 —
+	4 UZ17 — Song of Ancestry
+	4 UL11 —
+	4 UG05 — Elven Festival
+	4 UW03 — Stop
+	4 UU03 — Refrain
+	4 UW04 — All That Resonates
+	4 UW05 —
+	4 UW06 —
+	4 UW07 —
+	4 UW08 —
+	4 UW09 —
+	4 UW10 —
+	4 UL25 —
+	4 UU05 —
+	4 UU06 —
+	4 UU07 —
+	4 UU08 —
+	4 UU09 —
+	4 UU10 —
+	4 UZ08 —
+	4 UG07 —
+	4 UG08 —
+	4 UG09 —
+	4 UG10 —
+	4 UR05 —
+	4 UR07 —
+	4 UR06 —
+	4 UR08 —
+	4 UR10 —
+	4 UR09 —
+	4 UB03 —
+	4 UB09 —
+	4 UB08 —
+	4 UB06 —
+	4 UB10 —
+	4 UA06 —
+	4 UA03 — Over-Eager Poser
+	4 UA04 —
+	4 UA07 —
+	4 UA08 —
+	4 UA10 —
+	4 UA05 —
+	4 UZ21 —
+	4 UZ26 — The Dancing Dead
+	4 UZ27 —
+	4 UZ28 —
+	4 UZ29 —
+	4 UZ30 —
+	4 UZ11 — Tense Crackling
+	4 UL30 —
+	4 UL22 —
+	4 UL28 —
+	4 UL29 —
+	4 UL21 —
+	4 UL23 —
+	4 UL24 —
+	4 UL27 —
+	4 UL32 —
+	4 UL33 —
+	4 UL34 —
+	4 UL35 —
+	4 UL12 —
+	4 UL13 —
+	4 UL14 —
+	4 UL15 —
+	4 UL16 —
+	4 UL18 —
+	4 UL19 —
+	4 UL20 —
+	4 UL01 —
+	4 UL02 —
+	4 UL03 —
+	4 UL04 —
+	4 UL05 —
+	4 UL06 —
+	4 UL07 —
+	4 UL08 —
+	4 UL09 —
+	4 UL10 —
+	4 UZ22 —
+	4 UZ23 —
+	4 UZ24 —
+	4 UZ25 —
 [common(6)]
-	8 Siren's Melody
-	8 Chantey Zombie
-	8 Croak-a-ditty Hopper
-	8 Silent Angel
-	8 Wordless Chant
-	8 Hymn Giver
-	8 Sell Out
-	8 Mourner's Memory
-	8 Hell Diva
-	8 Strike a Chord
-	8 Thrilling Crescendo
-	8 Orcish Troubadour
-	8 Poet Guardian
-	8 Explorer's Serenade
-	8 Nature's Inspiration
-	8 Lullaby
-	8 Prismatic Harp
+	8 CU03 — Siren's Melody
+	8 CU01 — Chantey Zombie
+	8 CW02 — Silent Angel
+	8 CW03 — Wordless Chant
+	8 CW01 — Hymn Giver
+	8 CB02 — Sell Out
+	8 CB03 — Mourner's Memory
+	8 CB01 — Hell Diva
+	8 CR02 — Strike a Chord
+	8 CR03 — Thrilling Crescendo
+	8 CR01 —
+	8 CG04 — Poet Guardian
+	8 CG02 — Explorer's Serenade
+	8 CU02 — Lullaby
+	8 CA01 — Prismatic Harp
+	8 CG03 — Awaken the Artist
+	8 CZ08 — Raving Youth
+	8 CZ07 —
+	8 CL07 —
+	8 CL06 —
+	8 CL30 —
+	8 CL10 —
+	8 CB05 —
+	8 CZ11 —
+	8 CL12 — The Melodic Way
+	8 CW05 —
+	8 CA02 —
+	8 CZ03 — The Royal Brass
+	8 CL19 —
+	8 CZ02 — Challenge Death
+	8 CZ12 —
+	8 CZ09 — WereGrowl
+	8 CL44 —
+	8 CA14 — Feel the Music
+	8 CL14 —
+	8 CG01 — Whisker Whistler
+	8 CZ18 —
+	8 CZ13 —
+	8 CL08 —
+	8 CL20 —
+	8 CG06 —
+	8 CW04 — Laconic Owl
+	8 CZ17 — March of Crustaceans
+	8 CL16 —
+	8 CL18 —
+	8 CL11 —
+	8 CL17 —
+	8 CL13 —
+	8 CL15 —
+	8 CB04 —
+	8 CU04 —
+	8 CG05 — Cost of Hubris
+	8 CZ19 —
+	8 CR05 — Find Your Voice
+	8 CW07 —
+	8 CW09 —
+	8 CW08 —
+	8 CW10 —
+	8 CW11 —
+	8 CW12 —
+	8 CW13 —
+	8 CW06 —
+	8 CL21 —
+	8 CL24 —
+	8 CL28 —
+	8 CL09 —
+	8 CL33 —
+	8 CL22 —
+	8 CL25 —
+	8 CL27 —
+	8 CL31 —
+	8 CL34 —
+	8 CL23 —
+	8 CL26 —
+	8 CL29 —
+	8 CL32 —
+	8 CL35 —
+	8 CL36 —
+	8 CL39 —
+	8 CL38 —
+	8 CL37 —
+	8 CL40 —
+	8 CL41 —
+	8 CL42 —
+	8 CL43 —
+	8 CL45 —
+	8 CU05 —
+	8 CU06 —
+	8 CU07 —
+	8 CU08 —
+	8 CU09 —
+	8 CU10 —
+	8 CU11 —
+	8 CU12 —
+	8 CU13 —
+	8 CR06 — Whirling Dwarvish
+	8 CR04 —
+	8 CR07 —
+	8 CR08 —
+	8 CR09 —
+	8 CR10 —
+	8 CR11 —
+	8 CR12 —
+	8 CR13 —
+	8 CB06 — Mushroom Cap Dancer
+	8 CB07 —
+	8 CB08 —
+	8 CB09 —
+	8 CB10 —
+	8 CB11 —
+	8 CB12 —
+	8 CB13 —
+	8 CG11 —
+	8 CG08 —
+	8 CG07 —
+	8 CG09 —
+	8 CG12 —
+	8 CG10 —
+	8 CG13 —
+	8 CZ01 —
+	8 CZ04 —
+	8 CZ14 —
+	8 CZ05 —
+	8 CZ06 —
+	8 CZ15 —
+	8 CZ16 — Crowd Surf
+	8 CZ10 —
+	8 CZ20 —
+	8 CA11 —
+	8 CA12 —
+	8 CA15 —
+	8 CA13 —
+	8 CA18 —
+	8 CA17 —
+	8 CA16 —
+	8 CA20 —
+	8 CA19 —
+	8 CA03 —
+	8 CA04 —
+	8 CA05 —
+	8 CA07 —
+	8 CA06 —
+	8 CA10 —
+	8 CA08 —
+	8 CA09 —
 [common | masterpiece(1)]
-	8 Siren's Melody
-	8 Chantey Zombie
-	8 Croak-a-ditty Hopper
-	8 Silent Angel
-	8 Wordless Chant
-	8 Hymn Giver
-	8 Sell Out
-	8 Mourner's Memory
-	8 Hell Diva
-	8 Strike a Chord
-	8 Thrilling Crescendo
-	8 Orcish Troubadour
-	8 Poet Guardian
-	8 Explorer's Serenade
-	8 Nature's Inspiration
-	8 Lullaby
-	8 Prismatic Harp
+	8 CU03 — Siren's Melody
+	8 CU01 — Chantey Zombie
+	8 CW02 — Silent Angel
+	8 CW03 — Wordless Chant
+	8 CW01 — Hymn Giver
+	8 CB02 — Sell Out
+	8 CB03 — Mourner's Memory
+	8 CB01 — Hell Diva
+	8 CR02 — Strike a Chord
+	8 CR03 — Thrilling Crescendo
+	8 CR01 —
+	8 CG04 — Poet Guardian
+	8 CG02 — Explorer's Serenade
+	8 CU02 — Lullaby
+	8 CA01 — Prismatic Harp
+	8 CG03 — Awaken the Artist
+	8 CZ08 — Raving Youth
+	8 CZ07 —
+	8 CL07 —
+	8 CL06 —
+	8 CL30 —
+	8 CL10 —
+	8 CB05 —
+	8 CZ11 —
+	8 CL12 — The Melodic Way
+	8 CW05 —
+	8 CA02 —
+	8 CZ03 — The Royal Brass
+	8 CL19 —
+	8 CZ02 — Challenge Death
+	8 CZ12 —
+	8 CZ09 — WereGrowl
+	8 CL44 —
+	8 CA14 — Feel the Music
+	8 CL14 —
+	8 CG01 — Whisker Whistler
+	8 CZ18 —
+	8 CZ13 —
+	8 CL08 —
+	8 CL20 —
+	8 CG06 —
+	8 CW04 — Laconic Owl
+	8 CZ17 — March of Crustaceans
+	8 CL16 —
+	8 CL18 —
+	8 CL11 —
+	8 CL17 —
+	8 CL13 —
+	8 CL15 —
+	8 CB04 —
+	8 CU04 —
+	8 CG05 — Cost of Hubris
+	8 CZ19 —
+	8 CR05 — Find Your Voice
+	8 CW07 —
+	8 CW09 —
+	8 CW08 —
+	8 CW10 —
+	8 CW11 —
+	8 CW12 —
+	8 CW13 —
+	8 CW06 —
+	8 CL21 —
+	8 CL24 —
+	8 CL28 —
+	8 CL09 —
+	8 CL33 —
+	8 CL22 —
+	8 CL25 —
+	8 CL27 —
+	8 CL31 —
+	8 CL34 —
+	8 CL23 —
+	8 CL26 —
+	8 CL29 —
+	8 CL32 —
+	8 CL35 —
+	8 CL36 —
+	8 CL39 —
+	8 CL38 —
+	8 CL37 —
+	8 CL40 —
+	8 CL41 —
+	8 CL42 —
+	8 CL43 —
+	8 CL45 —
+	8 CU05 —
+	8 CU06 —
+	8 CU07 —
+	8 CU08 —
+	8 CU09 —
+	8 CU10 —
+	8 CU11 —
+	8 CU12 —
+	8 CU13 —
+	8 CR06 — Whirling Dwarvish
+	8 CR04 —
+	8 CR07 —
+	8 CR08 —
+	8 CR09 —
+	8 CR10 —
+	8 CR11 —
+	8 CR12 —
+	8 CR13 —
+	8 CB06 — Mushroom Cap Dancer
+	8 CB07 —
+	8 CB08 —
+	8 CB09 —
+	8 CB10 —
+	8 CB11 —
+	8 CB12 —
+	8 CB13 —
+	8 CG11 —
+	8 CG08 —
+	8 CG07 —
+	8 CG09 —
+	8 CG12 —
+	8 CG10 —
+	8 CG13 —
+	8 CZ01 —
+	8 CZ04 —
+	8 CZ14 —
+	8 CZ05 —
+	8 CZ06 —
+	8 CZ15 —
+	8 CZ16 — Crowd Surf
+	8 CZ10 —
+	8 CZ20 —
+	8 CA11 —
+	8 CA12 —
+	8 CA15 —
+	8 CA13 —
+	8 CA18 —
+	8 CA17 —
+	8 CA16 —
+	8 CA20 —
+	8 CA19 —
+	8 CA03 —
+	8 CA04 —
+	8 CA05 —
+	8 CA07 —
+	8 CA06 —
+	8 CA10 —
+	8 CA08 —
+	8 CA09 —
 [foil(1)]
-	6 Utter Silence
-	2 Limelight Disciple
-	12 Siren's Melody
-	6 Play Your Heart Out
-	12 Chantey Zombie
-	12 Croak-a-ditty Hopper
-	6 Rhythm of the Waves
-	2 Polly, Plundering Songbird
-	6 Singing Whale
-	12 Silent Angel
-	6 Whisper Trap
-	12 Wordless Chant
-	6 Sound of Peace
-	2 Blessings to the Faithful
-	12 Hymn Giver
-	6 Curse of the Haunted Piano
-	12 Sell Out
-	12 Mourner's Memory
-	12 Hell Diva
-	6 Dirge Demon
-	12 Strike a Chord
-	12 Thrilling Crescendo
-	12 Orcish Troubadour
-	6 Moving Violinist
-	2 Hero's Ballad
-	6 Dual Melody Samurai
-	12 Poet Guardian
-	12 Explorer's Serenade
-	12 Nature's Inspiration
-	6 Preposterous Limerick
-	6 Earwurm
-	2 Songborn Muse
-	6 Drummers' March
-	6 Silent Flight
-	6 Voice of the Depths
-	12 Lullaby
-	6 Vedalken Critic
-	6 Sounds of Autumn
-	6 Hoot of the Horned Owl
-	6 Automaton Conductor
-	12 Prismatic Harp
-	6 Steal Your Voice
-	1 Cleff, Serpent of Sound
-	6 Five String Axe
-	6 Dragonwing Amplitheater
+	2 RZ11 — Utter Silence
+	2 RB01 — Limelight Disciple
+	12 CU03 — Siren's Melody
+	6 UZ12 — Play Your Heart Out
+	12 CU01 — Chantey Zombie
+	2 RZ07 — Croak-a-ditty Hopper
+	6 UU02 — Rhythm of the Waves
+	2 RU01 — Polly, Plundering Songbird
+	6 UU01 — Singing Whale
+	12 CW02 — Silent Angel
+	6 UW01 — Whisper Trap
+	12 CW03 — Wordless Chant
+	6 UW02 — Sound of Peace
+	2 RW01 — Blessings to the Faithful
+	12 CW01 — Hymn Giver
+	6 UB02 — Curse of the Haunted Piano
+	12 CB02 — Sell Out
+	12 CB03 — Mourner's Memory
+	12 CB01 — Hell Diva
+	6 UB01 — Dirge Demon
+	12 CR02 — Strike a Chord
+	12 CR03 — Thrilling Crescendo
+	12 CR01 —
+	6 UZ03 —
+	2 RR01 — Hero's Ballad
+	6 UZ10 — Dual Melody Samurai
+	12 CG04 — Poet Guardian
+	12 CG02 — Explorer's Serenade
+	6 UG03 — Nature's Inspiration
+	6 UG02 — Preposterous Limerick
+	6 UG01 — Earwurm
+	2 RG01 — Songborn Muse
+	6 UZ13 — Drummers' March
+	6 UZ14 — Silent Flight
+	6 UZ05 — Voice of the Depths
+	12 CU02 — Lullaby
+	6 UZ07 — Vedalken Critic
+	6 UZ20 — Sounds of Autumn
+	6 UZ19 — Hoot of the Horned Owl
+	6 UA02 — Automaton Conductor
+	12 CA01 — Prismatic Harp
+	2 RZ18 — Steal Your Voice
+	1 MZ21 — Cleff, Serpent of Sound
+	6 UA01 — Five String Axe
+	6 UL31 — Dragonwing Amplitheater
+	6 UR03 —
+	12 CG03 — Awaken the Artist
+	6 UZ06 —
+	12 CZ08 — Raving Youth
+	12 CZ07 —
+	12 CL07 —
+	12 CL06 —
+	12 CL30 —
+	12 CL10 —
+	6 UZ04 —
+	2 RZ04 —
+	12 CB05 —
+	6 UB04 —
+	2 RB03 — XXX, Queen of the Punks
+	12 CZ11 —
+	12 CL12 — The Melodic Way
+	6 UZ02 —
+	2 RG04 —
+	12 CW05 —
+	12 CA02 —
+	12 CZ03 — The Royal Brass
+	2 RB02 —
+	6 UZ09 —
+	2 RZ18 — Blow Your Mind
+	12 CL19 —
+	2 RG03 — Moonlight Fiddler
+	6 UU04 —
+	12 CZ02 — Challenge Death
+	12 CZ12 —
+	12 CZ09 — WereGrowl
+	6 UZ15 — Drowned Balad
+	12 CL44 —
+	12 CA14 — Feel the Music
+	12 CL14 —
+	12 CG01 — Whisker Whistler
+	12 CZ18 —
+	6 UB05 —
+	12 CZ13 —
+	2 RW02 —
+	6 UR04 —
+	12 CL08 —
+	1 MR01 — Chandra, Inferno Impresario
+	2 RZ03 — Roar of Victory
+	12 CL20 —
+	2 RZ02 —
+	12 CG06 —
+	6 UZ18 — Tormenting Tango
+	1 MG01 — Nissa, Forest Laureate
+	12 CW04 — Laconic Owl
+	1 MB01 — Liliana, Necro Prima Donna
+	1 MU01 — Araumi, Undertow Artist
+	1 MW01 — Avacyn, Cursemute Harmonist
+	6 UA09 — Decipher Sheet Music
+	6 UG06 —
+	6 UG04 — Sour Note
+	2 RG02 — Lotus Constricter
+	6 UL17 — Orca Island
+	12 CZ17 — March of Crustaceans
+	12 CL16 —
+	12 CL18 —
+	12 CL11 —
+	12 CL17 —
+	12 CL13 —
+	12 CL15 —
+	12 CB04 —
+	12 CU04 —
+	6 UL26 —
+	6 UR01 — Dragon Dance
+	6 UR02 — Phoenix Summoning
+	6 UZ01 — Songbird's Libretto
+	12 CG05 — Cost of Hubris
+	6 UB07 — Bloody Duet
+	6 UZ16 —
+	12 CZ19 —
+	6 UZ17 — Song of Ancestry
+	2 RZ27 — Song of Creation
+	6 UL11 —
+	6 UG05 — Elven Festival
+	2 RR04 — Pyrodancer
+	12 CR05 — Find Your Voice
+	6 UW03 — Stop
+	6 UU03 — Refrain
+	1 MZ13 — Captive Audience
+	6 UW04 — All That Resonates
+	6 UW05 —
+	6 UW06 —
+	6 UW07 —
+	6 UW08 —
+	6 UW09 —
+	6 UW10 —
+	2 RW03 —
+	2 RW04 —
+	2 RW05 —
+	2 RW06 —
+	2 RW07 —
+	12 CW07 —
+	12 CW09 —
+	12 CW08 —
+	12 CW10 —
+	12 CW11 —
+	12 CW12 —
+	12 CW13 —
+	12 CW06 —
+	6 UL25 —
+	12 CL21 —
+	12 CL24 —
+	12 CL28 —
+	12 CL09 —
+	12 CL33 —
+	12 CL22 —
+	12 CL25 —
+	12 CL27 —
+	12 CL31 —
+	12 CL34 —
+	12 CL23 —
+	12 CL26 —
+	12 CL29 —
+	12 CL32 —
+	12 CL35 —
+	12 CL36 —
+	12 CL39 —
+	12 CL38 —
+	12 CL37 —
+	12 CL40 —
+	12 CL41 —
+	12 CL42 —
+	12 CL43 —
+	12 CL45 —
+	6 UU05 —
+	6 UU06 —
+	6 UU07 —
+	6 UU08 —
+	6 UU09 —
+	6 UU10 —
+	12 CU05 —
+	12 CU06 —
+	12 CU07 —
+	12 CU08 —
+	12 CU09 —
+	12 CU10 —
+	12 CU11 —
+	12 CU12 —
+	12 CU13 —
+	12 CR06 — Whirling Dwarvish
+	12 CR04 —
+	12 CR07 —
+	12 CR08 —
+	12 CR09 —
+	12 CR10 —
+	12 CR11 —
+	12 CR12 —
+	12 CR13 —
+	12 CB06 — Mushroom Cap Dancer
+	12 CB07 —
+	12 CB08 —
+	12 CB09 —
+	12 CB10 —
+	12 CB11 —
+	12 CB12 —
+	12 CB13 —
+	12 CG11 —
+	12 CG08 —
+	12 CG07 —
+	12 CG09 —
+	12 CG12 —
+	12 CG10 —
+	12 CG13 —
+	12 CZ01 —
+	12 CZ04 —
+	12 CZ14 —
+	12 CZ05 —
+	12 CZ06 —
+	12 CZ15 —
+	6 UZ08 —
+	12 CZ16 — Crowd Surf
+	12 CZ10 —
+	12 CZ20 —
+	12 CA11 —
+	12 CA12 —
+	12 CA15 —
+	12 CA13 —
+	12 CA18 —
+	12 CA17 —
+	12 CA16 —
+	12 CA20 —
+	12 CA19 —
+	12 CA03 —
+	12 CA04 —
+	12 CA05 —
+	12 CA07 —
+	12 CA06 —
+	12 CA10 —
+	12 CA08 —
+	12 CA09 —
+	6 UG07 —
+	6 UG08 —
+	6 UG09 —
+	6 UG10 —
+	6 UR05 —
+	6 UR07 —
+	6 UR06 —
+	6 UR08 —
+	6 UR10 —
+	6 UR09 —
+	6 UB03 —
+	6 UB09 —
+	6 UB08 —
+	6 UB06 —
+	6 UB10 —
+	6 UA06 —
+	6 UA03 — Over-Eager Poser
+	6 UA04 —
+	6 UA07 —
+	6 UA08 —
+	6 UA10 —
+	6 UA05 —
+	6 UZ21 —
+	2 RZ24 —
+	2 RZ25 —
+	6 UZ26 — The Dancing Dead
+	2 RZ28 —
+	2 RZ29 —
+	2 RZ30 —
+	2 RU03 —
+	2 RU02 —
+	2 RU04 —
+	2 RU05 —
+	2 RU07 —
+	2 RU06 —
+	2 RR03 —
+	2 RR02 —
+	2 RR05 —
+	2 RR06 —
+	2 RR07 —
+	2 RG05 —
+	2 RG06 —
+	2 RG07 —
+	2 RB04 —
+	2 RB05 —
+	2 RB06 —
+	2 RB07 —
+	1 MZ06 —
+	1 MZ08 —
+	1 MZ07 —
+	1 MZ09 —
+	1 MZ10 —
+	1 MZ11 —
+	1 MZ12 —
+	1 MZ14 —
+	1 MZ15 —
+	1 MA01 —
+	2 RZ21 —
+	2 RZ22 —
+	2 RZ23 —
+	2 RZ26 —
+	6 UZ27 —
+	6 UZ28 —
+	6 UZ29 —
+	6 UZ30 —
+	2 RZ01 —
+	2 RZ15 —
+	2 RZ06 —
+	2 RZ09 —
+	2 RZ10 — Moving Mountain
+	6 UZ11 — Tense Crackling
+	2 RZ12 —
+	2 RZ13 —
+	2 RZ14 — Wishflower Dryad
+	2 RZ05 —
+	2 RZ16 —
+	2 RZ17 —
+	2 RZ19 —
+	2 RZ20 —
+	2 RA01 —
+	2 RA02 —
+	2 RA03 —
+	2 RA04 —
+	2 RA05 —
+	2 RA06 —
+	2 RA07 —
+	2 RA08 —
+	2 RA10 —
+	2 RA09 —
+	6 UL30 —
+	6 UL22 —
+	6 UL28 —
+	6 UL29 —
+	6 UL21 —
+	6 UL23 —
+	6 UL24 —
+	6 UL27 —
+	6 UL32 —
+	6 UL33 —
+	6 UL34 —
+	6 UL35 —
+	6 UL12 —
+	6 UL13 —
+	6 UL14 —
+	6 UL15 —
+	6 UL16 —
+	6 UL18 —
+	6 UL19 —
+	6 UL20 —
+	6 UL01 —
+	6 UL02 —
+	6 UL03 —
+	6 UL04 —
+	6 UL05 —
+	6 UL06 —
+	6 UL07 —
+	6 UL08 —
+	6 UL09 —
+	6 UL10 —
+	2 RL21 —
+	6 UZ22 —
+	6 UZ23 —
+	6 UZ24 —
+	6 UZ25 —
+	2 RL22 —
+	2 RL23 —
+	2 RL24 —
+	2 RL25 —
+	2 RL26 —
+	2 RL27 —
+	2 RL28 —
+	2 RL29 —
+	2 RL30 —
+	2 RL11 —
+	2 RL12 —
+	2 RL14 —
+	2 RL13 —
+	2 RL15 —
+	2 RL16 —
+	2 RL17 —
+	2 RL18 —
+	2 RL19 —
+	2 RL20 —
+	2 RL31 —
+	2 RL32 —
+	2 RL33 —
+	2 RL34 —
+	2 RL35 —
+	2 RL01 —
+	2 RL02 —
+	2 RL03 —
+	2 RL04 —
+	2 RL05 —
+	2 RL06 —
+	2 RL07 —
+	2 RL08 —
+	2 RL09 —
+	2 RL10 —
 [wildcard(1)]
-	15 Utter Silence
-	7 Limelight Disciple
-	6 Siren's Melody
-	15 Play Your Heart Out
-	6 Chantey Zombie
-	6 Croak-a-ditty Hopper
-	15 Rhythm of the Waves
-	7 Polly, Plundering Songbird
-	15 Singing Whale
-	6 Silent Angel
-	15 Whisper Trap
-	6 Wordless Chant
-	15 Sound of Peace
-	7 Blessings to the Faithful
-	6 Hymn Giver
-	15 Curse of the Haunted Piano
-	6 Sell Out
-	6 Mourner's Memory
-	6 Hell Diva
-	15 Dirge Demon
-	6 Strike a Chord
-	6 Thrilling Crescendo
-	6 Orcish Troubadour
-	15 Moving Violinist
-	7 Hero's Ballad
-	15 Dual Melody Samurai
-	6 Poet Guardian
-	6 Explorer's Serenade
-	6 Nature's Inspiration
-	15 Preposterous Limerick
-	15 Earwurm
-	7 Songborn Muse
-	15 Drummers' March
-	15 Silent Flight
-	15 Voice of the Depths
-	6 Lullaby
-	15 Vedalken Critic
-	15 Sounds of Autumn
-	15 Hoot of the Horned Owl
-	15 Automaton Conductor
-	6 Prismatic Harp
-	15 Steal Your Voice
-	4 Cleff, Serpent of Sound
-	15 Five String Axe
-	15 Dragonwing Amplitheater
+	7 RZ11 — Utter Silence
+	7 RB01 — Limelight Disciple
+	6 CU03 — Siren's Melody
+	15 UZ12 — Play Your Heart Out
+	6 CU01 — Chantey Zombie
+	7 RZ07 — Croak-a-ditty Hopper
+	15 UU02 — Rhythm of the Waves
+	7 RU01 — Polly, Plundering Songbird
+	15 UU01 — Singing Whale
+	6 CW02 — Silent Angel
+	15 UW01 — Whisper Trap
+	6 CW03 — Wordless Chant
+	15 UW02 — Sound of Peace
+	7 RW01 — Blessings to the Faithful
+	6 CW01 — Hymn Giver
+	15 UB02 — Curse of the Haunted Piano
+	6 CB02 — Sell Out
+	6 CB03 — Mourner's Memory
+	6 CB01 — Hell Diva
+	15 UB01 — Dirge Demon
+	6 CR02 — Strike a Chord
+	6 CR03 — Thrilling Crescendo
+	6 CR01 —
+	15 UZ03 —
+	7 RR01 — Hero's Ballad
+	15 UZ10 — Dual Melody Samurai
+	6 CG04 — Poet Guardian
+	6 CG02 — Explorer's Serenade
+	15 UG03 — Nature's Inspiration
+	15 UG02 — Preposterous Limerick
+	15 UG01 — Earwurm
+	7 RG01 — Songborn Muse
+	15 UZ13 — Drummers' March
+	15 UZ14 — Silent Flight
+	15 UZ05 — Voice of the Depths
+	6 CU02 — Lullaby
+	15 UZ07 — Vedalken Critic
+	15 UZ20 — Sounds of Autumn
+	15 UZ19 — Hoot of the Horned Owl
+	15 UA02 — Automaton Conductor
+	6 CA01 — Prismatic Harp
+	7 RZ18 — Steal Your Voice
+	4 MZ21 — Cleff, Serpent of Sound
+	15 UA01 — Five String Axe
+	15 UL31 — Dragonwing Amplitheater
+	15 UR03 —
+	6 CG03 — Awaken the Artist
+	15 UZ06 —
+	6 CZ08 — Raving Youth
+	6 CZ07 —
+	6 CL07 —
+	6 CL06 —
+	6 CL30 —
+	6 CL10 —
+	15 UZ04 —
+	7 RZ04 —
+	6 CB05 —
+	15 UB04 —
+	7 RB03 — XXX, Queen of the Punks
+	6 CZ11 —
+	6 CL12 — The Melodic Way
+	15 UZ02 —
+	7 RG04 —
+	6 CW05 —
+	6 CA02 —
+	6 CZ03 — The Royal Brass
+	7 RB02 —
+	15 UZ09 —
+	7 RZ18 — Blow Your Mind
+	6 CL19 —
+	7 RG03 — Moonlight Fiddler
+	15 UU04 —
+	6 CZ02 — Challenge Death
+	6 CZ12 —
+	6 CZ09 — WereGrowl
+	15 UZ15 — Drowned Balad
+	6 CL44 —
+	6 CA14 — Feel the Music
+	6 CL14 —
+	6 CG01 — Whisker Whistler
+	6 CZ18 —
+	15 UB05 —
+	6 CZ13 —
+	7 RW02 —
+	15 UR04 —
+	6 CL08 —
+	4 MR01 — Chandra, Inferno Impresario
+	7 RZ03 — Roar of Victory
+	6 CL20 —
+	7 RZ02 —
+	6 CG06 —
+	15 UZ18 — Tormenting Tango
+	4 MG01 — Nissa, Forest Laureate
+	6 CW04 — Laconic Owl
+	4 MB01 — Liliana, Necro Prima Donna
+	4 MU01 — Araumi, Undertow Artist
+	4 MW01 — Avacyn, Cursemute Harmonist
+	15 UA09 — Decipher Sheet Music
+	15 UG06 —
+	15 UG04 — Sour Note
+	7 RG02 — Lotus Constricter
+	15 UL17 — Orca Island
+	6 CZ17 — March of Crustaceans
+	6 CL16 —
+	6 CL18 —
+	6 CL11 —
+	6 CL17 —
+	6 CL13 —
+	6 CL15 —
+	6 CB04 —
+	6 CU04 —
+	15 UL26 —
+	15 UR01 — Dragon Dance
+	15 UR02 — Phoenix Summoning
+	15 UZ01 — Songbird's Libretto
+	6 CG05 — Cost of Hubris
+	15 UB07 — Bloody Duet
+	15 UZ16 —
+	6 CZ19 —
+	15 UZ17 — Song of Ancestry
+	7 RZ27 — Song of Creation
+	15 UL11 —
+	15 UG05 — Elven Festival
+	7 RR04 — Pyrodancer
+	6 CR05 — Find Your Voice
+	15 UW03 — Stop
+	15 UU03 — Refrain
+	4 MZ13 — Captive Audience
+	15 UW04 — All That Resonates
+	15 UW05 —
+	15 UW06 —
+	15 UW07 —
+	15 UW08 —
+	15 UW09 —
+	15 UW10 —
+	7 RW03 —
+	7 RW04 —
+	7 RW05 —
+	7 RW06 —
+	7 RW07 —
+	6 CW07 —
+	6 CW09 —
+	6 CW08 —
+	6 CW10 —
+	6 CW11 —
+	6 CW12 —
+	6 CW13 —
+	6 CW06 —
+	15 UL25 —
+	6 CL21 —
+	6 CL24 —
+	6 CL28 —
+	6 CL09 —
+	6 CL33 —
+	6 CL22 —
+	6 CL25 —
+	6 CL27 —
+	6 CL31 —
+	6 CL34 —
+	6 CL23 —
+	6 CL26 —
+	6 CL29 —
+	6 CL32 —
+	6 CL35 —
+	6 CL36 —
+	6 CL39 —
+	6 CL38 —
+	6 CL37 —
+	6 CL40 —
+	6 CL41 —
+	6 CL42 —
+	6 CL43 —
+	6 CL45 —
+	15 UU05 —
+	15 UU06 —
+	15 UU07 —
+	15 UU08 —
+	15 UU09 —
+	15 UU10 —
+	6 CU05 —
+	6 CU06 —
+	6 CU07 —
+	6 CU08 —
+	6 CU09 —
+	6 CU10 —
+	6 CU11 —
+	6 CU12 —
+	6 CU13 —
+	6 CR06 — Whirling Dwarvish
+	6 CR04 —
+	6 CR07 —
+	6 CR08 —
+	6 CR09 —
+	6 CR10 —
+	6 CR11 —
+	6 CR12 —
+	6 CR13 —
+	6 CB06 — Mushroom Cap Dancer
+	6 CB07 —
+	6 CB08 —
+	6 CB09 —
+	6 CB10 —
+	6 CB11 —
+	6 CB12 —
+	6 CB13 —
+	6 CG11 —
+	6 CG08 —
+	6 CG07 —
+	6 CG09 —
+	6 CG12 —
+	6 CG10 —
+	6 CG13 —
+	6 CZ01 —
+	6 CZ04 —
+	6 CZ14 —
+	6 CZ05 —
+	6 CZ06 —
+	6 CZ15 —
+	15 UZ08 —
+	6 CZ16 — Crowd Surf
+	6 CZ10 —
+	6 CZ20 —
+	6 CA11 —
+	6 CA12 —
+	6 CA15 —
+	6 CA13 —
+	6 CA18 —
+	6 CA17 —
+	6 CA16 —
+	6 CA20 —
+	6 CA19 —
+	6 CA03 —
+	6 CA04 —
+	6 CA05 —
+	6 CA07 —
+	6 CA06 —
+	6 CA10 —
+	6 CA08 —
+	6 CA09 —
+	15 UG07 —
+	15 UG08 —
+	15 UG09 —
+	15 UG10 —
+	15 UR05 —
+	15 UR07 —
+	15 UR06 —
+	15 UR08 —
+	15 UR10 —
+	15 UR09 —
+	15 UB03 —
+	15 UB09 —
+	15 UB08 —
+	15 UB06 —
+	15 UB10 —
+	15 UA06 —
+	15 UA03 — Over-Eager Poser
+	15 UA04 —
+	15 UA07 —
+	15 UA08 —
+	15 UA10 —
+	15 UA05 —
+	15 UZ21 —
+	7 RZ24 —
+	7 RZ25 —
+	15 UZ26 — The Dancing Dead
+	7 RZ28 —
+	7 RZ29 —
+	7 RZ30 —
+	7 RU03 —
+	7 RU02 —
+	7 RU04 —
+	7 RU05 —
+	7 RU07 —
+	7 RU06 —
+	7 RR03 —
+	7 RR02 —
+	7 RR05 —
+	7 RR06 —
+	7 RR07 —
+	7 RG05 —
+	7 RG06 —
+	7 RG07 —
+	7 RB04 —
+	7 RB05 —
+	7 RB06 —
+	7 RB07 —
+	4 MZ06 —
+	4 MZ08 —
+	4 MZ07 —
+	4 MZ09 —
+	4 MZ10 —
+	4 MZ11 —
+	4 MZ12 —
+	4 MZ14 —
+	4 MZ15 —
+	4 MA01 —
+	7 RZ21 —
+	7 RZ22 —
+	7 RZ23 —
+	7 RZ26 —
+	15 UZ27 —
+	15 UZ28 —
+	15 UZ29 —
+	15 UZ30 —
+	7 RZ01 —
+	7 RZ15 —
+	7 RZ06 —
+	7 RZ09 —
+	7 RZ10 — Moving Mountain
+	15 UZ11 — Tense Crackling
+	7 RZ12 —
+	7 RZ13 —
+	7 RZ14 — Wishflower Dryad
+	7 RZ05 —
+	7 RZ16 —
+	7 RZ17 —
+	7 RZ19 —
+	7 RZ20 —
+	7 RA01 —
+	7 RA02 —
+	7 RA03 —
+	7 RA04 —
+	7 RA05 —
+	7 RA06 —
+	7 RA07 —
+	7 RA08 —
+	7 RA10 —
+	7 RA09 —
+	15 UL30 —
+	15 UL22 —
+	15 UL28 —
+	15 UL29 —
+	15 UL21 —
+	15 UL23 —
+	15 UL24 —
+	15 UL27 —
+	15 UL32 —
+	15 UL33 —
+	15 UL34 —
+	15 UL35 —
+	15 UL12 —
+	15 UL13 —
+	15 UL14 —
+	15 UL15 —
+	15 UL16 —
+	15 UL18 —
+	15 UL19 —
+	15 UL20 —
+	15 UL01 —
+	15 UL02 —
+	15 UL03 —
+	15 UL04 —
+	15 UL05 —
+	15 UL06 —
+	15 UL07 —
+	15 UL08 —
+	15 UL09 —
+	15 UL10 —
+	7 RL21 —
+	15 UZ22 —
+	15 UZ23 —
+	15 UZ24 —
+	15 UZ25 —
+	7 RL22 —
+	7 RL23 —
+	7 RL24 —
+	7 RL25 —
+	7 RL26 —
+	7 RL27 —
+	7 RL28 —
+	7 RL29 —
+	7 RL30 —
+	7 RL11 —
+	7 RL12 —
+	7 RL14 —
+	7 RL13 —
+	7 RL15 —
+	7 RL16 —
+	7 RL17 —
+	7 RL18 —
+	7 RL19 —
+	7 RL20 —
+	7 RL31 —
+	7 RL32 —
+	7 RL33 —
+	7 RL34 —
+	7 RL35 —
+	7 RL01 —
+	7 RL02 —
+	7 RL03 —
+	7 RL04 —
+	7 RL05 —
+	7 RL06 —
+	7 RL07 —
+	7 RL08 —
+	7 RL09 —
+	7 RL10 —
